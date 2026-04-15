@@ -1,0 +1,15 @@
+2026/03/31-22:23:43.944 3b1c Reusing MANIFEST C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_shopping.naver.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/03/31-22:23:43.945 3b1c Recovering log #4
+2026/03/31-22:23:43.945 3b1c Reusing old log C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_shopping.naver.com_0.indexeddb.leveldb/000004.log 
+2026/03/31-22:32:53.683 4e94 Level-0 table #8: started
+2026/03/31-22:32:53.689 4e94 Level-0 table #8: 682 bytes OK
+2026/03/31-22:32:53.695 4e94 Delete type=0 #4
+2026/03/31-22:32:53.696 4e94 Manual compaction at level-0 from (begin) .. (end); will stop at (end)
+2026/03/31-22:32:53.696 4e94 Manual compaction at level-1 from (begin) .. (end); will stop at '\x00\x01\x01\x02\x01\x19\x00g\x00p\x00t\x00w\x00-\x00d\x00o\x00c\x00s\x00-\x00s\x00u\x00g\x00g\x00e\x00s\x00t\x00i\x00o\x00n\x00s\x00-\x00t\x00t\x00l' @ 133 : 1
+2026/03/31-22:32:53.697 4e94 Compacting 1@1 + 1@2 files
+2026/03/31-22:32:53.701 4e94 Generated table #9@1: 43 keys, 945 bytes
+2026/03/31-22:32:53.701 4e94 Compacted 1@1 + 1@2 files => 945 bytes
+2026/03/31-22:32:53.706 4e94 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/03/31-22:32:53.706 4e94 Delete type=2 #5
+2026/03/31-22:32:53.706 4e94 Delete type=2 #8
+2026/03/31-22:32:53.707 4e94 Manual compaction at level-1 from '\x00\x01\x01\x02\x01\x19\x00g\x00p\x00t\x00w\x00-\x00d\x00o\x00c\x00s\x00-\x00s\x00u\x00g\x00g\x00e\x00s\x00t\x00i\x00o\x00n\x00s\x00-\x00t\x00t\x00l' @ 133 : 1 .. (end); will stop at (end)

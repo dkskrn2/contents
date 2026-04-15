@@ -1,0 +1,7 @@
+2026/03/27-13:15:33.029 750c Reusing MANIFEST C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_brunch.co.kr_0.indexeddb.leveldb/MANIFEST-000001
+2026/03/27-13:15:33.030 750c Recovering log #3
+2026/03/27-13:15:33.034 750c Reusing old log C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_brunch.co.kr_0.indexeddb.leveldb/000003.log 
+2026/03/27-14:21:48.507 750c Level-0 table #5: started
+2026/03/27-14:21:48.513 750c Level-0 table #5: 1922 bytes OK
+2026/03/27-14:21:48.523 750c Delete type=0 #3
+2026/03/27-14:21:48.523 750c Manual compaction at level-0 from (begin) .. (end); will stop at (end)

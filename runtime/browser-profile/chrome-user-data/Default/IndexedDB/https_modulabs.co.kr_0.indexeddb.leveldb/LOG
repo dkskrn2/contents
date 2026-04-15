@@ -1,0 +1,10 @@
+2026/04/02-11:51:06.057 47ec Creating DB C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_modulabs.co.kr_0.indexeddb.leveldb since it was missing.
+2026/04/02-11:51:06.081 47ec Reusing MANIFEST C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_modulabs.co.kr_0.indexeddb.leveldb/MANIFEST-000001
+2026/04/02-11:51:07.496 1ce8 Level-0 table #5: started
+2026/04/02-11:51:07.506 1ce8 Level-0 table #5: 2204 bytes OK
+2026/04/02-11:51:07.513 1ce8 Delete type=0 #3
+2026/04/02-11:51:07.514 47d4 Manual compaction at level-0 from '\x00\x03\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x04\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/04/02-11:51:07.595 1ce8 Level-0 table #7: started
+2026/04/02-11:51:07.611 1ce8 Level-0 table #7: 650 bytes OK
+2026/04/02-11:51:07.617 1ce8 Delete type=0 #4
+2026/04/02-11:51:07.618 47d4 Manual compaction at level-0 from '\x00\x04\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x05\x00\x00\x00' @ 0 : 0; will stop at (end)

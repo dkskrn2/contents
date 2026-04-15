@@ -1,0 +1,6 @@
+2026/03/26-15:10:28.509 90a0 Creating DB C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_developers.google.com_0.indexeddb.leveldb since it was missing.
+2026/03/26-15:10:28.525 90a0 Reusing MANIFEST C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_developers.google.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/03/26-15:11:02.820 90a0 Level-0 table #5: started
+2026/03/26-15:11:02.824 90a0 Level-0 table #5: 3619 bytes OK
+2026/03/26-15:11:02.830 90a0 Delete type=0 #3
+2026/03/26-15:11:02.831 90a0 Manual compaction at level-0 from (begin) .. (end); will stop at (end)

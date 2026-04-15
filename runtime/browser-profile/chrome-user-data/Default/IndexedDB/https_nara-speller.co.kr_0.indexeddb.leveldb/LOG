@@ -1,0 +1,6 @@
+2026/03/30-14:40:01.823 2bd4 Creating DB C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_nara-speller.co.kr_0.indexeddb.leveldb since it was missing.
+2026/03/30-14:40:01.835 2bd4 Reusing MANIFEST C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_nara-speller.co.kr_0.indexeddb.leveldb/MANIFEST-000001
+2026/03/30-14:40:05.073 2bd4 Level-0 table #5: started
+2026/03/30-14:40:05.077 2bd4 Level-0 table #5: 1937 bytes OK
+2026/03/30-14:40:05.082 2bd4 Delete type=0 #3
+2026/03/30-14:40:05.082 2bd4 Manual compaction at level-0 from (begin) .. (end); will stop at (end)

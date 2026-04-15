@@ -1,0 +1,10 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "node vendor/caveman/hooks/caveman-activate.js"
+      }
+    ]
+  }
+}

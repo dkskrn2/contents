@@ -1,0 +1,7 @@
+2026/03/23-23:31:56.038 3e94 Reusing MANIFEST C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_www.flaticon.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/03/23-23:31:56.038 3e94 Recovering log #3
+2026/03/23-23:31:56.039 3e94 Reusing old log C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_www.flaticon.com_0.indexeddb.leveldb/000003.log 
+2026/03/24-00:05:58.175 3708 Level-0 table #5: started
+2026/03/24-00:05:58.180 3708 Level-0 table #5: 1926 bytes OK
+2026/03/24-00:05:58.186 3708 Delete type=0 #3
+2026/03/24-00:05:58.187 3708 Manual compaction at level-0 from (begin) .. (end); will stop at (end)

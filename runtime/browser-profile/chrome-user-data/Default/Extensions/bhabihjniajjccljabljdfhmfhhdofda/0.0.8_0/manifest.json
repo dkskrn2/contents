@@ -1,0 +1,41 @@
+{
+   "action": {
+      "default_icon": {
+         "128": "assets/icons/icon-128.png",
+         "16": "assets/icons/icon-16.png",
+         "32": "assets/icons/icon-32.png",
+         "48": "assets/icons/icon-48.png"
+      },
+      "default_title": "React Grab (Active)"
+   },
+   "author": "Aiden Bai",
+   "background": {
+      "service_worker": "src/background/service-worker.js",
+      "type": "module"
+   },
+   "content_scripts": [ {
+      "js": [ "src/content/bridge.js" ],
+      "matches": [ "\u003Call_urls>" ],
+      "run_at": "document_start"
+   }, {
+      "js": [ "src/content/react-grab.js" ],
+      "matches": [ "\u003Call_urls>" ],
+      "run_at": "document_start",
+      "world": "MAIN"
+   } ],
+   "description": "Select context for coding agents directly from your website. Makes tools like Cursor, Claude Code, Copilot run up to 3× faster",
+   "homepage_url": "https://react-grab.com",
+   "host_permissions": [ "\u003Call_urls>" ],
+   "icons": {
+      "128": "assets/icons/icon-128.png",
+      "16": "assets/icons/icon-16.png",
+      "32": "assets/icons/icon-32.png",
+      "48": "assets/icons/icon-48.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAw8c/1Va+TFCLmy2E6ykJHGZSlE9dZl+qh4+l3SrQa4Y02qSbh4CZPxGl3HSWy0JEZBIUKgYHQ/kbBk7ioyTcivAksYU+tcmRF2i07QJh091DNUt/kTbeUvcuymCYsrpe7ndcJMJcUzx6Hngblxz7sztYAVS6IeomK1WkgFomyD3KbVkgVWwI7ZNXQ4YrvcB+Qbc8PpH/DTuqtGIY9VvCy0O4q4i4386A1YHN08aCkq4T/2NHKv9zlj20sj+fhwPjGTPAfzcXPwyRT57MLOmiEb7f/fVV5jQ/PV/ZgSPMX4hfmy/XWONvIMfHi7YAp3Uf2Vut9HWGgNUWFbafU37IkwIDAQAB",
+   "manifest_version": 3,
+   "name": "React Grab",
+   "permissions": [ "storage" ],
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "0.0.8"
+}

@@ -1,0 +1,7 @@
+2026/04/01-18:00:19.038 1434 Reusing MANIFEST C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_code.claude.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/04/01-18:00:19.040 1434 Recovering log #3
+2026/04/01-18:00:19.040 1434 Reusing old log C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_code.claude.com_0.indexeddb.leveldb/000003.log 
+2026/04/01-18:00:34.995 2054 Level-0 table #5: started
+2026/04/01-18:00:35.000 2054 Level-0 table #5: 1922 bytes OK
+2026/04/01-18:00:35.006 2054 Delete type=0 #3
+2026/04/01-18:00:35.007 2054 Manual compaction at level-0 from (begin) .. (end); will stop at (end)

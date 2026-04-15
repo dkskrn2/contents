@@ -1,0 +1,39 @@
+{
+   "action": {
+      "default_icon": "assets/icons/16.png",
+      "default_title": "KWCAG A11y Inspector"
+   },
+   "background": {
+      "service_worker": "background/service-worker.js",
+      "type": "module"
+   },
+   "content_security_policy": {
+      "extension_pages": "script-src 'self'; object-src 'self'"
+   },
+   "default_locale": "en",
+   "description": "__MSG_extDescription__",
+   "host_permissions": [ "https://*/*", "http://*/*" ],
+   "icons": {
+      "128": "assets/icons/128-crap.png",
+      "16": "assets/icons/16.png",
+      "22": "assets/icons/22.png",
+      "24": "assets/icons/24.png",
+      "32": "assets/icons/32.png",
+      "48": "assets/icons/48.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAkIRNtDSJKi1vhd42CqyH3PO6GKFo16g3HLako/dKYYRZ8yY79fc247V5o5XoTi7l2Iu0RDKpumLfIBUHGSLqvbEwi6JqqeqL+dGJbkjjgh2QOdkHvYXbRTrBBTpxFeoa/UMGztIIf8kHuWCr4ivDJYdit9iE521IkBoWNoM5Xaue5roPZwhbnP1XyQqV3KfDz6SVpPI68giXY8ifppf0VwRRrpdOosPDZiXEWwDzO0w4dS8LPyyjJfl0lBLCR4mRcL+1/j1RUwZ16obn38cDHs1eaGomSGnOuNG7qslzGx1qTwxsPbbAjn2N05CwZeXKJECKKVRs8PppxSgnShF87wIDAQAB",
+   "manifest_version": 3,
+   "name": "__MSG_extName__",
+   "options_ui": {
+      "browser_style": true,
+      "open_in_tab": true,
+      "page": "options/settings.html"
+   },
+   "permissions": [ "contextMenus", "activeTab", "scripting", "storage", "notifications" ],
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "1.0.0",
+   "web_accessible_resources": [ {
+      "matches": [ "\u003Call_urls>" ],
+      "resources": [ "content/*.js", "chunks/*.js", "assets/*" ]
+   } ]
+}

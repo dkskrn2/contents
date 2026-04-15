@@ -1,0 +1,1 @@
+function n(t){try{return t.trim()?document.getElementById(t):(console.error("Element ID must be a non-empty string"),null)}catch(e){return console.error(`Error in $() function: ${e.message}`,e),null}}function r(t,e){if(!t||!(t instanceof HTMLElement)){console.error("Invalid element provided to setTextContent");return}t.textContent=e}export{n as $,r as s};

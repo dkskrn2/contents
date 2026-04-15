@@ -1,0 +1,7 @@
+2026/04/01-14:15:23.020 2054 Reusing MANIFEST C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_news.hada.io_0.indexeddb.leveldb/MANIFEST-000001
+2026/04/01-14:15:23.020 2054 Recovering log #3
+2026/04/01-14:15:23.021 2054 Reusing old log C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_news.hada.io_0.indexeddb.leveldb/000003.log 
+2026/04/01-14:15:44.954 2054 Level-0 table #5: started
+2026/04/01-14:15:44.957 2054 Level-0 table #5: 1919 bytes OK
+2026/04/01-14:15:44.962 2054 Delete type=0 #3
+2026/04/01-14:15:44.963 2054 Manual compaction at level-0 from (begin) .. (end); will stop at (end)

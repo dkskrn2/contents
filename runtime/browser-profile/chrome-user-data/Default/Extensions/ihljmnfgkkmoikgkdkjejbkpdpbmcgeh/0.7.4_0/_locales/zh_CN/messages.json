@@ -1,0 +1,374 @@
+{
+   "TabsInsufficientUrlAvailable": {
+      "message": "可用"
+   },
+   "TabsInsufficientUrlDesc": {
+      "message": "标签页提取所需的URL数量不足。"
+   },
+   "TabsInsufficientUrlRequired": {
+      "message": "需要"
+   },
+   "TabsInsufficientUrlShortage": {
+      "message": "缺少"
+   },
+   "TabsInsufficientUrlTipText": {
+      "message": "请充值或关闭部分标签页。"
+   },
+   "TabsInsufficientUrlTitle": {
+      "message": "Advanced URL 不足"
+   },
+   "TabsNoUrlClose": {
+      "message": "关闭"
+   },
+   "TabsNoUrlDesc": {
+      "message": "您已用完标签页提取的所有额度。"
+   },
+   "TabsNoUrlFAQ": {
+      "message": "如何充值？"
+   },
+   "TabsNoUrlFAQLink": {
+      "message": "https://help.listly.io/support/faq/credits/i-used-up-all-my-credits-advanced-urls-.-how-do-i-recharge"
+   },
+   "TabsNoUrlRecharge": {
+      "message": "充值"
+   },
+   "TabsNoUrlTitle": {
+      "message": "Advanced URL 已用完"
+   },
+   "accessCookie": {
+      "description": "",
+      "message": "使用cookie"
+   },
+   "appDesc": {
+      "message": "免费易用的网页数据采集工具。只需几次点击即可提取网页数据"
+   },
+   "appName": {
+      "message": "Listly - 网页数据采集"
+   },
+   "appTitle": {
+      "message": "网页数据转表格"
+   },
+   "availableFreeUsage": {
+      "message": "每月免费10个网址"
+   },
+   "availableTryforfree": {
+      "message": ""
+   },
+   "availableUnlimited": {
+      "message": "无限制"
+   },
+   "biggerElement": {
+      "message": "[错误]\n请选择其他元素"
+   },
+   "copyrightDescription": {
+      "message": "大多数图片都有不同的许可证。请确保检查使用或分发下载图片是否需要许可证，并遵守版权法。"
+   },
+   "copyrightTitle": {
+      "message": "图片使用与版权提示"
+   },
+   "createAccount": {
+      "message": "创建账号"
+   },
+   "databoard": {
+      "message": "数据看板"
+   },
+   "downloadBtn": {
+      "message": "下载"
+   },
+   "editLimitModalConfirm": {
+      "message": "继续"
+   },
+   "editLimitModalMessage": {
+      "message": "免费计划的\u003Cb>5种智能选项\u003C/b>\u003Cbr>可满足大多数文件命名需求"
+   },
+   "editLimitModalNotice": {
+      "message": "自定义命名在高级版中提供"
+   },
+   "editLimitModalTitle": {
+      "message": "想要编辑文件名？"
+   },
+   "editLimitModalUpgrade": {
+      "message": "启用自定义命名"
+   },
+   "emailAddress": {
+      "message": "电子邮箱"
+   },
+   "excelOptionTooltip": {
+      "message": "请先选择'Excel'选项"
+   },
+   "filenameError": {
+      "message": "请为所有图片命名。"
+   },
+   "filenameOption1": {
+      "message": "原始名称"
+   },
+   "filenameOption2": {
+      "message": "从Excel"
+   },
+   "filenameOption3": {
+      "message": "仅数字编号"
+   },
+   "filenameOption4": {
+      "message": "编号 + 原始名称"
+   },
+   "filenameOption5": {
+      "message": "编号 + Excel名称"
+   },
+   "filenameOption6": {
+      "message": "编号 + 自定义"
+   },
+   "filenamePlaceholder": {
+      "message": "输入图片文件名或从Excel文件加载\n\n示例：\n文件名_A\n文件名_B\n文件名_C\n..."
+   },
+   "filenamePlaceholderCanvas": {
+      "message": "选择一个文件名选项\n\n示例：\n文件名_A\n文件名_B\n文件名_C\n..."
+   },
+   "filenameTitle": {
+      "message": "文件名"
+   },
+   "forgotPassword": {
+      "message": "忘记密码"
+   },
+   "imgDownHowToUse": {
+      "message": "使用方法"
+   },
+   "imgDownHowToUseLink": {
+      "message": "https://help.listly.io/docs/zh-hans/support/faq/8.-listly-tu-pian-xia-zai-qi"
+   },
+   "imgDownSubTitle": {
+      "message": "批量下载多张图片 - 保持原始质量、顺序，自定义文件名"
+   },
+   "installedHelloMessage1": {
+      "message": "1. 将插件固定以便使用！"
+   },
+   "installedHelloMessage2": {
+      "message": "2. 一键提取数据"
+   },
+   "installedHelloVideo": {
+      "description": "file path of hello video",
+      "message": "../../media/on_installed_en.mp4"
+   },
+   "invalidModalBase64": {
+      "message": "以\u003Cb>data:image/\u003C/b>开头的Base64图片数据"
+   },
+   "invalidModalClose": {
+      "message": "关闭"
+   },
+   "invalidModalSubtitle": {
+      "message": "图片网址必须是以下之一："
+   },
+   "invalidModalTitle": {
+      "message": "无效的图片网址"
+   },
+   "invalidModalWebUrl": {
+      "message": "以\u003Cb>http://\u003C/b>或\u003Cb>https://\u003C/b>开头的网址"
+   },
+   "loadExcelBtn": {
+      "message": "从Excel加载网址"
+   },
+   "logIn": {
+      "message": "登录"
+   },
+   "logOut": {
+      "message": "退出"
+   },
+   "loginModalSubtitle": {
+      "message": "立即访问免费功能"
+   },
+   "loginModalText1": {
+      "message": "一次下载多达50张图片"
+   },
+   "loginModalText2": {
+      "message": "通过URL和Excel轻松重命名图片"
+   },
+   "loginModalText3": {
+      "message": "以原始网络质量和格式下载"
+   },
+   "loginModalTitle": {
+      "message": "登录后下载"
+   },
+   "loginRequired": {
+      "message": "请先登录"
+   },
+   "needUpgrade": {
+      "message": "升级计划"
+   },
+   "networkError": {
+      "message": "网络错误"
+   },
+   "openTabsConfirmButtonCopy": {
+      "message": "复制"
+   },
+   "openTabsConfirmButtonOpen": {
+      "message": "打开"
+   },
+   "openTabsConfirmHeaderLinkCopied": {
+      "message": "已复制！"
+   },
+   "openTabsConfirmHeaderLinkCopyFailed": {
+      "message": "复制失败"
+   },
+   "openTabsConfirmHeaderLinkCopying": {
+      "message": "复制中..."
+   },
+   "openTabsConfirmHeaderLinkSelected": {
+      "message": "已选择"
+   },
+   "openTabsSettingCancel": {
+      "message": "取消"
+   },
+   "openTabsSettingInstruction1": {
+      "message": "\u003Cstrong>按住\u003Cspan id=\"active-key-name\">Shift\u003C/span>键并用鼠标拖动\u003C/strong>选择链接。"
+   },
+   "openTabsSettingInstruction2": {
+      "message": "选择后，您可以复制链接或在新标签页中打开它们。"
+   },
+   "openTabsSettingLabel1": {
+      "message": "激活键："
+   },
+   "openTabsSettingLabel2": {
+      "message": "延迟时间："
+   },
+   "openTabsSettingSave": {
+      "message": "保存"
+   },
+   "openTabsSettingSecond": {
+      "message": "秒"
+   },
+   "part": {
+      "message": "部分"
+   },
+   "parts": {
+      "message": "部分"
+   },
+   "partsIntro": {
+      "message": "部分提取介绍"
+   },
+   "partsIntroLink": {
+      "message": "https://help.listly.io/docs/zh-hans/getting-started/extension-features/parts"
+   },
+   "password": {
+      "message": "密码"
+   },
+   "premiumFeature1": {
+      "message": "无限下载"
+   },
+   "premiumFeature2": {
+      "message": "直接编辑文件名"
+   },
+   "premiumFeatureTitle": {
+      "message": "Light Plan 功能"
+   },
+   "preview": {
+      "message": "预览"
+   },
+   "previewFilename1": {
+      "message": "01_文件名_A.png"
+   },
+   "previewFilename2": {
+      "message": "02_文件名_B.png"
+   },
+   "previewFilename3": {
+      "message": "03_文件名_C.png"
+   },
+   "previewInvalidUrl": {
+      "message": "无效的网址"
+   },
+   "previewSubTitle": {
+      "message": "前3张图片（文件名、尺寸、格式）"
+   },
+   "readyToDownload": {
+      "message": "准备下载"
+   },
+   "reload": {
+      "message": "重新加载"
+   },
+   "resetBtn": {
+      "message": "重置"
+   },
+   "selectFilenameOption": {
+      "message": "👆 选择一个文件名选项"
+   },
+   "signInBtn": {
+      "message": "登录"
+   },
+   "signUpBtn": {
+      "message": "注册"
+   },
+   "stopBtn": {
+      "message": "停止"
+   },
+   "suggestLink": {
+      "message": "https://www.listly.io/contact?about=suggest"
+   },
+   "suggestTitle": {
+      "message": "提出建议"
+   },
+   "tableLike": {
+      "description": "",
+      "message": "表格数据"
+   },
+   "tabsIntro1": {
+      "message": "什么是标签页提取？"
+   },
+   "tabsIntro2": {
+      "message": "免费试用"
+   },
+   "tabsIntroLink": {
+      "message": "https://help.listly.io/docs/zh-hans/getting-started/extension-features/tabs-parts"
+   },
+   "tabsMenuTooltip": {
+      "message": "从多个标签页提取数据"
+   },
+   "tabsOpen": {
+      "message": "打开标签页"
+   },
+   "unableLogIn": {
+      "message": "无法登录"
+   },
+   "upgradeModalBtn": {
+      "message": "升级计划"
+   },
+   "upgradeModalTitle": {
+      "message": "\u003Cb class=\"text-uppercase mx-1\">Light Plan\u003C/b> 中可用"
+   },
+   "upgradeToEdit": {
+      "message": "🔒 编辑名称"
+   },
+   "urlError": {
+      "message": "无效的网址："
+   },
+   "urlLimitModalConfirm": {
+      "message": "继续"
+   },
+   "urlLimitModalMessage": {
+      "message": "免费账户一次最多可添加\u003Cbr>\u003Cb>50个网址\u003C/b>"
+   },
+   "urlLimitModalNotice": {
+      "message": "已移除剩余网址"
+   },
+   "urlLimitModalTitle": {
+      "message": "已达到最大网址数"
+   },
+   "urlLimitModalUpgrade": {
+      "message": "解锁无限网址"
+   },
+   "urlPlaceholder": {
+      "message": "输入图片网址或从Excel文件加载\n\n示例：\nhttps://example.com/image_1.jpg\nhttps://example.com/image_2.jpg\ndata:image/jpeg;base64,/9j/4... (支持base64输入)\n..."
+   },
+   "urlTitle": {
+      "message": "图片网址"
+   },
+   "verifyEmail": {
+      "message": "请验证您的邮箱。\u003Cbr>我们刚刚重新发送了一封验证邮件"
+   },
+   "whole": {
+      "message": "整页"
+   },
+   "wrongEmail": {
+      "message": "错误的邮箱地址"
+   },
+   "wrongPassword": {
+      "message": "密码错误"
+   }
+}

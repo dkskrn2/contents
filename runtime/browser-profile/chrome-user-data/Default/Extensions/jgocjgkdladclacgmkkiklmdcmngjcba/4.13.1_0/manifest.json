@@ -1,0 +1,56 @@
+{
+   "action": {
+      "default_icon": {
+         "128": "assets/images/icon128.png",
+         "16": "assets/images/icon16.png",
+         "32": "assets/images/icon32.png",
+         "48": "assets/images/icon48.png"
+      },
+      "default_title": "GPT Workspace"
+   },
+   "background": {
+      "service_worker": "serviceWorker.js"
+   },
+   "content_scripts": [ {
+      "js": [ "contentScript.js" ],
+      "matches": [ "\u003Call_urls>" ],
+      "media": [  ],
+      "run_at": "document_end"
+   }, {
+      "js": [ "injectScriptContent.js" ],
+      "matches": [ "*://docs.google.com/*" ],
+      "media": [  ],
+      "run_at": "document_start"
+   }, {
+      "css": [ "docs-style.css" ],
+      "matches": [ "*://docs.google.com/*" ],
+      "media": [  ],
+      "run_at": "document_end"
+   } ],
+   "default_locale": "en",
+   "description": "__MSG_extensionDescription__",
+   "host_permissions": [ "\u003Call_urls>" ],
+   "icons": {
+      "128": "assets/images/icon128.png",
+      "16": "assets/images/icon16.png",
+      "32": "assets/images/icon32.png",
+      "48": "assets/images/icon48.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAmk9JTu53hvgQmfnQDRDQElxUhsUv5RDwFi6jeLEqke7Yx3e3Nhm5axAlj60uPt9b4mi9u2tIp7dkiLw3Pt204UN4+B2xKhIYjP5Afi6R6b8RT4dsdbODoqVhq1Lpu7ZEtPGCNoc5nf4s35uOeEtuoXxhs/ESXHqojqrV7MRa65yXGIgf/lwq9DKCrtlZlix5zOpr2XX6vjy3XHeYOnbs1ntKSZXwnVigEKGnRgbY8rPXG8kDWxKQtJQqwKr+HKP32zI6E4I6RzGW7NSvFwOd/XI6iVmHzBVyWMqqStljzSp7fVdVcivssuOwHIfdDGCUV5I0QabxiD04y93Q+Tk2jQIDAQAB",
+   "manifest_version": 3,
+   "name": "GPT Workspace",
+   "options_ui": {
+      "open_in_tab": true,
+      "page": "options.html"
+   },
+   "permissions": [ "activeTab", "sidePanel", "storage", "contextMenus" ],
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "4.13.1",
+   "web_accessible_resources": [ {
+      "matches": [ "\u003Call_urls>" ],
+      "resources": [ "assets/fonts/*.woff2", "*.css", "locales/**/*.json" ]
+   }, {
+      "matches": [ "\u003Call_urls>" ],
+      "resources": [ "injectScript.js" ]
+   } ]
+}

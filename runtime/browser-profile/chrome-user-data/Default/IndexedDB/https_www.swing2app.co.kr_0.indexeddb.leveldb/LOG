@@ -1,0 +1,6 @@
+2026/03/26-16:27:30.443 90a0 Creating DB C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_www.swing2app.co.kr_0.indexeddb.leveldb since it was missing.
+2026/03/26-16:27:30.455 90a0 Reusing MANIFEST C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_www.swing2app.co.kr_0.indexeddb.leveldb/MANIFEST-000001
+2026/03/26-16:32:41.551 90a0 Level-0 table #5: started
+2026/03/26-16:32:41.555 90a0 Level-0 table #5: 1930 bytes OK
+2026/03/26-16:32:41.560 90a0 Delete type=0 #3
+2026/03/26-16:32:41.560 90a0 Manual compaction at level-0 from (begin) .. (end); will stop at (end)

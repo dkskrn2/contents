@@ -1,0 +1,7 @@
+2026/04/02-15:06:41.871 5bf0 Reusing MANIFEST C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_lilys.ai_0.indexeddb.leveldb/MANIFEST-000001
+2026/04/02-15:06:41.872 5bf0 Recovering log #63
+2026/04/02-15:06:41.872 5bf0 Reusing old log C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_lilys.ai_0.indexeddb.leveldb/000063.log 
+2026/04/02-15:06:42.272 4064 Level-0 table #69: started
+2026/04/02-15:06:42.314 4064 Level-0 table #69: 12664 bytes OK
+2026/04/02-15:06:42.318 4064 Delete type=0 #63
+2026/04/02-15:06:42.318 5110 Manual compaction at level-0 from '\x00\x1b\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x1c\x00\x00\x00' @ 0 : 0; will stop at (end)

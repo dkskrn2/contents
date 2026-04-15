@@ -1,0 +1,6 @@
+2026/04/02-09:41:18.057 47ec Creating DB C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_vidiq.com_0.indexeddb.leveldb since it was missing.
+2026/04/02-09:41:18.081 47ec Reusing MANIFEST C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_vidiq.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/04/02-09:41:27.432 47ec Level-0 table #5: started
+2026/04/02-09:41:27.437 47ec Level-0 table #5: 1919 bytes OK
+2026/04/02-09:41:27.442 47ec Delete type=0 #3
+2026/04/02-09:41:27.443 47ec Manual compaction at level-0 from (begin) .. (end); will stop at (end)

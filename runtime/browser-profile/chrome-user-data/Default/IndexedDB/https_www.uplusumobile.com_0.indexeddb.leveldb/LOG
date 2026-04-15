@@ -1,0 +1,10 @@
+2026/03/30-12:55:29.849 2cd8 Creating DB C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_www.uplusumobile.com_0.indexeddb.leveldb since it was missing.
+2026/03/30-12:55:29.866 2cd8 Reusing MANIFEST C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_www.uplusumobile.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/03/30-12:55:30.030 1e24 Level-0 table #5: started
+2026/03/30-12:55:30.036 1e24 Level-0 table #5: 763 bytes OK
+2026/03/30-12:55:30.048 1e24 Delete type=0 #3
+2026/03/30-12:55:30.048 2bd4 Manual compaction at level-0 from '\x00\x01\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x02\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/03/30-12:55:46.879 1e24 Level-0 table #7: started
+2026/03/30-12:55:46.888 1e24 Level-0 table #7: 5028 bytes OK
+2026/03/30-12:55:46.893 1e24 Delete type=0 #4
+2026/03/30-12:55:46.893 2cd8 Manual compaction at level-0 from '\x00\x06\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x07\x00\x00\x00' @ 0 : 0; will stop at (end)

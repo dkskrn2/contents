@@ -1,0 +1,13 @@
+2026/03/30-12:54:26.117 2bd4 Reusing MANIFEST C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_www.lguplus.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/03/30-12:54:26.117 2bd4 Recovering log #6
+2026/03/30-12:54:26.117 2bd4 Reusing old log C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_www.lguplus.com_0.indexeddb.leveldb/000006.log 
+2026/03/30-12:54:26.409 1e24 Level-0 table #10: started
+2026/03/30-12:54:26.420 1e24 Level-0 table #10: 664 bytes OK
+2026/03/30-12:54:26.424 1e24 Delete type=0 #6
+2026/03/30-12:54:26.425 2cd8 Manual compaction at level-0 from '\x00\x08\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x09\x00\x00\x00' @ 0 : 0; will stop at '\x00\x08\x00\x00\x05' @ 812 : 1
+2026/03/30-12:54:26.425 2cd8 Compacting 1@0 + 1@1 files
+2026/03/30-12:54:26.429 2cd8 Generated table #11@0: 400 keys, 6082 bytes
+2026/03/30-12:54:26.429 2cd8 Compacted 1@0 + 1@1 files => 6082 bytes
+2026/03/30-12:54:26.434 2cd8 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/03/30-12:54:26.434 2cd8 Delete type=2 #10
+2026/03/30-12:54:26.434 2cd8 Manual compaction at level-0 from '\x00\x08\x00\x00\x05' @ 812 : 1 .. '\x00\x09\x00\x00\x00' @ 0 : 0; will stop at (end)

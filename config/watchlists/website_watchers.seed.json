@@ -1,0 +1,167 @@
+[
+  {
+    "watcher_id": "web_hubspot_marketing_blog",
+    "channel": "website",
+    "handle": "hubspot-marketing-blog",
+    "display_name": "HubSpot Marketing Blog",
+    "tier": "tier_1",
+    "source_url": "https://blog.hubspot.com/marketing",
+    "selection_reason": "Large, active marketing blog with broad practical coverage.",
+    "topic_tags": ["marketing", "social media", "b2b", "content marketing"],
+    "collection_strategy": {
+      "method": "watchlist",
+      "text_priority": "article_first",
+      "media_policy": "reference_only"
+    },
+    "authority": {
+      "followers": null,
+      "subscribers": null,
+      "authority_score": 9.3,
+      "rank_source": "Feedspot Marketing Blogs 2026"
+    },
+    "engagement": {
+      "engagement_rate": null,
+      "avg_likes": null,
+      "avg_comments": null,
+      "engagement_score": 7.5
+    },
+    "activity": {
+      "last_ranked_at": "2026-03-11",
+      "posting_window_days": 14,
+      "activity_score": 8.8
+    },
+    "notes": "High-value evergreen and tactical content source."
+  },
+  {
+    "watcher_id": "web_ahrefs_blog",
+    "channel": "website",
+    "handle": "ahrefs-blog",
+    "display_name": "Ahrefs Blog",
+    "tier": "tier_1",
+    "source_url": "https://ahrefs.com/blog/",
+    "selection_reason": "Strong SEO and content strategy analysis with reusable structure.",
+    "topic_tags": ["seo", "content strategy", "organic growth", "research"],
+    "collection_strategy": {
+      "method": "watchlist",
+      "text_priority": "article_first",
+      "media_policy": "reference_only"
+    },
+    "authority": {
+      "followers": null,
+      "subscribers": null,
+      "authority_score": 9.2,
+      "rank_source": "Widely cited content marketing/SEO resource"
+    },
+    "engagement": {
+      "engagement_rate": null,
+      "avg_likes": null,
+      "avg_comments": null,
+      "engagement_score": 7.9
+    },
+    "activity": {
+      "last_ranked_at": "2026-03-01",
+      "posting_window_days": 30,
+      "activity_score": 8.1
+    },
+    "notes": "Useful for framework-heavy long-form sources."
+  },
+  {
+    "watcher_id": "web_buffer_resources",
+    "channel": "website",
+    "handle": "buffer-resources",
+    "display_name": "Buffer Resources",
+    "tier": "tier_1",
+    "source_url": "https://buffer.com/resources",
+    "selection_reason": "Good source for social media benchmarks and practical channel-specific guidance.",
+    "topic_tags": ["social media", "instagram", "threads", "benchmarks", "engagement"],
+    "collection_strategy": {
+      "method": "watchlist",
+      "text_priority": "article_first",
+      "media_policy": "reference_only"
+    },
+    "authority": {
+      "followers": null,
+      "subscribers": null,
+      "authority_score": 8.9,
+      "rank_source": "Widely cited social media resource"
+    },
+    "engagement": {
+      "engagement_rate": null,
+      "avg_likes": null,
+      "avg_comments": null,
+      "engagement_score": 7.7
+    },
+    "activity": {
+      "last_ranked_at": "2026-03-01",
+      "posting_window_days": 30,
+      "activity_score": 8.0
+    },
+    "notes": "Strong fit for social platform rules and benchmarks."
+  },
+  {
+    "watcher_id": "web_content_marketing_institute",
+    "channel": "website",
+    "handle": "content-marketing-institute",
+    "display_name": "Content Marketing Institute",
+    "tier": "tier_2",
+    "source_url": "https://contentmarketinginstitute.com/articles/",
+    "selection_reason": "Long-standing content marketing reference source for planning and editorial systems.",
+    "topic_tags": ["content marketing", "editorial process", "b2b", "strategy"],
+    "collection_strategy": {
+      "method": "watchlist",
+      "text_priority": "article_first",
+      "media_policy": "reference_only"
+    },
+    "authority": {
+      "followers": null,
+      "subscribers": null,
+      "authority_score": 8.8,
+      "rank_source": "Feedspot Content Marketing Blogs 2026"
+    },
+    "engagement": {
+      "engagement_rate": null,
+      "avg_likes": null,
+      "avg_comments": null,
+      "engagement_score": 7.2
+    },
+    "activity": {
+      "last_ranked_at": "2026-03-05",
+      "posting_window_days": 30,
+      "activity_score": 7.6
+    },
+    "notes": "Useful for editorial planning and survey-backed content."
+  },
+  {
+    "watcher_id": "web_branding_journal",
+    "channel": "website",
+    "handle": "the-branding-journal",
+    "display_name": "The Branding Journal",
+    "tier": "tier_2",
+    "source_url": "https://www.thebrandingjournal.com/",
+    "selection_reason": "Branding-focused source with strategy and trend framing suitable for premium-angle content.",
+    "topic_tags": ["branding", "brand strategy", "design systems", "trends"],
+    "collection_strategy": {
+      "method": "watchlist",
+      "text_priority": "article_first",
+      "media_policy": "reference_only"
+    },
+    "authority": {
+      "followers": null,
+      "subscribers": null,
+      "authority_score": 8.3,
+      "rank_source": "Feedspot Branding Blogs 2026"
+    },
+    "engagement": {
+      "engagement_rate": null,
+      "avg_likes": null,
+      "avg_comments": null,
+      "engagement_score": 7.0
+    },
+    "activity": {
+      "last_ranked_at": "2026-03-13",
+      "posting_window_days": 30,
+      "activity_score": 7.4
+    },
+    "notes": "Best used for higher-level branding angles rather than tactical distribution."
+  }
+]

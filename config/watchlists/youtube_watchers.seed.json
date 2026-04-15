@@ -1,0 +1,101 @@
+[
+  {
+    "watcher_id": "yt_hubspot_marketing",
+    "channel": "youtube",
+    "handle": "@HubSpotMarketing",
+    "display_name": "HubSpot Marketing",
+    "tier": "tier_1",
+    "source_url": "https://www.youtube.com/@HubSpotMarketing",
+    "selection_reason": "High-volume marketing education channel with strong transcript value and stable publishing cadence.",
+    "topic_tags": ["marketing", "content marketing", "social media", "seo", "b2b"],
+    "collection_strategy": {
+      "method": "ranking_seed",
+      "text_priority": "transcript_first",
+      "media_policy": "thumbnail_only"
+    },
+    "authority": {
+      "followers": null,
+      "subscribers": 593000,
+      "authority_score": 9.1,
+      "rank_source": "SocialBlade and vidIQ March 2026"
+    },
+    "engagement": {
+      "engagement_rate": 3.87,
+      "avg_likes": null,
+      "avg_comments": null,
+      "engagement_score": 8.2
+    },
+    "activity": {
+      "last_ranked_at": "2026-03-12",
+      "posting_window_days": 30,
+      "activity_score": 8.7
+    },
+    "notes": "YouTube should be transcript-first. Video body is not collected."
+  },
+  {
+    "watcher_id": "yt_neil_patel",
+    "channel": "youtube",
+    "handle": "@neilpatel",
+    "display_name": "Neil Patel",
+    "tier": "tier_1",
+    "source_url": "https://www.youtube.com/@neilpatel",
+    "selection_reason": "Strong long-running SEO and marketing education channel with reusable transcript structure.",
+    "topic_tags": ["seo", "marketing", "growth", "content strategy"],
+    "collection_strategy": {
+      "method": "ranking_seed",
+      "text_priority": "transcript_first",
+      "media_policy": "thumbnail_only"
+    },
+    "authority": {
+      "followers": null,
+      "subscribers": 1560000,
+      "authority_score": 9.2,
+      "rank_source": "SocialBlade March 2026"
+    },
+    "engagement": {
+      "engagement_rate": null,
+      "avg_likes": null,
+      "avg_comments": null,
+      "engagement_score": 7.8
+    },
+    "activity": {
+      "last_ranked_at": "2026-03-12",
+      "posting_window_days": 30,
+      "activity_score": 8.3
+    },
+    "notes": "Good source for SEO and structured how-to content."
+  },
+  {
+    "watcher_id": "yt_garyvee",
+    "channel": "youtube",
+    "handle": "@garyvee",
+    "display_name": "GaryVee",
+    "tier": "tier_2",
+    "source_url": "https://www.youtube.com/@garyvee",
+    "selection_reason": "Large cross-platform authority useful for hook, framing, and repurposing patterns.",
+    "topic_tags": ["personal branding", "content repurposing", "marketing", "attention"],
+    "collection_strategy": {
+      "method": "ranking_seed",
+      "text_priority": "transcript_first",
+      "media_policy": "thumbnail_only"
+    },
+    "authority": {
+      "followers": null,
+      "subscribers": 4780000,
+      "authority_score": 9.4,
+      "rank_source": "SocialBlade March 2026"
+    },
+    "engagement": {
+      "engagement_rate": null,
+      "avg_likes": null,
+      "avg_comments": null,
+      "engagement_score": 7.7
+    },
+    "activity": {
+      "last_ranked_at": "2026-03-12",
+      "posting_window_days": 30,
+      "activity_score": 8.8
+    },
+    "notes": "More useful for hook and distribution patterns than direct educational precision."
+  }
+]

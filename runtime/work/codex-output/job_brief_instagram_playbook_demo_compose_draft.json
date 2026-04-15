@@ -1,0 +1,21 @@
+{
+  "job_id": "job_brief_instagram_playbook_demo",
+  "content_id": "brief_instagram_playbook_demo",
+  "step_name": "compose_draft",
+  "status": "success",
+  "result": {
+    "mode": "stub",
+    "summary": "강한 첫 장, 명확한 해석, 단일 CTA 구조로 다시 짠 인스타그램 카드뉴스 초안입니다.",
+    "headline": "인스타그램 성과가 막혔다면, 더 올리기 전에 구조부터 보세요",
+    "body_markdown": "# 인스타그램 성과가 막혔다면, 더 올리기 전에 구조부터 보세요\n\n## 문제는 더 많이 올리는 게 아니라 구조입니다\n인스타그램 성과가 막혔다면, 더 올리기 전에 구조부터 보세요\n\n## 왜 지금 이걸 봐야 할까\n첫 장에서 멈추게 하고, 중간 장에서 해석을 주고, 마지막 장에서 행동을 하나로 줄여야 저장과 공유가 일어납니다.\n\n## 반응이 막히는 진짜 이유\n좋은 사례를 많이 보는 것과 저장되는 카드뉴스를 만드는 것은 다릅니다. 문제는 게시물 수보다 훅과 전개 구조에 있습니다.\n\n## 성과가 나는 흐름은 이렇게 다릅니다\n독자 문제를 먼저 꺼냅니다. 사례를 나열하지 말고 해석으로 묶습니다. 마지막 장에는 행동을 하나만 남깁니다.\n\n## 지금 바로 점검할 것\n이 포스트는 operator, marketer, founder 관점에서 다시 읽어야 합니다. 첫 장의 훅, 중간 장의 해석, 마지막 장의 CTA가 한 흐름으로 이어지는지 확인하세요.\n\n## CTA\n저장해두고 다음 카드뉴스 기획 전에 이 구조로 다시 점검해보세요.\n",
+    "cta": "저장해두고 다음 카드뉴스 기획 전에 이 구조로 다시 점검해보세요.",
+    "notes": [
+      "Instagram carousel playbook 기준의 기본 초안입니다.",
+      "Hook -> Why now -> Diagnosis -> Application -> CTA 흐름으로 구성했습니다."
+    ]
+  },
+  "warnings": [
+    "Codex usage limit fallback으로 생성한 기본 초안입니다."
+  ],
+  "error": null
+}

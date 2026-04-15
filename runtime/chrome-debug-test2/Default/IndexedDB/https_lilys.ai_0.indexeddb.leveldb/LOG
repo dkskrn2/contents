@@ -1,0 +1,6 @@
+2026/04/02-16:17:21.773 2f58 Creating DB C:\Users\dkskr\OneDrive\111\contents\runtime\chrome-debug-test2\Default\IndexedDB\https_lilys.ai_0.indexeddb.leveldb since it was missing.
+2026/04/02-16:17:21.821 2f58 Reusing MANIFEST C:\Users\dkskr\OneDrive\111\contents\runtime\chrome-debug-test2\Default\IndexedDB\https_lilys.ai_0.indexeddb.leveldb/MANIFEST-000001
+2026/04/02-16:17:22.039 6118 Level-0 table #5: started
+2026/04/02-16:17:22.050 6118 Level-0 table #5: 1264 bytes OK
+2026/04/02-16:17:22.057 6118 Delete type=0 #3
+2026/04/02-16:17:22.057 2f58 Manual compaction at level-0 from '\x00\x01\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x02\x00\x00\x00' @ 0 : 0; will stop at (end)

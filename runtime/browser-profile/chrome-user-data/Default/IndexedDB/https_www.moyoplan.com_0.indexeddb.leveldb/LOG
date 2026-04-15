@@ -1,0 +1,6 @@
+2026/04/01-15:36:11.850 2054 Creating DB C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_www.moyoplan.com_0.indexeddb.leveldb since it was missing.
+2026/04/01-15:36:11.869 2054 Reusing MANIFEST C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_www.moyoplan.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/04/01-15:36:49.575 2054 Level-0 table #5: started
+2026/04/01-15:36:49.583 2054 Level-0 table #5: 7387 bytes OK
+2026/04/01-15:36:49.588 2054 Delete type=0 #3
+2026/04/01-15:36:49.589 2054 Manual compaction at level-0 from (begin) .. (end); will stop at (end)

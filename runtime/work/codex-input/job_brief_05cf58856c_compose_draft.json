@@ -1,0 +1,30 @@
+﻿{
+  "job_id": "job_brief_05cf58856c",
+  "content_id": "brief_05cf58856c",
+  "step_name": "compose_draft",
+  "prompt": "Generate a first-pass channel-ready draft package from the brief. Keep the copy concise and structurally reusable. The final draft must be written in Korean, even if the source material was collected from global non-Korean channels.",
+  "payload": {
+    "brief": {
+      "brief_id": "brief_05cf58856c",
+      "goal": "reach",
+      "audience": [
+        "marketer"
+      ],
+      "topic": "instagram",
+      "angle": "manual stub extraction from source input",
+      "hook": "문제는 실행보다 구조에 있다: instagram",
+      "core_message": "Most people are doing marketing all WRONG… and it’s keeping them stuck 👀👉 Comment “331” for my latest video: 🎥 5 marketing lessons that *literally* made me rich ⤵️⁠\n⁠\nBecause marketing ISN’T about…⁠\n🚫 Posting more.⁠\n🚫 Chasing every trend.⁠\n🚫 Not about going viral.⁠\nIt’s about…⁠\n✅",
+      "cta": "이 구조를 기준으로 현재 운영 방식을 점검해보세요.",
+      "format_family": "insight_post",
+      "channel_plan": [
+        "website",
+        "linkedin",
+        "threads",
+        "instagram",
+        "line"
+      ],
+      "score": 0.47,
+      "created_at": "2026-04-13T00:41:26Z"
+    }
+  }
+}

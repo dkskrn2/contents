@@ -1,0 +1,47 @@
+﻿{
+  "job_id": "job_ig_carousel_48ffd435737f",
+  "content_id": "ig_carousel_48ffd435737f",
+  "step_name": "generate_brief",
+  "prompt": "Create a normalized content brief from the pattern signal. Use the router suggestion as a constraint, not as boilerplate. Return concise channel-ready planning fields only. Sources may be in any language, but every user-facing output field in the brief must be written in Korean.",
+  "payload": {
+    "signal": {
+      "source_id": "ig_carousel_48ffd435737f",
+      "topic": "instagram",
+      "angle": "manual stub extraction from source input",
+      "hook_type": "claim",
+      "format_type": "instagram_carousel",
+      "evidence_type": "insight",
+      "tone": "practical",
+      "visual_style": "text-led",
+      "cta_type": "learn_more",
+      "estimated_depth": "medium",
+      "summary": "Most people are doing marketing all WRONG… and it’s keeping them stuck 👀👉 Comment “331” for my latest video: 🎥 5 marketing lessons that *literally* made me rich ⤵️⁠\n⁠\nBecause marketing ISN’T about…⁠\n🚫 Posting more.⁠\n🚫 Chasing every trend.⁠\n🚫 Not about going viral.⁠\nIt’s about…⁠\n✅",
+      "channel_fit": [
+        "website",
+        "linkedin",
+        "threads",
+        "instagram",
+        "line"
+      ],
+      "confidence": 0.42,
+      "extracted_at": "2026-04-13T01:00:16Z"
+    },
+    "router_suggestion": {
+      "goal": "reach",
+      "audience": [
+        "marketer"
+      ],
+      "channel_plan": [
+        "website",
+        "linkedin",
+        "threads",
+        "instagram",
+        "line"
+      ],
+      "format_family": "insight_post",
+      "hook": "문제는 실행보다 구조에 있다: instagram",
+      "cta": "이 구조를 기준으로 현재 운영 방식을 점검해보세요.",
+      "score_hint": 0.47
+    }
+  }
+}

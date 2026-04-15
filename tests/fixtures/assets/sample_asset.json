@@ -1,0 +1,10 @@
+{
+  "asset_id": "asset_demo_001",
+  "content_id": "content_demo_001",
+  "provider": "gemini",
+  "asset_type": "image",
+  "local_path": "runtime/downloads/20260401_content_demo_001_gemini_v1_a1.png",
+  "hosted_url": "",
+  "checksum": "",
+  "provenance": "generated-by-browser-worker"
+}

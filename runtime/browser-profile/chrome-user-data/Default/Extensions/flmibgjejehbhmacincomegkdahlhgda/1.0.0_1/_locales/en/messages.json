@@ -1,0 +1,45 @@
+{
+   "displayErrorDescription": {
+      "message": "Sorry, something went wrong while loading the page."
+   },
+   "displayErrorDetailsInfo": {
+      "message": "Error details:"
+   },
+   "displayErrorInfo": {
+      "message": "Error occur"
+   },
+   "displayErrorReset": {
+      "message": "Run Again"
+   },
+   "displayErrorUnknownErrorInfo": {
+      "message": "Unknown error"
+   },
+   "extensionDescription": {
+      "description": "Extension description",
+      "message": "Transform questions into expert prompts. Works with ChatGPT, Claude, & all AI platforms. Better prompts. Better answers."
+   },
+   "extensionName": {
+      "description": "Extension name",
+      "message": "Maskara - AI Prompt Optimizer for ChatGPT, Claude, Loveable and more"
+   },
+   "greeting": {
+      "description": "Greeting message",
+      "message": "Hello, My name is $NAME$",
+      "placeholders": {
+         "name": {
+            "content": "$1",
+            "example": "John Doe"
+         }
+      }
+   },
+   "hello": {
+      "description": "Placeholder example",
+      "message": "Hello $1"
+   },
+   "injectButton": {
+      "message": "Click to inject Content Scripts"
+   },
+   "toggleTheme": {
+      "message": "Toggle theme"
+   }
+}

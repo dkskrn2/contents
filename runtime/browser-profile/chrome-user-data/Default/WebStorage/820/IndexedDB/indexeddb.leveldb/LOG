@@ -1,0 +1,7 @@
+2025/11/20-10:59:47.555 43e8 Reusing MANIFEST C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\WebStorage\820\IndexedDB\indexeddb.leveldb/MANIFEST-000001
+2025/11/20-10:59:47.555 43e8 Recovering log #6
+2025/11/20-10:59:47.555 43e8 Reusing old log C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\WebStorage\820\IndexedDB\indexeddb.leveldb/000006.log 
+2025/11/20-10:59:48.518 3f9c Level-0 table #11: started
+2025/11/20-10:59:48.527 3f9c Level-0 table #11: 608 bytes OK
+2025/11/20-10:59:48.532 3f9c Delete type=0 #6
+2025/11/20-10:59:48.533 43e8 Manual compaction at level-0 from '\x00\x05\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x06\x00\x00\x00' @ 0 : 0; will stop at (end)

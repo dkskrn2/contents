@@ -1,0 +1,7 @@
+2026/03/31-20:40:59.202 4e94 Reusing MANIFEST C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_fruits-wine-theta.vercel.app_0.indexeddb.leveldb/MANIFEST-000001
+2026/03/31-20:40:59.203 4e94 Recovering log #3
+2026/03/31-20:40:59.204 4e94 Reusing old log C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_fruits-wine-theta.vercel.app_0.indexeddb.leveldb/000003.log 
+2026/03/31-21:16:27.868 4e94 Level-0 table #5: started
+2026/03/31-21:16:27.877 4e94 Level-0 table #5: 2277 bytes OK
+2026/03/31-21:16:27.890 4e94 Delete type=0 #3
+2026/03/31-21:16:27.892 4e94 Manual compaction at level-0 from (begin) .. (end); will stop at (end)

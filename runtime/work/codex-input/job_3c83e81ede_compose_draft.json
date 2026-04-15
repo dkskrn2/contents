@@ -1,0 +1,46 @@
+{
+  "job_id": "job_3c83e81ede",
+  "content_id": "content_b8e506b147",
+  "step_name": "compose_draft",
+  "prompt": "Generate a first-pass draft for the approved content brief.",
+  "payload": {
+    "brief": {
+      "brief_id": "brief_3c3d7aaa9b",
+      "goal": "lead",
+      "audience": [
+        "operator",
+        "marketer"
+      ],
+      "topic": "content automation runtime draft",
+      "angle": "local-first execution with an approval gate",
+      "hook": "Why does automation break when the operating model comes last?",
+      "core_message": "Channel rendering and approval flow should be separated before full automation.",
+      "cta": "Build the approval-first publishing structure.",
+      "format_family": "insight_post",
+      "channel_plan": [
+        "threads",
+        "linkedin",
+        "website"
+      ],
+      "score": 0.8
+    },
+    "content": {
+      "content_id": "content_b8e506b147",
+      "title": "Local-first content automation operating model",
+      "headline": "Automation without an approval gate breaks at the operating layer",
+      "summary": "Separate Codex drafting, Discord approval, browser image generation, and channel publishers.",
+      "cta": "Build the approval flow before scaling distribution.",
+      "primary_channel": "website",
+      "channel_targets": [
+        "website",
+        "linkedin",
+        "threads"
+      ],
+      "format_family": "insight_post",
+      "status": "drafted",
+      "approval_status": "pending",
+      "revision_number": 0,
+      "created_at": "2026-04-01T02:41:30Z"
+    }
+  }
+}

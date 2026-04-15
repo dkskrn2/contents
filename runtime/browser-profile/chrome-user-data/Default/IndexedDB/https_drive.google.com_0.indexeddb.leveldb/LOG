@@ -1,0 +1,15 @@
+2026/04/02-14:55:38.580 fb0 Reusing MANIFEST C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_drive.google.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/04/02-14:55:38.587 fb0 Recovering log #7266
+2026/04/02-14:55:38.598 fb0 Reusing old log C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_drive.google.com_0.indexeddb.leveldb/007266.log 
+2026/04/02-14:56:01.917 56f4 Compacting 1@0 + 4@1 files
+2026/04/02-14:56:01.971 56f4 Generated table #7273@0: 16296 keys, 2148125 bytes
+2026/04/02-14:56:03.019 56f4 Generated table #7274@0: 1875 keys, 2114680 bytes
+2026/04/02-14:56:03.852 56f4 Generated table #7275@0: 10383 keys, 1623434 bytes
+2026/04/02-14:56:03.884 56f4 Generated table #7276@0: 10015 keys, 151063 bytes
+2026/04/02-14:56:03.884 56f4 Compacted 1@0 + 4@1 files => 6037302 bytes
+2026/04/02-14:56:03.887 56f4 compacted to: files[ 0 4 19 0 0 0 0 ]
+2026/04/02-14:56:03.888 56f4 Delete type=2 #7267
+2026/04/02-14:56:03.888 56f4 Delete type=2 #7268
+2026/04/02-14:56:03.888 56f4 Delete type=2 #7269
+2026/04/02-14:56:03.888 56f4 Delete type=2 #7270
+2026/04/02-14:56:03.888 56f4 Delete type=2 #7271

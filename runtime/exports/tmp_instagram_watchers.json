@@ -1,0 +1,72 @@
+[
+  {
+    "watcher_id": "tmp_alexcattoni",
+    "channel": "instagram",
+    "handle": "@alexcattoni",
+    "display_name": "Alex Cattoni",
+    "tier": "tier_1",
+    "source_url": "https://www.instagram.com/alexcattoni/",
+    "selection_reason": "test",
+    "topic_tags": [
+      "copywriting"
+    ],
+    "collection_strategy": {
+      "method": "watchlist",
+      "text_priority": "caption_first",
+      "media_policy": "ocr_first_card"
+    },
+    "authority": {
+      "followers": null,
+      "subscribers": null,
+      "authority_score": 0,
+      "rank_source": "test"
+    },
+    "engagement": {
+      "engagement_rate": null,
+      "avg_likes": null,
+      "avg_comments": null,
+      "engagement_score": 0
+    },
+    "activity": {
+      "last_ranked_at": "2026-04-10",
+      "posting_window_days": 30,
+      "activity_score": 0
+    },
+    "notes": "test"
+  },
+  {
+    "watcher_id": "tmp_ceo_jin21",
+    "channel": "instagram",
+    "handle": "@ceo_jin21",
+    "display_name": "ceo_jin21",
+    "tier": "tier_1",
+    "source_url": "https://www.instagram.com/ceo_jin21/",
+    "selection_reason": "test",
+    "topic_tags": [
+      "business"
+    ],
+    "collection_strategy": {
+      "method": "watchlist",
+      "text_priority": "caption_first",
+      "media_policy": "ocr_first_card"
+    },
+    "authority": {
+      "followers": null,
+      "subscribers": null,
+      "authority_score": 0,
+      "rank_source": "test"
+    },
+    "engagement": {
+      "engagement_rate": null,
+      "avg_likes": null,
+      "avg_comments": null,
+      "engagement_score": 0
+    },
+    "activity": {
+      "last_ranked_at": "2026-04-10",
+      "posting_window_days": 30,
+      "activity_score": 0
+    },
+    "notes": "test"
+  }
+]

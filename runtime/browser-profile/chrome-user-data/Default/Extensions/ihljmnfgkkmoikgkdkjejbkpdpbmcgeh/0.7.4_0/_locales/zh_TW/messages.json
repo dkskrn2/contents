@@ -1,0 +1,374 @@
+{
+   "TabsInsufficientUrlAvailable": {
+      "message": "可用"
+   },
+   "TabsInsufficientUrlDesc": {
+      "message": "分頁擷取所需的URL數量不足。"
+   },
+   "TabsInsufficientUrlRequired": {
+      "message": "需要"
+   },
+   "TabsInsufficientUrlShortage": {
+      "message": "缺少"
+   },
+   "TabsInsufficientUrlTipText": {
+      "message": "請儲值或關閉部分分頁。"
+   },
+   "TabsInsufficientUrlTitle": {
+      "message": "Advanced URL 不足"
+   },
+   "TabsNoUrlClose": {
+      "message": "關閉"
+   },
+   "TabsNoUrlDesc": {
+      "message": "您已用完分頁擷取的所有額度。"
+   },
+   "TabsNoUrlFAQ": {
+      "message": "如何儲值？"
+   },
+   "TabsNoUrlFAQLink": {
+      "message": "https://help.listly.io/support/faq/credits/i-used-up-all-my-credits-advanced-urls-.-how-do-i-recharge"
+   },
+   "TabsNoUrlRecharge": {
+      "message": "儲值"
+   },
+   "TabsNoUrlTitle": {
+      "message": "Advanced URL 已用完"
+   },
+   "accessCookie": {
+      "description": "",
+      "message": "使用Cookie"
+   },
+   "appDesc": {
+      "message": "免費易用的網頁資料擷取工具。幾個點擊即可擷取網頁資料"
+   },
+   "appName": {
+      "message": "Listly - 網頁資料擷取"
+   },
+   "appTitle": {
+      "message": "網頁轉電子表格"
+   },
+   "availableFreeUsage": {
+      "message": "每月免費10個URLs"
+   },
+   "availableTryforfree": {
+      "message": ""
+   },
+   "availableUnlimited": {
+      "message": "無限制"
+   },
+   "biggerElement": {
+      "message": "[錯誤]\n請選擇另一個元素"
+   },
+   "copyrightDescription": {
+      "message": "大多數圖片有不同的授權條款。請確保您確認是否需要許可來使用或分發下載的圖片，並遵守版權法。"
+   },
+   "copyrightTitle": {
+      "message": "圖片使用與版權聲明"
+   },
+   "createAccount": {
+      "message": "建立帳號"
+   },
+   "databoard": {
+      "message": "資料面板"
+   },
+   "downloadBtn": {
+      "message": "下載"
+   },
+   "editLimitModalConfirm": {
+      "message": "繼續"
+   },
+   "editLimitModalMessage": {
+      "message": "免費方案的\u003Cb>5種智能選項\u003C/b>\u003Cbr>能滿足大多數檔案命名需求"
+   },
+   "editLimitModalNotice": {
+      "message": "高級版提供自定義命名功能"
+   },
+   "editLimitModalTitle": {
+      "message": "想要編輯檔案名稱？"
+   },
+   "editLimitModalUpgrade": {
+      "message": "啟用自訂命名"
+   },
+   "emailAddress": {
+      "message": "電子郵件地址"
+   },
+   "excelOptionTooltip": {
+      "message": "請先選擇「Excel」選項"
+   },
+   "filenameError": {
+      "message": "請為所有圖片命名。"
+   },
+   "filenameOption1": {
+      "message": "原始名稱"
+   },
+   "filenameOption2": {
+      "message": "從Excel"
+   },
+   "filenameOption3": {
+      "message": "僅數字"
+   },
+   "filenameOption4": {
+      "message": "數字 + 原始"
+   },
+   "filenameOption5": {
+      "message": "數字 + Excel"
+   },
+   "filenameOption6": {
+      "message": "數字 + 自訂"
+   },
+   "filenamePlaceholder": {
+      "message": "輸入圖片檔案名稱或從Excel檔案載入\n\n範例：\n檔案名稱_A\n檔案名稱_B\n檔案名稱_C\n..."
+   },
+   "filenamePlaceholderCanvas": {
+      "message": "選擇圖片檔案名稱選項\n\n範例：\n檔案名稱_A\n檔案名稱_B\n檔案名稱_C\n..."
+   },
+   "filenameTitle": {
+      "message": "檔案名稱"
+   },
+   "forgotPassword": {
+      "message": "忘記密碼"
+   },
+   "imgDownHowToUse": {
+      "message": "使用方法"
+   },
+   "imgDownHowToUseLink": {
+      "message": "https://help.listly.io/docs/zh-hant/support/faq-zh-hant/8.-listly-tu-pian-xia-zai-qi"
+   },
+   "imgDownSubTitle": {
+      "message": "一次下載多張圖片 - 保留原始品質、順序，並自訂檔案名稱"
+   },
+   "installedHelloMessage1": {
+      "message": "1. 釘選以便快速存取！"
+   },
+   "installedHelloMessage2": {
+      "message": "2. 只需點擊即可擷取"
+   },
+   "installedHelloVideo": {
+      "description": "file path of hello video",
+      "message": "../../media/on_installed_en.mp4"
+   },
+   "invalidModalBase64": {
+      "message": "以\u003Cb>data:image/\u003C/b>開頭的Base64圖片數據"
+   },
+   "invalidModalClose": {
+      "message": "關閉"
+   },
+   "invalidModalSubtitle": {
+      "message": "圖片URL必須是以下之一："
+   },
+   "invalidModalTitle": {
+      "message": "無效的圖片URL"
+   },
+   "invalidModalWebUrl": {
+      "message": "以\u003Cb>http://\u003C/b>或\u003Cb>https://\u003C/b>開頭的網址"
+   },
+   "loadExcelBtn": {
+      "message": "從Excel載入URLs"
+   },
+   "logIn": {
+      "message": "登入"
+   },
+   "logOut": {
+      "message": "登出"
+   },
+   "loginModalSubtitle": {
+      "message": "立即獲取免費功能"
+   },
+   "loginModalText1": {
+      "message": "一次下載最多50張圖片"
+   },
+   "loginModalText2": {
+      "message": "透過URL和Excel輕鬆重命名圖片"
+   },
+   "loginModalText3": {
+      "message": "以原始網頁品質和格式下載"
+   },
+   "loginModalTitle": {
+      "message": "登入後下載"
+   },
+   "loginRequired": {
+      "message": "請先登入"
+   },
+   "needUpgrade": {
+      "message": "升級方案"
+   },
+   "networkError": {
+      "message": "網路錯誤"
+   },
+   "openTabsConfirmButtonCopy": {
+      "message": "複製"
+   },
+   "openTabsConfirmButtonOpen": {
+      "message": "開啟"
+   },
+   "openTabsConfirmHeaderLinkCopied": {
+      "message": "已複製！"
+   },
+   "openTabsConfirmHeaderLinkCopyFailed": {
+      "message": "複製失敗"
+   },
+   "openTabsConfirmHeaderLinkCopying": {
+      "message": "複製中..."
+   },
+   "openTabsConfirmHeaderLinkSelected": {
+      "message": "已選擇"
+   },
+   "openTabsSettingCancel": {
+      "message": "取消"
+   },
+   "openTabsSettingInstruction1": {
+      "message": "\u003Cstrong>按住\u003Cspan id=\"active-key-name\">Shift\u003C/span>鍵並用滑鼠拖曳\u003C/strong>來選擇連結。"
+   },
+   "openTabsSettingInstruction2": {
+      "message": "選擇後，您可以複製連結或在新分頁中開啟它們。"
+   },
+   "openTabsSettingLabel1": {
+      "message": "啟動鍵："
+   },
+   "openTabsSettingLabel2": {
+      "message": "延遲時間："
+   },
+   "openTabsSettingSave": {
+      "message": "儲存"
+   },
+   "openTabsSettingSecond": {
+      "message": "秒"
+   },
+   "part": {
+      "message": "部分"
+   },
+   "parts": {
+      "message": "部分"
+   },
+   "partsIntro": {
+      "message": "部分擷取介紹"
+   },
+   "partsIntroLink": {
+      "message": "https://help.listly.io/docs/zh-hant/getting-started/extension-features-zh-hant/parts-zh-hant"
+   },
+   "password": {
+      "message": "密碼"
+   },
+   "premiumFeature1": {
+      "message": "無限下載"
+   },
+   "premiumFeature2": {
+      "message": "直接編輯檔案名稱"
+   },
+   "premiumFeatureTitle": {
+      "message": "Light Plan 功能"
+   },
+   "preview": {
+      "message": "預覽"
+   },
+   "previewFilename1": {
+      "message": "01_檔案名稱_A.png"
+   },
+   "previewFilename2": {
+      "message": "02_檔案名稱_B.png"
+   },
+   "previewFilename3": {
+      "message": "03_檔案名稱_C.png"
+   },
+   "previewInvalidUrl": {
+      "message": "無效的URL"
+   },
+   "previewSubTitle": {
+      "message": "前3張圖片（檔案名稱、尺寸、副檔名）"
+   },
+   "readyToDownload": {
+      "message": "準備下載"
+   },
+   "reload": {
+      "message": "重新載入"
+   },
+   "resetBtn": {
+      "message": "重置"
+   },
+   "selectFilenameOption": {
+      "message": "👆 選擇一個檔案名稱選項"
+   },
+   "signInBtn": {
+      "message": "登入"
+   },
+   "signUpBtn": {
+      "message": "註冊"
+   },
+   "stopBtn": {
+      "message": "停止"
+   },
+   "suggestLink": {
+      "message": "https://www.listly.io/contact?about=suggest"
+   },
+   "suggestTitle": {
+      "message": "提供建議"
+   },
+   "tableLike": {
+      "description": "",
+      "message": "表格資料"
+   },
+   "tabsIntro1": {
+      "message": "什麼是多分頁擷取？"
+   },
+   "tabsIntro2": {
+      "message": "免費試用"
+   },
+   "tabsIntroLink": {
+      "message": "https://help.listly.io/docs/zh-hant/getting-started/extension-features-zh-hant/tabs-parts-zh-hant"
+   },
+   "tabsMenuTooltip": {
+      "message": "從多個分頁擷取資料"
+   },
+   "tabsOpen": {
+      "message": "開啟多個分頁"
+   },
+   "unableLogIn": {
+      "message": "登入失敗"
+   },
+   "upgradeModalBtn": {
+      "message": "升級方案"
+   },
+   "upgradeModalTitle": {
+      "message": "\u003Cb class=\"text-uppercase mx-1\">Light Plan\u003C/b> 可用功能"
+   },
+   "upgradeToEdit": {
+      "message": "🔒 編輯名稱"
+   },
+   "urlError": {
+      "message": "無效的URL："
+   },
+   "urlLimitModalConfirm": {
+      "message": "繼續"
+   },
+   "urlLimitModalMessage": {
+      "message": "免費帳戶可一次新增\u003Cbr>\u003Cb>最多50個URLs\u003C/b>"
+   },
+   "urlLimitModalNotice": {
+      "message": "剩餘URLs已被移除"
+   },
+   "urlLimitModalTitle": {
+      "message": "已達URLs上限"
+   },
+   "urlLimitModalUpgrade": {
+      "message": "解鎖無限URLs"
+   },
+   "urlPlaceholder": {
+      "message": "輸入圖片URLs或從Excel檔案載入\n\n範例：\nhttps://example.com/image_1.jpg\nhttps://example.com/image_2.jpg\ndata:image/jpeg;base64,/9j/4... (支援base64輸入)\n..."
+   },
+   "urlTitle": {
+      "message": "圖片URLs"
+   },
+   "verifyEmail": {
+      "message": "請驗證您的電子郵件地址。\u003Cbr>我們剛剛重新發送了一封電子郵件"
+   },
+   "whole": {
+      "message": "整頁"
+   },
+   "wrongEmail": {
+      "message": "電子郵件地址錯誤"
+   },
+   "wrongPassword": {
+      "message": "密碼錯誤"
+   }
+}

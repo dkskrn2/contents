@@ -1,0 +1,8 @@
+[
+  "attempt_id",
+  "content_id",
+  "channel",
+  "delivery_path",
+  "status",
+  "attempt_number"
+]

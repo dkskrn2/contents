@@ -1,0 +1,45 @@
+{
+   "action": {
+      "default_icon": {
+         "16": "/img/icon16.png",
+         "32": "/img/icon32.png"
+      },
+      "default_popup": "/html/popup.html",
+      "default_title": "__MSG_appTitle__"
+   },
+   "background": {
+      "service_worker": "/background.js"
+   },
+   "content_scripts": [ {
+      "all_frames": true,
+      "css": [ "/css/content_script.css" ],
+      "js": [ "/js/lib/jquery/jquery-3.7.1.min.js", "/js/lib/selector/optimal-select.min.js", "/js/lib/selector/finder.js", "/js/lib/selector/css-selector-generator.js", "/dist/content_script.bundle.js", "/dist/process_all_tabs.bundle.js", "/dist/process_part_tabs.bundle.js" ],
+      "match_about_blank": true,
+      "matches": [ "file:///*.html", "http://*/*", "https://*/*" ],
+      "run_at": "document_end"
+   } ],
+   "content_security_policy": {
+      "extension_pages": "script-src 'self'; object-src 'self'"
+   },
+   "default_locale": "en",
+   "description": "__MSG_appDesc__",
+   "homepage_url": "https://www.listly.io",
+   "host_permissions": [ "file:///*.html", "http://*/*", "https://*/*" ],
+   "icons": {
+      "128": "/img/icon128.png",
+      "16": "/img/icon16.png",
+      "32": "/img/icon32.png",
+      "48": "/img/icon48.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEApWh8FtJtHqNIXNAIuBQ4Aj+rAuzW02WOPkvDAe5kAFO83b2p/4LV3We0mpt/6g9Ca0Tk49HagW69MFS9KXgC7VlRRdbPXeN9iw/qJBoTSHgoo/rRskpnUVPatLC68I94vGvnnBS7KBecSz4ItiJhh5DfuJdtPKnZcVDFN7H0xARzM4WOZmXUKpUu9kyBbU9AO1R/4A3gPeTfdfeZAoTZux/pm/08YAfqY11HZZpCRIv8IBugab5Cx7Qx6uJRvbOKvboCKnw40W3jGOp0p2gWi5nwJGS8ziyRQwQdvRDUyqEDV5pjYGJDa/Lfu2VDV514vsLO+chLyEk8r/cH2hD8WwIDAQAB",
+   "manifest_version": 3,
+   "name": "__MSG_appName__",
+   "permissions": [ "activeTab", "tabs", "scripting", "storage", "cookies", "unlimitedStorage" ],
+   "short_name": "Listly",
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "0.7.4",
+   "web_accessible_resources": [ {
+      "matches": [ "\u003Call_urls>" ],
+      "resources": [ "/html/loading/iframe.html", "/html/sidepanel/iframe.html", "/addon/open-links/html/openlinks_setting_iframe.html", "/addon/open-links/html/openlinks_confirm_iframe.html", "/addon/tabs/html/url_insufficient_iframe.html", "/addon/tabs/html/url_zero_iframe.html" ]
+   } ]
+}

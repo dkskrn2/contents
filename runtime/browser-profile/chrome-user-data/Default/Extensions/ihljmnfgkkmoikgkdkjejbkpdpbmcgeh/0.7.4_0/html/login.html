@@ -1,0 +1,123 @@
+<p class="header mb-3">
+	<a href="https://listly.io/pricing" target="_blank" id="subscription">
+		<span id="service">FREE</span>
+	</a>
+	<a href="https://listly.io/pricing" target="_blank" id="usage">
+		<span id="available"></span>
+	</a>
+</p>
+
+<!--<div class="divider"></div>-->
+
+<div class="my-4" id="notice">
+	<a href="#" target="_blank" class="text-black text-decoration-none" id="notice_link">
+		<div class="text-truncate text-center" style="max-width: 270px;" id="notice_title"></div>
+	</a>
+</div>
+
+<div class="pc-tab">
+	<input checked="checked" id="listly-one-anon" type="radio" name="pct" />
+	<input id="listly-tabs-anon" type="radio" name="pct" />
+	<nav>
+		<ul>
+		<li class="listly-one-anon">
+			<label for="listly-one-anon">Basic</label>
+		</li>
+		<li class="listly-tabs-anon">
+			<label for="listly-tabs-anon" class="hovertext" data-hover="__MSG_tabsMenuTooltip__">Tabs</label>
+		</li>
+		</ul>
+	</nav>
+	<section>
+		<div class="listly-one-anon">
+		</div>
+		<div class="listly-tabs-anon">
+		</div>
+	</section>
+</div>
+
+<div class="listly-main px-3">
+	<div id="tabs-introduction">
+		<a href="__MSG_tabsIntroLink__" target="_blank">
+			<strong>__MSG_tabsIntro1__</strong>
+		</a>
+	</div>
+<!--	<div id="parts-introduction">-->
+<!--		<a href="__MSG_partsIntroLink__" target="_blank">-->
+<!--			<strong>__MSG_partsIntro1__</strong> &nbsp;__MSG_partsIntro2__-->
+<!--		</a>-->
+<!--	</div>-->
+
+	<div class="options">
+		<div class="toggle-left" id="try-table-toggle-left">
+			<span class="toggle-label">__MSG_tableLike__</span>
+		</div>
+		<div class="toggle-right">
+			<label class="toggle text-left" id="try-table-toggle">
+				<input class="toggle-checkbox" type="checkbox">
+				<div class="toggle-switch"></div>
+			</label>
+		</div>
+		<div class="toggle-left" id="try-access-cookie-left">
+			<span class="toggle-label">__MSG_accessCookie__</span>
+		</div>
+		<div class="toggle-right">
+			<label class="toggle text-center" id="try-access-cookie">
+				<input class="toggle-checkbox" type="checkbox">
+				<div class="toggle-switch dark"></div>
+			</label>
+		</div>
+	</div>
+
+	<!--<div class="divider"></div>-->
+
+	<div class="buttons-container">
+		<ul class="selector" id="one-tabs-anon">
+			<li>
+				<button type="button" class="listly-button" id="try-listly"><strong>__MSG_whole__</strong></button>
+			</li>
+			<li>
+				<button type="button" class="listly-button" id="try-listly-part"><strong>__MSG_parts__</strong></button>
+			</li>
+			<!--<li>-->
+				<!--<button type="button" class="listly-button review-button" id="review-button">-->
+					<!--Rate Us-->
+				<!--</button>-->
+			<!--</li>-->
+		</ul>
+
+		<ul class="selector" id="multi-tabs-anon">
+			<li>
+				<button type="button" class="listly-button" id="listly-tabs-open">
+					<strong class="strong-text">__MSG_tabsOpen__</strong>
+				</button>
+			</li>
+<!--			<li>-->
+<!--				<button type="button" class="listly-button disabled" id="try-listly-all-tabs"><strong>__MSG_whole__</strong></button>-->
+<!--			</li>-->
+			<li>
+				<button type="button" class="listly-button" id="try-listly-part-tabs" style="margin-bottom: 0px;"><strong>__MSG_parts__</strong></button>
+			</li>
+		</ul>
+	</div>
+</div>
+
+<!--<div class="divider-bottom"></div>-->
+
+<div id="login">
+	<p id="login-error"></p>
+	<form id="login_form" method="post" action="">
+		<div class="form_group">
+			<input id="email-field" type="text" class="listly-field" name="email" value="" placeholder="__MSG_emailAddress__">
+		</div>
+		<div class="form_group">
+			<input id="password-field" type="password" class="listly-field" name="password" value="" placeholder="__MSG_password__">
+		</div>
+		<input id="login_button" class="listly-button" type="submit" name="commit" value="__MSG_logIn__">
+	</form>
+
+	<p id="login_footer">
+		<a id="forgot_password" href="#">__MSG_forgotPassword__</a>
+		<a id="create_account" href="#">__MSG_createAccount__</a>
+	</p>
+</div>

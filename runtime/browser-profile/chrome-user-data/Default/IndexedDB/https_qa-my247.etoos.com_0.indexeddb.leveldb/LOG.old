@@ -1,0 +1,7 @@
+2026/03/30-13:43:40.748 2cd8 Reusing MANIFEST C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_qa-my247.etoos.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/03/30-13:43:40.749 2cd8 Recovering log #3
+2026/03/30-13:43:40.749 2cd8 Reusing old log C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_qa-my247.etoos.com_0.indexeddb.leveldb/000003.log 
+2026/03/30-16:13:29.992 2bd4 Level-0 table #5: started
+2026/03/30-16:13:29.996 2bd4 Level-0 table #5: 1943 bytes OK
+2026/03/30-16:13:30.001 2bd4 Delete type=0 #3
+2026/03/30-16:13:30.001 2bd4 Manual compaction at level-0 from (begin) .. (end); will stop at (end)

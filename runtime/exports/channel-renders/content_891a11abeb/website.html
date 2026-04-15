@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>문제는 실행보다 구조에 있다: automation</title>
+<style>
+:root{
+  --graphite:#12161c;
+  --charcoal:#201c18;
+  --ivory:#f7f3eb;
+  --mist:#ece5d7;
+  --copper:#b86b3e;
+  --sage:#6d7c68;
+  --slate:#31424f;
+  --panel:#fffdf8;
+  --border:rgba(18,22,28,.10);
+  --muted:#5b554d;
+  --shadow:0 22px 60px rgba(18,22,28,.12);
+  --font-ui:"Pretendard Variable","Pretendard","SUIT Variable","SUIT","Noto Sans KR",system-ui,sans-serif;
+  --font-display:"MaruBuri","Noto Serif KR",Georgia,serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  font-family:var(--font-ui);
+  color:var(--charcoal);
+  background:
+    radial-gradient(circle at 0% 0%, rgba(184,107,62,.16), transparent 26%),
+    radial-gradient(circle at 100% 12%, rgba(109,124,104,.12), transparent 22%),
+    linear-gradient(180deg,var(--ivory) 0%, #efe7da 100%);
+}
+h1,h2,h3,.website-kicker,.website-side-label{font-family:var(--font-display)}
+.content-shell{width:min(100%,1160px);margin:0 auto;padding:34px 20px 64px}
+.website-article{position:relative}
+.website-orbit{
+  position:absolute;right:0;top:12px;width:220px;height:220px;border-radius:50%;
+  background:linear-gradient(135deg,rgba(184,107,62,.18),rgba(49,66,79,.04));
+  filter:blur(24px);pointer-events:none;
+}
+.website-frame{
+  position:relative;
+  border:1px solid var(--border);
+  border-radius:28px;
+  overflow:hidden;
+  background:rgba(255,253,248,.88);
+  backdrop-filter:blur(12px);
+  box-shadow:var(--shadow);
+}
+.website-hero{
+  display:grid;
+  grid-template-columns:minmax(0,1.35fr) minmax(280px,.85fr);
+  gap:28px;
+  padding:42px 40px 28px;
+  background:linear-gradient(180deg,rgba(255,255,255,.30),rgba(236,229,215,.30));
+  border-bottom:1px solid var(--border);
+}
+.website-kicker{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:8px 12px;border-radius:999px;
+  background:var(--graphite);color:var(--ivory);
+  font-size:12px;letter-spacing:.14em;text-transform:uppercase;
+}
+.website-kicker::before{
+  content:"";width:8px;height:8px;border-radius:50%;background:var(--copper);
+}
+.website-hero h1{
+  margin:18px 0 14px;
+  font-size:clamp(38px,5vw,66px);
+  line-height:.93;
+  max-width:10ch;
+}
+.website-dek{
+  margin:0;
+  max-width:760px;
+  font-size:18px;
+  line-height:1.72;
+  color:var(--muted);
+}
+.website-meta-panel{
+  display:grid;
+  gap:12px;
+  align-content:end;
+}
+.website-meta-card{
+  padding:18px 18px 20px;
+  border-radius:20px;
+  background:var(--panel);
+  border:1px solid var(--border);
+}
+.website-side-label{
+  display:block;
+  margin-bottom:8px;
+  font-size:11px;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color:var(--slate);
+}
+.website-meta-card strong{
+  display:block;
+  margin-bottom:8px;
+  font-size:20px;
+  line-height:1.2;
+}
+.website-meta-card p{
+  margin:0;
+  color:var(--muted);
+  line-height:1.65;
+}
+.website-signal-rail{
+  display:flex;gap:10px;flex-wrap:wrap;margin-top:18px;
+}
+.website-signal-rail span{
+  padding:8px 11px;border-radius:999px;
+  background:rgba(49,66,79,.08);color:var(--slate);font-size:13px;
+}
+.website-intro-card,.website-block,.website-cta-panel{
+  margin:22px;
+  border:1px solid var(--border);
+  border-radius:22px;
+  background:var(--panel);
+}
+.website-intro-card{
+  padding:22px 24px 24px;
+  background:linear-gradient(180deg,#fffaf2,#fffdf8);
+}
+.website-intro-card p{
+  margin:0;
+  font-size:23px;
+  line-height:1.58;
+}
+.website-block{
+  display:grid;
+  grid-template-columns:180px minmax(0,1fr);
+  gap:24px;
+  padding:24px;
+}
+.website-block h2,.website-cta-panel h2{
+  margin:0;
+  font-size:clamp(22px,3vw,32px);
+  line-height:1.08;
+}
+.website-block p,.website-cta-panel p{
+  margin:0;
+  color:#433c34;
+  font-size:17px;
+  line-height:1.78;
+}
+.website-block-copy{display:grid;gap:10px}
+.website-block-copy::before{
+  content:"";width:54px;height:3px;border-radius:999px;background:var(--copper);
+}
+.website-block-cta,.website-cta-panel{
+  background:linear-gradient(135deg,var(--graphite),#2a2420);
+  color:var(--ivory);
+}
+.website-block-cta p,.website-cta-panel p{color:#e8dece}
+.website-cta-panel{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) 220px;
+  gap:20px;
+  align-items:end;
+  padding:24px;
+}
+.website-cta-panel aside{
+  display:grid;gap:10px;
+}
+.website-cta-panel aside span{
+  padding:10px 12px;border-radius:14px;
+  background:rgba(255,255,255,.10);
+  color:#f5e8d5;font-size:13px;
+}
+@media (max-width: 860px){
+  .content-shell{padding:20px 14px 40px}
+  .website-hero{grid-template-columns:1fr;padding:28px 18px 18px}
+  .website-intro-card,.website-block,.website-cta-panel{margin:14px}
+  .website-intro-card{padding:18px}
+  .website-intro-card p{font-size:18px}
+  .website-block{
+    grid-template-columns:1fr;
+    gap:14px;
+    padding:18px;
+  }
+  .website-cta-panel{
+    grid-template-columns:1fr;
+    padding:18px;
+  }
+}
+</style>
+</head>
+<body class="theme-website">
+<main class="content-shell website-article" data-layout="website-v3">
+<section class="website-orbit"></section>
+<article class="website-frame">
+<header class="website-hero">
+  <section>
+    <span class="website-kicker">Growthline Strategic Memo</span>
+    <h1>문제는 실행보다 구조에 있다: automation</h1>
+    <p class="website-dek">Brief 기반의 기본 초안입니다.</p>
+    <div class="website-signal-rail">
+      <span>Diagnostic lens</span>
+      <span>Commercial movement</span>
+      <span>article</span>
+    </div>
+  </section>
+  <aside class="website-meta-panel">
+    <section class="website-meta-card">
+      <span class="website-side-label">Working Note</span>
+      <strong>Clear structure before more volume</strong>
+      <p>One source, one thesis, one next move. The page should read like a decision memo, not a blog filler layout.</p>
+    </section>
+    <section class="website-meta-card">
+      <span class="website-side-label">Review Mode</span>
+      <strong>Readable under pressure</strong>
+      <p>Sections stay compact, scan-first, and presentation-ready across desktop and mobile widths.</p>
+    </section>
+  </aside>
+</header>
+<section class="website-intro-card">
+  <p>Brief 기반의 기본 초안입니다.</p>
+</section>
+<section class="website-block website-block-section" data-block="section"><h2>핵심 메시지</h2><p>문제는 실행보다 구조에 있다: automation</p></section>
+<section class="website-block website-block-section" data-block="section"><h2>왜 중요한가</h2><p>Teams often automate publishing before they design approval and review boundaries.</p></section>
+<section class="website-block website-block-section" data-block="section"><h2>실무 적용</h2><p>manual stub extraction from source input</p></section>
+<section class="website-block website-block-cta"><h2>다음 액션</h2><p>이 구조를 기준으로 현재 운영 방식을 점검해보세요.</p></section>
+<footer class="website-cta-panel">
+  <section class="website-cta-copy">
+    <span class="website-kicker">Next Decision</span>
+    <h2>이 구조를 기준으로 현재 운영 방식을 점검해보세요.</h2>
+    <p>Signal, structure, and action path should stay tied together so the content can move from memo to execution without losing shape.</p>
+  </section>
+  <aside>
+    <span>Signal audit</span>
+    <span>Decision support</span>
+    <span>Execution path</span>
+  </aside>
+</footer>
+</article>
+</main>
+</body>
+</html>

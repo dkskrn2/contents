@@ -1,0 +1,44 @@
+{
+  "job_id": "job_ig_carousel_199a46444dcd",
+  "content_id": "ig_carousel_199a46444dcd",
+  "step_name": "generate_brief",
+  "prompt": "Create a normalized content brief from the pattern signal. Use the router suggestion as a constraint, not as boilerplate. Return concise channel-ready planning fields only. Sources may be in any language, but every user-facing output field in the brief must be written in Korean.",
+  "payload": {
+    "signal": {
+      "source_id": "ig_carousel_199a46444dcd",
+      "topic": "Client trust-building for sales or discovery calls",
+      "angle": "Practical one-liners can make skeptical clients trust you faster, but lasting confidence comes from using client-acquisition methods aligned with your personality and strengths.",
+      "hook_type": "checklist",
+      "format_type": "carousel",
+      "evidence_type": "experiential advice with tactical examples and soft CTA",
+      "tone": "confident, coaching, encouraging",
+      "visual_style": "bold personal-brand carousel with text-heavy slides and authority-led cover headline",
+      "cta_type": "comment-to-get-link lead magnet",
+      "estimated_depth": "light",
+      "summary": "An Instagram carousel teaching five trust-building one-liners for skeptical clients, framed as a confidence and authenticity lesson, then converted into a quiz lead magnet about the best client-finding method for your personality.",
+      "channel_fit": [
+        "instagram",
+        "linkedin",
+        "threads"
+      ],
+      "confidence": 0.9,
+      "extracted_at": "2026-04-10T12:03:47Z"
+    },
+    "router_suggestion": {
+      "goal": "reach",
+      "audience": [
+        "operator",
+        "marketer"
+      ],
+      "channel_plan": [
+        "instagram",
+        "linkedin",
+        "threads"
+      ],
+      "format_family": "carousel",
+      "hook": "이 항목부터 점검해보자: Client trust-building for sales or discovery calls",
+      "cta": "원하면 이 구조를 더 짧게 정리해드릴게요.",
+      "score_hint": 0.9
+    }
+  }
+}

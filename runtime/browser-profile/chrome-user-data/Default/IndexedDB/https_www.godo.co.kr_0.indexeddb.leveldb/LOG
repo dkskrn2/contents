@@ -1,0 +1,6 @@
+2026/04/02-11:35:06.954 47d4 Creating DB C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_www.godo.co.kr_0.indexeddb.leveldb since it was missing.
+2026/04/02-11:35:06.975 47d4 Reusing MANIFEST C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_www.godo.co.kr_0.indexeddb.leveldb/MANIFEST-000001
+2026/04/02-11:35:11.090 47d4 Level-0 table #5: started
+2026/04/02-11:35:11.095 47d4 Level-0 table #5: 1097 bytes OK
+2026/04/02-11:35:11.102 47d4 Delete type=0 #3
+2026/04/02-11:35:11.103 47d4 Manual compaction at level-0 from (begin) .. (end); will stop at (end)

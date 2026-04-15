@@ -1,0 +1,334 @@
+{
+   "alertChromeInternal": {
+      "description": "Internal page warning",
+      "message": "Ne fonctionne pas sur les pages internes de Chrome/Edge."
+   },
+   "alertExtensionError": {
+      "description": "General error message",
+      "message": "Une erreur s'est produite lors de l'exécution de l'extension.\nVeuillez vérifier la console."
+   },
+   "alertRestrictedPage": {
+      "description": "Restricted page warning",
+      "message": "Impossible d'utiliser l'extension sur cette page.\n(Page restreinte)"
+   },
+   "alertStorePage": {
+      "description": "Store page warning",
+      "message": "Ne fonctionne pas sur les pages du store."
+   },
+   "calcClose": {
+      "description": "Close button",
+      "message": "Fermer"
+   },
+   "calcConfirm": {
+      "description": "Confirm button",
+      "message": "Confirmer"
+   },
+   "calcHeight": {
+      "description": "Height label",
+      "message": "Height"
+   },
+   "calcHeightPlaceholder": {
+      "description": "Espace réservé pour le champ de saisie de hauteur",
+      "message": "par ex. 48"
+   },
+   "calcResults": {
+      "description": "Results title",
+      "message": "Results"
+   },
+   "calcStandard": {
+      "description": "Standard label",
+      "message": "Standard"
+   },
+   "calcTitle": {
+      "description": "Calculator title",
+      "message": "Calcul manuel"
+   },
+   "calcWidth": {
+      "description": "Width label",
+      "message": "Width"
+   },
+   "calcWidthPlaceholder": {
+      "description": "Espace réservé pour le champ de saisie de largeur",
+      "message": "par ex. 48"
+   },
+   "contextMenuCalc": {
+      "description": "Context menu item",
+      "message": "Ouvrir la calculatrice manuelle"
+   },
+   "contrastRatioLabel": {
+      "description": "Contrast ratio label",
+      "message": "Contrast Ratio"
+   },
+   "cssPixelSize": {
+      "description": "CSS pixel unit",
+      "message": "CSS pixels"
+   },
+   "errorCalcInit": {
+      "description": "Calculator initialization error",
+      "message": "Échec de l'initialisation de la calculatrice."
+   },
+   "errorCalculation": {
+      "description": "Calculation error",
+      "message": "Une erreur s'est produite lors du calcul."
+   },
+   "errorInputValidation": {
+      "description": "Input validation error",
+      "message": "Seuls les nombres positifs sont autorisés."
+   },
+   "errorInvalidInput": {
+      "description": "Invalid input error",
+      "message": "Valeur d'entrée invalide."
+   },
+   "errorMissingElement": {
+      "description": "Element missing error",
+      "message": "Élément requis introuvable."
+   },
+   "errorResultDisplay": {
+      "description": "Result display error",
+      "message": "Erreur lors de l'affichage des résultats."
+   },
+   "errorStorage": {
+      "description": "Storage error",
+      "message": "Impossible de lire les données du stockage."
+   },
+   "errorUIInit": {
+      "description": "UI initialization error",
+      "message": "Échec de l'initialisation de l'interface."
+   },
+   "extDescription": {
+      "description": "Extension description",
+      "message": "Outil de mesure des critères opérables KWCAG 2.1.3"
+   },
+   "extName": {
+      "description": "Extension name",
+      "message": "KWCAG A11y Inspector"
+   },
+   "introDesc1": {
+      "description": "Introduction description 1",
+      "message": "Fournit des fonctionnalités pour mesurer les éléments de test opérables 2.1.3 de KWCAG 2.1"
+   },
+   "introDesc2": {
+      "description": "Introduction description 2",
+      "message": "Vérification de la taille cible WCAG 2.2: Affichage en temps réel de la conformité WCAG 2.5.8 (AA) et 2.5.5 (AAA)"
+   },
+   "introDesc3": {
+      "description": "Introduction description 3",
+      "message": "Standard : box + padding + border"
+   },
+   "introTip": {
+      "description": "Tip label",
+      "message": "astuce"
+   },
+   "introWarning1": {
+      "description": "Introduction warning 1",
+      "message": "* Note : Malheureusement, en raison des caractéristiques de Chrome, le contenu à l'intérieur des iframe/frame ne peut pas être vérifié."
+   },
+   "introWarning2": {
+      "description": "Introduction warning 2",
+      "message": "* Vous pouvez ouvrir la calculatrice manuelle depuis le menu contextuel affiché lors d'un clic droit."
+   },
+   "kwcag213Label": {
+      "description": "KWCAG 2.1.3 minimum size label",
+      "message": "KWCAG 2.1.3"
+   },
+   "menuIntro": {
+      "description": "Introduction menu",
+      "message": "Introduction"
+   },
+   "menuReferences": {
+      "description": "References menu",
+      "message": "Références"
+   },
+   "menuSettings": {
+      "description": "Settings menu",
+      "message": "Paramètres"
+   },
+   "menuShortcuts": {
+      "description": "Shortcuts menu",
+      "message": "Raccourcis"
+   },
+   "menuSupport": {
+      "description": "Support menu",
+      "message": "Support"
+   },
+   "optionContent": {
+      "description": "Options content title",
+      "message": "Contenu des options"
+   },
+   "optionMenu": {
+      "description": "Options menu title",
+      "message": "Menu des options"
+   },
+   "optionPageTitle": {
+      "description": "Options page title",
+      "message": "KWCAG A11y Inspector - Options"
+   },
+   "optionVersion": {
+      "description": "Version label",
+      "message": "Version"
+   },
+   "pauseMessage": {
+      "description": "Pause message",
+      "message": "En pause. Appuyez sur ESC pour reprendre."
+   },
+   "refBasedOn": {
+      "description": "CSSViewer reference description",
+      "message": "Construit sur la base de CSSViewer."
+   },
+   "refContrast": {
+      "description": "WebAIM reference description",
+      "message": "La fonction de vérification du contraste fait référence au Color Contrast Checker de WebAIM."
+   },
+   "refDiagonal": {
+      "description": "Diagonal tool reference description",
+      "message": "Référence la méthode de diagnostic de l'outil diagonal de composant d'accessibilité."
+   },
+   "refMoreLink": {
+      "description": "More link text",
+      "message": "plus"
+   },
+   "refPageRuler": {
+      "description": "Page Ruler reference description",
+      "message": "L'idée de calculer les éléments avec largeur/hauteur automatique provient de Page Ruler."
+   },
+   "reportTranslationError": {
+      "description": "Report translation error link",
+      "message": "Signaler une erreur de traduction"
+   },
+   "resumeMessage": {
+      "description": "Resume message",
+      "message": "Repris."
+   },
+   "settingBoxCheck": {
+      "description": "Box model check setting label",
+      "message": "Box Model Check"
+   },
+   "settingContrastCheck": {
+      "description": "Contrast check setting label",
+      "message": "Vérification du contraste"
+   },
+   "settingLineTypeDashed": {
+      "description": "Dashed line label",
+      "message": "Tirets"
+   },
+   "settingLineTypeDotted": {
+      "description": "Dotted line label",
+      "message": "Points"
+   },
+   "settingLineTypeSolid": {
+      "description": "Solid line label",
+      "message": "Solide"
+   },
+   "settingLinkMode": {
+      "description": "Link mode setting label",
+      "message": "Mode lien"
+   },
+   "settingLinkModeDesc": {
+      "description": "Link mode description",
+      "message": "- Vérifier uniquement jusqu'aux éléments parents"
+   },
+   "settingLinkModeOff": {
+      "description": "Link mode OFF label",
+      "message": "DÉSACTIVÉ (tous les éléments)"
+   },
+   "settingLinkModeOn": {
+      "description": "Link mode ON label",
+      "message": "ACTIVÉ (limité aux éléments a, button, input)"
+   },
+   "settingMonitor": {
+      "description": "Monitor setting label",
+      "message": "Standard du moniteur"
+   },
+   "settingOff": {
+      "description": "OFF label",
+      "message": "DÉSACTIVÉ"
+   },
+   "settingOn": {
+      "description": "ON label",
+      "message": "ACTIVÉ"
+   },
+   "settingResolution": {
+      "description": "Resolution setting label",
+      "message": "Standard de résolution"
+   },
+   "settingSaveButton": {
+      "description": "Save settings button",
+      "message": "Enregistrer les paramètres"
+   },
+   "settingSaved": {
+      "description": "Settings saved message",
+      "message": "Paramètres enregistrés avec succès."
+   },
+   "settingSelectorBorder": {
+      "description": "Selector border setting label",
+      "message": "Bordure du sélecteur"
+   },
+   "settingSelectorColor": {
+      "description": "Selector color setting label",
+      "message": "Couleur du sélecteur"
+   },
+   "settingSelectorLine": {
+      "description": "Selector line setting label",
+      "message": "Ligne de sélecteur"
+   },
+   "settingTargetSizeCheck": {
+      "description": "Target size check setting label",
+      "message": "Target Size Check (WCAG 2.2)"
+   },
+   "shortcutDesc": {
+      "description": "Shortcut description",
+      "message": "L'utilisation de raccourcis est plus pratique."
+   },
+   "shortcutEsc": {
+      "description": "ESC shortcut description",
+      "message": "Pause / Reprendre (disponible lorsqu'activé)"
+   },
+   "supportDesc": {
+      "description": "Support description",
+      "message": "N'hésitez pas à nous contacter si vous avez des questions ou des suggestions d'amélioration."
+   },
+   "supportLink": {
+      "description": "Contact link text",
+      "message": "Nous contacter"
+   },
+   "targetSizeEnhanced": {
+      "description": "Enhanced target size label",
+      "message": "Target Size (Enhanced)"
+   },
+   "targetSizeFail": {
+      "description": "Target size requirement failed",
+      "message": "Fail"
+   },
+   "targetSizeInfo": {
+      "description": "Target size check section label",
+      "message": "Target Size Check"
+   },
+   "targetSizeMinimum": {
+      "description": "Minimum target size label",
+      "message": "Target Size (Minimum)"
+   },
+   "targetSizePass": {
+      "description": "Target size requirement passed",
+      "message": "Pass"
+   },
+   "translationDisclaimer": {
+      "description": "Translation disclaimer",
+      "message": "Les traductions sont fournies par traduction automatique et peuvent contenir des erreurs. Veuillez signaler toute inexactitude."
+   },
+   "wcag143AAALabel": {
+      "description": "WCAG 1.4.3 contrast Level AAA label",
+      "message": "WCAG 1.4.3 (AAA)"
+   },
+   "wcag143AALabel": {
+      "description": "WCAG 1.4.3 contrast Level AA label",
+      "message": "WCAG 1.4.3 (AA)"
+   },
+   "wcag255Label": {
+      "description": "WCAG 2.5.5 Target Size Enhanced label",
+      "message": "WCAG 2.5.5 (AAA)"
+   },
+   "wcag258Label": {
+      "description": "WCAG 2.5.8 Target Size Minimum label",
+      "message": "WCAG 2.5.8 (AA)"
+   }
+}

@@ -1,0 +1,16 @@
+{
+  "count": 1,
+  "channel": "instagram",
+  "sources": [
+    {
+      "status": "stored",
+      "source_id": "ig_carousel_3b2f77b3d9e7",
+      "source_url": "https://www.instagram.com/p/DW4adUBlBc5/",
+      "slide_count": 2,
+      "report_json_path": "C:\\Users\\dkskr\\OneDrive\\111\\contents\\runtime\\cache\\instagram-carousel\\reports\\ig_carousel_3b2f77b3d9e7.json",
+      "report_md_path": "C:\\Users\\dkskr\\OneDrive\\111\\contents\\runtime\\cache\\instagram-carousel\\normalized\\ig_carousel_3b2f77b3d9e7.md",
+      "raw_capture_path": "C:\\Users\\dkskr\\OneDrive\\111\\contents\\runtime\\cache\\instagram-carousel\\raw-capture\\ig_carousel_3b2f77b3d9e7.html",
+      "body_length": 1454
+    }
+  ]
+}

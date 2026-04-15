@@ -1,0 +1,15 @@
+2026/03/25-13:45:34.865 536c Reusing MANIFEST C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_openai.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/03/25-13:45:34.865 536c Recovering log #4
+2026/03/25-13:45:34.866 536c Reusing old log C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_openai.com_0.indexeddb.leveldb/000004.log 
+2026/03/25-13:54:06.965 536c Level-0 table #8: started
+2026/03/25-13:54:06.971 536c Level-0 table #8: 530 bytes OK
+2026/03/25-13:54:06.977 536c Delete type=0 #4
+2026/03/25-13:54:06.977 536c Manual compaction at level-0 from (begin) .. (end); will stop at (end)
+2026/03/25-13:54:06.977 536c Manual compaction at level-1 from (begin) .. (end); will stop at '\x00\x01\x01\x02\x01\x19\x00g\x00p\x00t\x00w\x00-\x00d\x00o\x00c\x00s\x00-\x00s\x00u\x00g\x00g\x00e\x00s\x00t\x00i\x00o\x00n\x00s\x00-\x00t\x00t\x00l' @ 132 : 1
+2026/03/25-13:54:06.978 536c Compacting 1@1 + 1@2 files
+2026/03/25-13:54:06.981 536c Generated table #9@1: 42 keys, 915 bytes
+2026/03/25-13:54:06.981 536c Compacted 1@1 + 1@2 files => 915 bytes
+2026/03/25-13:54:06.985 536c compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/03/25-13:54:06.986 536c Delete type=2 #5
+2026/03/25-13:54:06.986 536c Delete type=2 #8
+2026/03/25-13:54:06.986 536c Manual compaction at level-1 from '\x00\x01\x01\x02\x01\x19\x00g\x00p\x00t\x00w\x00-\x00d\x00o\x00c\x00s\x00-\x00s\x00u\x00g\x00g\x00e\x00s\x00t\x00i\x00o\x00n\x00s\x00-\x00t\x00t\x00l' @ 132 : 1 .. (end); will stop at (end)

@@ -1,0 +1,334 @@
+{
+   "alertChromeInternal": {
+      "description": "Internal page warning",
+      "message": "Не работает на внутренних страницах Chrome/Edge."
+   },
+   "alertExtensionError": {
+      "description": "General error message",
+      "message": "Произошла ошибка при выполнении расширения.\nПожалуйста, проверьте консоль."
+   },
+   "alertRestrictedPage": {
+      "description": "Restricted page warning",
+      "message": "Невозможно использовать расширение на этой странице.\n(Ограниченная страница)"
+   },
+   "alertStorePage": {
+      "description": "Store page warning",
+      "message": "Не работает на страницах магазина."
+   },
+   "calcClose": {
+      "description": "Close button",
+      "message": "Закрыть"
+   },
+   "calcConfirm": {
+      "description": "Confirm button",
+      "message": "Подтвердить"
+   },
+   "calcHeight": {
+      "description": "Height label",
+      "message": "Height"
+   },
+   "calcHeightPlaceholder": {
+      "description": "Заполнитель для поля ввода высоты",
+      "message": "напр. 48"
+   },
+   "calcResults": {
+      "description": "Results title",
+      "message": "Results"
+   },
+   "calcStandard": {
+      "description": "Standard label",
+      "message": "Стандарт"
+   },
+   "calcTitle": {
+      "description": "Calculator title",
+      "message": "Ручной расчет"
+   },
+   "calcWidth": {
+      "description": "Width label",
+      "message": "Width"
+   },
+   "calcWidthPlaceholder": {
+      "description": "Заполнитель для поля ввода ширины",
+      "message": "напр. 48"
+   },
+   "contextMenuCalc": {
+      "description": "Context menu item",
+      "message": "Открыть ручной калькулятор"
+   },
+   "contrastRatioLabel": {
+      "description": "Contrast ratio label",
+      "message": "Contrast Ratio"
+   },
+   "cssPixelSize": {
+      "description": "CSS pixel unit",
+      "message": "CSS pixels"
+   },
+   "errorCalcInit": {
+      "description": "Calculator initialization error",
+      "message": "Не удалось инициализировать калькулятор."
+   },
+   "errorCalculation": {
+      "description": "Calculation error",
+      "message": "Произошла ошибка во время расчета."
+   },
+   "errorInputValidation": {
+      "description": "Input validation error",
+      "message": "Допускаются только положительные числа."
+   },
+   "errorInvalidInput": {
+      "description": "Invalid input error",
+      "message": "Неверное значение ввода."
+   },
+   "errorMissingElement": {
+      "description": "Element missing error",
+      "message": "Необходимый элемент не найден."
+   },
+   "errorResultDisplay": {
+      "description": "Result display error",
+      "message": "Ошибка при отображении результатов."
+   },
+   "errorStorage": {
+      "description": "Storage error",
+      "message": "Не удается прочитать данные из хранилища."
+   },
+   "errorUIInit": {
+      "description": "UI initialization error",
+      "message": "Не удалось инициализировать интерфейс."
+   },
+   "extDescription": {
+      "description": "Extension description",
+      "message": "Инструмент измерения рабочих критериев KWCAG 2.1.3"
+   },
+   "extName": {
+      "description": "Extension name",
+      "message": "KWCAG A11y Inspector"
+   },
+   "introDesc1": {
+      "description": "Introduction description 1",
+      "message": "Предоставляет функциональность для измерения тестовых элементов 2.1.3 Работоспособность KWCAG 2.1"
+   },
+   "introDesc2": {
+      "description": "Introduction description 2",
+      "message": "Проверка размера цели WCAG 2.2: Отображение в реальном времени соответствия WCAG 2.5.8 (AA) и 2.5.5 (AAA)"
+   },
+   "introDesc3": {
+      "description": "Introduction description 3",
+      "message": "Стандарт: box + padding + border"
+   },
+   "introTip": {
+      "description": "Tip label",
+      "message": "совет"
+   },
+   "introWarning1": {
+      "description": "Introduction warning 1",
+      "message": "* Примечание: К сожалению, из-за особенностей Chrome содержимое внутри iframe/frame не может быть проверено."
+   },
+   "introWarning2": {
+      "description": "Introduction warning 2",
+      "message": "* Вы можете открыть ручной калькулятор из контекстного меню, отображаемого при щелчке правой кнопкой мыши."
+   },
+   "kwcag213Label": {
+      "description": "KWCAG 2.1.3 minimum size label",
+      "message": "KWCAG 2.1.3"
+   },
+   "menuIntro": {
+      "description": "Introduction menu",
+      "message": "Введение"
+   },
+   "menuReferences": {
+      "description": "References menu",
+      "message": "Ссылки"
+   },
+   "menuSettings": {
+      "description": "Settings menu",
+      "message": "Настройки"
+   },
+   "menuShortcuts": {
+      "description": "Shortcuts menu",
+      "message": "Сочетания клавиш"
+   },
+   "menuSupport": {
+      "description": "Support menu",
+      "message": "Поддержка"
+   },
+   "optionContent": {
+      "description": "Options content title",
+      "message": "Содержание параметров"
+   },
+   "optionMenu": {
+      "description": "Options menu title",
+      "message": "Меню параметров"
+   },
+   "optionPageTitle": {
+      "description": "Options page title",
+      "message": "KWCAG A11y Inspector - Параметры"
+   },
+   "optionVersion": {
+      "description": "Version label",
+      "message": "Версия"
+   },
+   "pauseMessage": {
+      "description": "Pause message",
+      "message": "Приостановлено. Нажмите ESC для продолжения."
+   },
+   "refBasedOn": {
+      "description": "CSSViewer reference description",
+      "message": "Создано на основе CSSViewer."
+   },
+   "refContrast": {
+      "description": "WebAIM reference description",
+      "message": "Функция проверки контраста ссылается на Color Contrast Checker от WebAIM."
+   },
+   "refDiagonal": {
+      "description": "Diagonal tool reference description",
+      "message": "Ссылается на метод диагностики инструмента диагонали компонента доступности."
+   },
+   "refMoreLink": {
+      "description": "More link text",
+      "message": "подробнее"
+   },
+   "refPageRuler": {
+      "description": "Page Ruler reference description",
+      "message": "Идея расчета элементов с автоматической шириной/высотой взята из Page Ruler."
+   },
+   "reportTranslationError": {
+      "description": "Report translation error link",
+      "message": "Сообщить об ошибке перевода"
+   },
+   "resumeMessage": {
+      "description": "Resume message",
+      "message": "Возобновлено."
+   },
+   "settingBoxCheck": {
+      "description": "Box model check setting label",
+      "message": "Box Model Check"
+   },
+   "settingContrastCheck": {
+      "description": "Contrast check setting label",
+      "message": "Проверка контраста"
+   },
+   "settingLineTypeDashed": {
+      "description": "Dashed line label",
+      "message": "Пунктирная"
+   },
+   "settingLineTypeDotted": {
+      "description": "Dotted line label",
+      "message": "Точечная"
+   },
+   "settingLineTypeSolid": {
+      "description": "Solid line label",
+      "message": "Сплошная"
+   },
+   "settingLinkMode": {
+      "description": "Link mode setting label",
+      "message": "Режим ссылки"
+   },
+   "settingLinkModeDesc": {
+      "description": "Link mode description",
+      "message": "- Проверять только до родительских элементов"
+   },
+   "settingLinkModeOff": {
+      "description": "Link mode OFF label",
+      "message": "ВЫКЛ (все элементы)"
+   },
+   "settingLinkModeOn": {
+      "description": "Link mode ON label",
+      "message": "ВКЛ (ограничено элементами a, button, input)"
+   },
+   "settingMonitor": {
+      "description": "Monitor setting label",
+      "message": "Стандарт монитора"
+   },
+   "settingOff": {
+      "description": "OFF label",
+      "message": "ВЫКЛ"
+   },
+   "settingOn": {
+      "description": "ON label",
+      "message": "ВКЛ"
+   },
+   "settingResolution": {
+      "description": "Resolution setting label",
+      "message": "Стандарт разрешения"
+   },
+   "settingSaveButton": {
+      "description": "Save settings button",
+      "message": "Сохранить настройки"
+   },
+   "settingSaved": {
+      "description": "Settings saved message",
+      "message": "Настройки успешно сохранены."
+   },
+   "settingSelectorBorder": {
+      "description": "Selector border setting label",
+      "message": "Граница селектора"
+   },
+   "settingSelectorColor": {
+      "description": "Selector color setting label",
+      "message": "Цвет селектора"
+   },
+   "settingSelectorLine": {
+      "description": "Selector line setting label",
+      "message": "Линия селектора"
+   },
+   "settingTargetSizeCheck": {
+      "description": "Target size check setting label",
+      "message": "Target Size Check (WCAG 2.2)"
+   },
+   "shortcutDesc": {
+      "description": "Shortcut description",
+      "message": "Использование сочетаний клавиш более удобно."
+   },
+   "shortcutEsc": {
+      "description": "ESC shortcut description",
+      "message": "Пауза / Возобновить (доступно при активации)"
+   },
+   "supportDesc": {
+      "description": "Support description",
+      "message": "Пожалуйста, свяжитесь с нами в любое время, если у вас есть вопросы или предложения по улучшению."
+   },
+   "supportLink": {
+      "description": "Contact link text",
+      "message": "Связаться с нами"
+   },
+   "targetSizeEnhanced": {
+      "description": "Enhanced target size label",
+      "message": "Target Size (Enhanced)"
+   },
+   "targetSizeFail": {
+      "description": "Target size requirement failed",
+      "message": "Fail"
+   },
+   "targetSizeInfo": {
+      "description": "Target size check section label",
+      "message": "Target Size Check"
+   },
+   "targetSizeMinimum": {
+      "description": "Minimum target size label",
+      "message": "Target Size (Minimum)"
+   },
+   "targetSizePass": {
+      "description": "Target size requirement passed",
+      "message": "Pass"
+   },
+   "translationDisclaimer": {
+      "description": "Translation disclaimer",
+      "message": "Переводы предоставляются машинным переводом и могут содержать ошибки. Пожалуйста, сообщайте о неточностях."
+   },
+   "wcag143AAALabel": {
+      "description": "WCAG 1.4.3 contrast Level AAA label",
+      "message": "WCAG 1.4.3 (AAA)"
+   },
+   "wcag143AALabel": {
+      "description": "WCAG 1.4.3 contrast Level AA label",
+      "message": "WCAG 1.4.3 (AA)"
+   },
+   "wcag255Label": {
+      "description": "WCAG 2.5.5 Target Size Enhanced label",
+      "message": "WCAG 2.5.5 (AAA)"
+   },
+   "wcag258Label": {
+      "description": "WCAG 2.5.8 Target Size Minimum label",
+      "message": "WCAG 2.5.8 (AA)"
+   }
+}

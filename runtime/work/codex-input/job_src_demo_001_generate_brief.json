@@ -1,0 +1,42 @@
+{
+  "job_id": "job_src_demo_001",
+  "content_id": "src_demo_001",
+  "step_name": "generate_brief",
+  "prompt": "Create a normalized content brief from the pattern signal. Use the router suggestion as a constraint, not as boilerplate. Return concise channel-ready planning fields only. Sources may be in any language, but every user-facing output field in the brief must be written in Korean.",
+  "payload": {
+    "signal": {
+      "source_id": "src_demo_001",
+      "topic": "automation",
+      "angle": "manual stub extraction from source input",
+      "hook_type": "claim",
+      "format_type": "blog",
+      "evidence_type": "insight",
+      "tone": "practical",
+      "visual_style": "text-led",
+      "cta_type": "learn_more",
+      "estimated_depth": "medium",
+      "summary": "Teams often automate publishing before they design approval and review boundaries.",
+      "channel_fit": [
+        "website",
+        "linkedin"
+      ],
+      "confidence": 0.42,
+      "extracted_at": "2026-04-15T01:36:43Z"
+    },
+    "router_suggestion": {
+      "goal": "click",
+      "audience": [
+        "designer",
+        "operator"
+      ],
+      "channel_plan": [
+        "website",
+        "linkedin"
+      ],
+      "format_family": "article",
+      "hook": "문제는 실행보다 구조에 있다: automation",
+      "cta": "이 구조를 기준으로 현재 운영 방식을 점검해보세요.",
+      "score_hint": 0.47
+    }
+  }
+}

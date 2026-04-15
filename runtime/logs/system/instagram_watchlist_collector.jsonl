@@ -1,0 +1,53 @@
+{"event": "watcher_scan_failed", "watcher_id": "ig_business_ceo_jin21", "target_url": "https://www.instagram.com/ceo_jin21/", "error": "name 'time' is not defined"}
+{"event": "watcher_scan_failed", "watcher_id": "ig_business_ceo_jin21", "target_url": "https://www.instagram.com/ceo_jin21/reels/", "error": "name 'time' is not defined"}
+{"event": "watcher_skipped_non_instagram", "watcher_id": "ig_business_tylerwise", "source_url": "https://infldb.com/top-influencers-by-category/online%20business"}
+{"event": "watcher_skipped_non_instagram", "watcher_id": "ig_business_carolinexhannay", "source_url": "https://infldb.com/top-influencers-by-category/online%20business"}
+{"event": "watcher_skipped_non_instagram", "watcher_id": "ig_business_kristinmylett", "source_url": "https://infldb.com/top-influencers-by-category/online%20business"}
+{"event": "watcher_skipped_non_instagram", "watcher_id": "ig_business_adamerhart", "source_url": "https://infldb.com/top-influencers-by-category/online%20business"}
+{"event": "watcher_skipped_non_instagram", "watcher_id": "ig_business_nikkivandesanden", "source_url": "https://infldb.com/top-influencers-by-category/online%20business"}
+{"event": "watcher_scan_failed", "watcher_id": "ig_business_ceo_jin21", "target_url": "https://www.instagram.com/ceo_jin21/", "error": "No Instagram post URLs found on https://www.instagram.com/ceo_jin21/ (title='진대표 • 김진욱 | 온라인 상품 브랜딩 no.1(@ceo_jin21) • Instagram 사진 및 동영상')"}
+{"event": "watcher_scan_failed", "watcher_id": "ig_business_ceo_jin21", "target_url": "https://www.instagram.com/ceo_jin21/reels/", "error": "No Instagram reel URLs found on https://www.instagram.com/ceo_jin21/reels/ (title='진대표 • 김진욱 | 온라인 상품 브랜딩 no.1(@ceo_jin21) • Instagram 사진 및 동영상')"}
+{"event": "watcher_skipped_non_instagram", "watcher_id": "ig_business_tylerwise", "source_url": "https://infldb.com/top-influencers-by-category/online%20business"}
+{"event": "watcher_skipped_non_instagram", "watcher_id": "ig_business_carolinexhannay", "source_url": "https://infldb.com/top-influencers-by-category/online%20business"}
+{"event": "watcher_skipped_non_instagram", "watcher_id": "ig_business_kristinmylett", "source_url": "https://infldb.com/top-influencers-by-category/online%20business"}
+{"event": "watcher_skipped_non_instagram", "watcher_id": "ig_business_adamerhart", "source_url": "https://infldb.com/top-influencers-by-category/online%20business"}
+{"event": "watcher_skipped_non_instagram", "watcher_id": "ig_business_nikkivandesanden", "source_url": "https://infldb.com/top-influencers-by-category/online%20business"}
+{"event": "watcher_scan_failed", "watcher_id": "ig_business_ceo_jin21", "target_url": "https://www.instagram.com/ceo_jin21/", "error": "No Instagram post URLs found on https://www.instagram.com/ceo_jin21/ (title='진대표 • 김진욱 | 온라인 상품 브랜딩 no.1(@ceo_jin21) • Instagram 사진 및 동영상')"}
+{"event": "watcher_scan_failed", "watcher_id": "ig_business_ceo_jin21", "target_url": "https://www.instagram.com/ceo_jin21/reels/", "error": "No Instagram reel URLs found on https://www.instagram.com/ceo_jin21/reels/ (title='진대표 • 김진욱 | 온라인 상품 브랜딩 no.1(@ceo_jin21) • Instagram 사진 및 동영상')"}
+{"event": "watcher_skipped_non_instagram", "watcher_id": "ig_business_tylerwise", "source_url": "https://infldb.com/top-influencers-by-category/online%20business"}
+{"event": "watcher_skipped_non_instagram", "watcher_id": "ig_business_carolinexhannay", "source_url": "https://infldb.com/top-influencers-by-category/online%20business"}
+{"event": "watcher_skipped_non_instagram", "watcher_id": "ig_business_kristinmylett", "source_url": "https://infldb.com/top-influencers-by-category/online%20business"}
+{"event": "watcher_skipped_non_instagram", "watcher_id": "ig_business_adamerhart", "source_url": "https://infldb.com/top-influencers-by-category/online%20business"}
+{"event": "watcher_skipped_non_instagram", "watcher_id": "ig_business_nikkivandesanden", "source_url": "https://infldb.com/top-influencers-by-category/online%20business"}
+{"event": "watcher_scan_failed", "watcher_id": "ig_business_ceo_jin21", "target_url": "https://www.instagram.com/ceo_jin21/", "error": "No Instagram post URLs found on https://www.instagram.com/ceo_jin21/ (title='Instagram')"}
+{"event": "instagram_source_ingested", "watcher_id": "ig_business_ceo_jin21", "source_url": "https://www.instagram.com/ceo_jin21/reel/DBYejKOO4or/", "mode": "reel"}
+{"event": "instagram_source_ingested", "watcher_id": "ig_business_ceo_jin21", "source_url": "https://www.instagram.com/ceo_jin21/reel/C19EDK7yxzS/", "mode": "reel"}
+{"event": "watcher_skipped_non_instagram", "watcher_id": "ig_business_tylerwise", "source_url": "https://infldb.com/top-influencers-by-category/online%20business"}
+{"event": "watcher_skipped_non_instagram", "watcher_id": "ig_business_carolinexhannay", "source_url": "https://infldb.com/top-influencers-by-category/online%20business"}
+{"event": "watcher_skipped_non_instagram", "watcher_id": "ig_business_kristinmylett", "source_url": "https://infldb.com/top-influencers-by-category/online%20business"}
+{"event": "watcher_skipped_non_instagram", "watcher_id": "ig_business_adamerhart", "source_url": "https://infldb.com/top-influencers-by-category/online%20business"}
+{"event": "watcher_skipped_non_instagram", "watcher_id": "ig_business_nikkivandesanden", "source_url": "https://infldb.com/top-influencers-by-category/online%20business"}
+{"event": "watcher_scan_failed", "watcher_id": "ig_business_ceo_jin21", "target_url": "https://www.instagram.com/ceo_jin21/", "error": "No Instagram post URLs found on https://www.instagram.com/ceo_jin21/ (title='Instagram')"}
+{"event": "instagram_source_ingested", "watcher_id": "ig_business_ceo_jin21", "source_url": "https://www.instagram.com/ceo_jin21/reel/DBYejKOO4or/", "mode": "reel"}
+{"event": "instagram_source_ingested", "watcher_id": "ig_business_ceo_jin21", "source_url": "https://www.instagram.com/ceo_jin21/reel/C19EDK7yxzS/", "mode": "reel"}
+{"event": "watcher_skipped_non_instagram", "watcher_id": "ig_business_tylerwise", "source_url": "https://infldb.com/top-influencers-by-category/online%20business"}
+{"event": "watcher_skipped_non_instagram", "watcher_id": "ig_business_carolinexhannay", "source_url": "https://infldb.com/top-influencers-by-category/online%20business"}
+{"event": "watcher_skipped_non_instagram", "watcher_id": "ig_business_kristinmylett", "source_url": "https://infldb.com/top-influencers-by-category/online%20business"}
+{"event": "watcher_skipped_non_instagram", "watcher_id": "ig_business_adamerhart", "source_url": "https://infldb.com/top-influencers-by-category/online%20business"}
+{"event": "watcher_skipped_non_instagram", "watcher_id": "ig_business_nikkivandesanden", "source_url": "https://infldb.com/top-influencers-by-category/online%20business"}
+{"event": "instagram_source_ingested", "watcher_id": "tmp_alexcattoni", "source_url": "https://www.instagram.com/p/DOqmBJikQW_/", "mode": "post"}
+{"event": "instagram_source_ingested", "watcher_id": "tmp_alexcattoni", "source_url": "https://www.instagram.com/reel/DWjhgqggMlP/", "mode": "reel"}
+{"event": "watcher_scan_failed", "watcher_id": "tmp_ceo_jin21", "target_url": "https://www.instagram.com/ceo_jin21/", "error": "No Instagram post URLs found on https://www.instagram.com/ceo_jin21/ for handle='ceo_jin21' (title='Instagram')"}
+{"event": "instagram_source_ingested", "watcher_id": "tmp_ceo_jin21", "source_url": "https://www.instagram.com/reel/DBYejKOO4or/", "mode": "reel"}
+{"event": "instagram_source_skipped", "watcher_id": "tmp_alexcattoni", "source_url": "https://www.instagram.com/p/DOqmBJikQW_/", "mode": "post", "status": "skipped_duplicate"}
+{"event": "instagram_source_ingested", "watcher_id": "tmp_alexcattoni", "source_url": "https://www.instagram.com/reel/DWjhgqggMlP/", "mode": "reel"}
+{"event": "watcher_scan_failed", "watcher_id": "tmp_ceo_jin21", "target_url": "https://www.instagram.com/ceo_jin21/", "error": "No Instagram post URLs found on https://www.instagram.com/ceo_jin21/ for handle='ceo_jin21' (title='Instagram')"}
+{"event": "watcher_scan_failed", "watcher_id": "tmp_ceo_jin21", "target_url": "https://www.instagram.com/ceo_jin21/reels/", "error": "No Instagram reel URLs found on https://www.instagram.com/ceo_jin21/reels/ for handle='ceo_jin21' (title='Instagram')"}
+{"event": "instagram_source_skipped", "watcher_id": "tmp_alexcattoni", "source_url": "https://www.instagram.com/p/DOqmBJikQW_/", "mode": "post", "status": "skipped_duplicate"}
+{"event": "instagram_source_skipped", "watcher_id": "tmp_alexcattoni", "source_url": "https://www.instagram.com/reel/DWjhgqggMlP/", "mode": "reel", "status": "skipped_duplicate"}
+{"event": "watcher_scan_failed", "watcher_id": "tmp_ceo_jin21", "target_url": "https://www.instagram.com/ceo_jin21/", "error": "No Instagram post URLs found on https://www.instagram.com/ceo_jin21/ for handle='ceo_jin21' (title='Instagram')"}
+{"event": "instagram_source_skipped", "watcher_id": "tmp_ceo_jin21", "source_url": "https://www.instagram.com/reel/DBYejKOO4or/", "mode": "reel", "status": "skipped_duplicate"}
+{"event": "instagram_source_skipped", "watcher_id": "instagram_direct", "source_url": "https://www.instagram.com/p/DOqmBJikQW_/", "mode": "post", "status": "skipped_duplicate"}
+{"event": "instagram_source_skipped", "watcher_id": "instagram_direct", "source_url": "https://www.instagram.com/reel/DWjhgqggMlP/", "mode": "reel", "status": "skipped_duplicate"}
+{"event": "instagram_source_ingested", "watcher_id": "instagram_direct", "source_url": "https://www.instagram.com/p/DW4adUBlBc5/", "mode": "post"}
+{"event": "watcher_scan_failed", "watcher_id": "instagram_direct", "target_url": "https://www.instagram.com/copyposse/reels/", "error": "No Instagram reel URLs found on https://www.instagram.com/copyposse/reels/ for handle='copyposse' (title='Instagram')"}

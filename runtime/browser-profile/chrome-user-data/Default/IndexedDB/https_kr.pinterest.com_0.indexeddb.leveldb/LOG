@@ -1,0 +1,6 @@
+2026/03/20-16:08:59.033 6978 Creating DB C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_kr.pinterest.com_0.indexeddb.leveldb since it was missing.
+2026/03/20-16:08:59.050 6978 Reusing MANIFEST C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_kr.pinterest.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/03/20-16:13:18.181 6b90 Level-0 table #5: started
+2026/03/20-16:13:18.192 6b90 Level-0 table #5: 389969 bytes OK
+2026/03/20-16:13:18.197 6b90 Delete type=0 #3
+2026/03/20-16:13:18.198 6b90 Manual compaction at level-0 from (begin) .. (end); will stop at (end)

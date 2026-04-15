@@ -1,0 +1,33 @@
+﻿{
+  "count": 1,
+  "sources": [
+    {
+      "source_id": "ig_carousel_2006c1550fbf",
+      "source_type": "instagram_carousel",
+      "source_url": "https://www.instagram.com/p/DWo3v36jlNS/",
+      "author": "@unknown",
+      "published_at": "",
+      "language": "other",
+      "raw_excerpt": "Comment SOCIAL to get my free Social Starter Pack with 128 post ideas, prompts & tips 💪 ⤵️\n[Slide 1]\nPhoto by ALEX CATTONI & THE COPY POSSE on April 02, 2026. May be a graphic of magazine, poster and text that says '7 Tips To Help You Show Up On Social Media WHEN You po ALL COPY POSSE'.\n7 Tips To\nHelp You\nShow Up On °\nSocial Media\nWHEN You Do IT All\n[Slide 2]\nPhoto by ALEX CATTONI & THE COPY POSSE on April 02, 2026. May be a graphic of one or more people, hair, magazine, poster and text that says 'one Lower The Bar Stop overthinking it. Get scrappy. Post the ugly, imperfect, awkward thing. < 1OSL ccpypoBoe copypoBe January JanuntY ' NF 라 Py6 LOUI COPY POSSE Faolaranf.comingon. feel fael- rant rantcoming coming on. on.'.",
+      "topic_hint": [
+        "instagram",
+        "carousel"
+      ],
+      "platform_hint": [
+        "website",
+        "linkedin",
+        "threads",
+        "instagram",
+        "line"
+      ],
+      "collection_method": "browser_carousel_dom",
+      "report_status": "stored",
+      "digest_url": "",
+      "report_json_path": "C:\\Users\\dkskr\\OneDrive\\111\\contents\\runtime\\cache\\instagram-carousel\\reports\\ig_carousel_2006c1550fbf.json",
+      "report_md_path": "C:\\Users\\dkskr\\OneDrive\\111\\contents\\runtime\\cache\\instagram-carousel\\normalized\\ig_carousel_2006c1550fbf.md",
+      "raw_capture_path": "C:\\Users\\dkskr\\OneDrive\\111\\contents\\runtime\\cache\\instagram-carousel\\raw-capture\\ig_carousel_2006c1550fbf.html",
+      "status": "discovered",
+      "ingested_at": "2026-04-10T12:14:47Z"
+    }
+  ]
+}

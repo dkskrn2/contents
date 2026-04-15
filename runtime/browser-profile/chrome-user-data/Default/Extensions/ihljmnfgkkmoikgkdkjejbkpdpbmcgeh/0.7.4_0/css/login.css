@@ -1,0 +1,111 @@
+#login_form {
+	margin-top: 30px;
+	margin-bottom: 15px;
+	width: 100%;
+}
+
+#login_social li a {
+	width: 47%;
+}
+
+#login_social li a img {
+	height: 15px;
+	margin-bottom: -2px;
+	margin-right: 8px;
+}
+
+#login_social li:first-child a {
+	margin-right: 2%;
+}
+
+#login_footer {
+	font-size: 13px;
+	text-align: center;
+	margin-top: 20px;
+}
+
+#login_footer,
+#login_footer a {
+	text-decoration: none;
+	color: rgba(255,255,255,0.5);
+}
+
+.form_group {
+	position: relative;
+}
+
+#email-error,
+#password-error {
+	position: absolute;
+    margin: 0;
+    top: 12px;
+    right: 20px;
+
+    font-size: 14px;
+    font-weight: 400;
+    color: rgb(255, 61, 77);
+}
+
+
+/* Image Downloader */
+#image-downloader button {
+	width: 100%;
+	background-color: #00965E;
+	color: white;
+	text-transform: uppercase;
+	font-family: 'Libre Franklin', sans-serif;
+	font-size: 13px;
+	font-weight: 700;
+	padding: 12px;
+	border: none;
+	border-radius: 8px;
+
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	white-space: nowrap;
+
+	position: relative;
+	box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15); /* 아래쪽 그림자 */
+	transition: all 0.2s ease; /* 부드러운 호버 효과를 위한 트랜지션 */
+}
+
+#image-downloader button::before {
+	content: '';
+	position: absolute;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	border-radius: 8px;
+	padding: 5px;
+	background: linear-gradient(180deg, #29AD7C 0%, #336F4E 100%);
+	mask: linear-gradient(#fff 0 0) content-box,
+	linear-gradient(#fff 0 0);
+	mask-composite: exclude;
+	-webkit-mask: linear-gradient(#fff 0 0) content-box,
+	linear-gradient(#fff 0 0);
+	-webkit-mask-composite: destination-out;
+	pointer-events: none;
+	transition: all 0.2s ease; /* 그라데이션도 부드럽게 변화 */
+}
+
+/* 호버 효과 */
+#image-downloader button:hover {
+	transform: translateY(-2px); /* 살짝 위로 떠오르는 효과 */
+	box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2); /* 그림자 강화 */
+	background-color: #00aa6d; /* 살짝 밝아지는 효과 */
+}
+
+#image-downloader button img {
+	margin: 0;
+	width: 20px;
+	height: 20px;
+}
+
+#image-downloader button sup {
+	margin: 0;
+	color: #F7D046;
+	text-transform: none;
+}

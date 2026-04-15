@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <script src="https://cdn.iamport.kr/v1/iamport.js"></script>
+
+    <meta charset="utf-8" />
+    <link rel="icon" href="/favicon.ico" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#000000" />
+    <meta name="google" content="notranslate" />
+    <meta name="translator" content="notranslate" />
+    <meta name="microsoft" content="notranslate" />
+    <meta
+      name="naver-site-verification"
+      content="ee21fbdddec39d42be8c7e8f8c256662ba8450cf"
+    />
+    <meta name="naver-site-verification" content="f2c44fb0a133f6098af7afd616d64362b1f6aeeb" />
+
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Lilys AI",
+      "alternateName": ["릴리스 AI", "릴리스에이아이", "LilysAI"],
+      "url": "https://lilys.ai",
+      "description": "AI Summary Service - Summarize Videos, Audio, PDF & Websites",
+      "inLanguage": ["ko", "en", "ja", "zh", "es", "fr", "de", "ru", "pt", "vi", "it", "id", "th", "ms", "ar", "hi", "bn"]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Lilys AI",
+      "url": "https://lilys.ai",
+      "logo": "https://resource.lilys.ai/og_images/logo-large.png",
+      "sameAs": [
+        "https://twitter.com/LilysAI_"
+      ],
+      "description": "AI-powered summary service for videos, audio, PDFs, websites, and text. Get the best summary notes from any content."
+    }
+    </script>
+
+    <link rel="apple-touch-icon" href="/apple-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=M+PLUS+1p&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet">
+
+    <script>
+      try {
+        const titleCache = JSON.parse(
+          localStorage.getItem("lilys_title_cache") || "{}"
+        );
+        const cachedTitle = titleCache[window.location.href];
+        if (cachedTitle) {
+          document.title = cachedTitle;
+        }
+      } catch (error) {}
+    </script>
+    <script async src="https://tally.so/widgets/embed.js"></script>
+
+    <title data-rh="true">
+      LilysAI: Youtube, PDF, WebPage, Audio 어떤 자료든 완벽하게 요약 - Lilys AI
+    </title>
+    <meta
+      name="description"
+      content="압도적인 국내 1등 요약 AI사이트 릴리스에이아이. 두뇌에 터보엔진을 달고 지식을 습득하세요. 영상, 음성, PDF, 웹사이트, 텍스트 등 어떤 자료를 입력해도 최고의 요약노트를 만들어요. 영어 논문, 외국어 영상도 완벽 요약!"
+      data-rh="true"
+    />
+    <!-- i18n og tag-->
+
+    <!-- Open Graph tags -->
+    <meta property="og:type" content="website" data-rh="true" />
+    <meta property="og:url" content="https://lilys.ai/" data-rh="true" />
+    <meta property="og:site_name" content="Lilys AI" data-rh="true" />
+
+    <!-- Default OG image -->
+    <meta
+      property="og:image"
+      content="https://resource.lilys.ai/og_images/og-image.png"
+      data-rh="true"
+    />
+    <meta property="og:image:width" content="1200" data-rh="true" />
+    <meta property="og:image:height" content="630" data-rh="true" />
+    <meta property="og:image:type" content="image/png" data-rh="true" />
+    <meta
+      property="og:image:alt"
+      content="Lilys AI - AI Summary Service"
+      data-rh="true"
+    />
+
+    <!-- Square OG image -->
+    <meta
+      property="og:image:square"
+      content="https://resource.lilys.ai/og_images/og-image-square.png"
+      data-rh="true"
+    />
+    <meta property="og:image:square:width" content="800" data-rh="true" />
+    <meta property="og:image:square:height" content="800" data-rh="true" />
+
+    <!-- Mobile OG image -->
+    <meta
+      property="og:image:mobile"
+      content="https://resource.lilys.ai/og_images/og-image-mobile.png"
+      data-rh="true"
+    />
+    <meta property="og:image:mobile:width" content="600" data-rh="true" />
+    <meta property="og:image:mobile:height" content="315" data-rh="true" />
+
+    <!-- Logo image -->
+    <meta
+      property="og:image:logo"
+      content="https://resource.lilys.ai/og_images/logo-large.png"
+      data-rh="true"
+    />
+    <meta property="og:image:logo:width" content="800" data-rh="true" />
+    <meta property="og:image:logo:height" content="400" data-rh="true" />
+
+    <!-- Multilingual OG tags -->
+    <meta property="og:locale" content="en_US" data-rh="true" />
+    <meta property="og:locale:alternate" content="ko_KR" data-rh="true" />
+    <meta property="og:locale:alternate" content="ja_JP" data-rh="true" />
+    <meta property="og:locale:alternate" content="zh_CN" data-rh="true" />
+    <meta property="og:locale:alternate" content="es_ES" data-rh="true" />
+    <meta property="og:locale:alternate" content="fr_FR" data-rh="true" />
+    <meta property="og:locale:alternate" content="de_DE" data-rh="true" />
+    <meta property="og:locale:alternate" content="pt_BR" data-rh="true" />
+    <meta property="og:locale:alternate" content="vi_VN" data-rh="true" />
+    <meta property="og:locale:alternate" content="it_IT" data-rh="true" />
+    <meta property="og:locale:alternate" content="id_ID" data-rh="true" />
+    <meta property="og:locale:alternate" content="ar_SA" data-rh="true" />
+
+    <!-- OG Title and Description (will be replaced by build-langs.js for each language) -->
+    <meta
+      property="og:title"
+      content="Summarize Videos, Audio, PDF & Websites - Lilys AI"
+      data-rh="true"
+    />
+    <meta
+      property="og:description"
+      content="Get the best summaries with Lilys AI. Whether it's videos, audio, PDFs, websites, or text, we create the best summary notes."
+      data-rh="true"
+    />
+
+    <meta property="og:site_name" content="Lilys AI" data-rh="true" />
+    <meta property="og:url" content="https://lilys.ai/" data-rh="true" />
+    <!--og tag-->
+    <!-- Twitter card -->
+    <meta name="twitter:site" content="@LilysAI_" data-rh="true" />
+    <meta name="twitter:card" content="summary_large_image" data-rh="true" />
+    <meta
+      name="twitter:image"
+      content="https://resource.lilys.ai/og_images/og-image.png"
+      data-rh="true"
+    />
+    <meta
+      name="twitter:image:alt"
+      content="Lilys AI - AI Summary Service"
+      data-rh="true"
+    />
+    <meta
+      name="twitter:title"
+      content="Summarize Videos, Audio, PDF & Websites - Lilys AI"
+      data-rh="true"
+    />
+    <meta
+      name="twitter:description"
+      content="Get the best summaries with Lilys AI. Whether it's videos, audio, PDFs, websites, or text, we create the best summary notes."
+      data-rh="true"
+    />
+    <meta name="twitter:creator" content="@LilysAI_" data-rh="true" />
+
+    <script>
+      !(function (w, d, i, s) {
+        function l() {
+          if (!d.getElementById(i)) {
+            var f = d.getElementsByTagName(s)[0],
+              e = d.createElement(s);
+            (e.type = "text/javascript"),
+              (e.async = !0),
+              (e.src = "https://canny.io/sdk.js"),
+              f.parentNode.insertBefore(e, f);
+          }
+        }
+        if ("function" != typeof w.Canny) {
+          var c = function () {
+            c.q.push(arguments);
+          };
+          (c.q = []),
+            (w.Canny = c),
+            "complete" === d.readyState
+              ? l()
+              : w.attachEvent
+              ? w.attachEvent("onload", l)
+              : w.addEventListener("load", l, !1);
+        }
+      })(window, document, "canny-jssdk", "script");
+    </script>
+    <script
+      type="application/json"
+      fncls="fnparams-dede7cc5-15fd-4c75-a9f4-36c430ee3a99"
+    >
+      {
+        "f": "RISK_SESSION_CORRELATION_ID",
+        "s": "SOURCE_IDENTIFIER",
+        "sandbox": true
+      }
+    </script>
+    <script
+      type="text/javascript"
+      src="https://c.paypal.com/da/r/fb.js"
+      defer
+    ></script>
+    <!-- Google tag (gtag.js) -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=AW-11305476080"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "AW-11305476080", { allow_enhanced_conversions: true });
+
+      function gtag_set_user(user_email) {
+        gtag("set", "user_data", {
+          email: user_email,
+        });
+      }
+
+      function gtag_conversion_signup(user_email) {
+        gtag_set_user(user_email);
+        gtag("event", "conversion", {
+          send_to: "AW-11305476080/LnvICJztmNcYEPC_744q",
+        });
+      }
+
+      function gtag_conversion_payment(user_email, value) {
+        gtag_set_user(user_email);
+        gtag("event", "conversion", {
+          send_to: "AW-11305476080/TDL_CLnckuAZEPC_744q",
+          value: value,
+          currency: "KRW",
+        });
+      }
+
+      function gtag_conversion_view_payment(user_email, value) {
+        gtag_set_user(user_email);
+        gtag("event", "conversion", {
+          send_to: "AW-11305476080/ApeCCLzckuAZEPC_744q",
+          value: value,
+          currency: "KRW",
+        });
+      }
+
+      // new
+      function gtag_conversion_view_usage_limit_modal(user_email) {
+        gtag("event", "conversion", {
+          send_to: "AW-11305476080/3Kq2CLOgx_EZEPC_744q",
+          value: 1.0,
+          currency: "KRW",
+        });
+      }
+
+      function gtag_conversion_click_payment(user_email, value) {
+        gtag_set_user(user_email);
+
+        gtag("event", "conversion", {
+          send_to: "AW-11305476080/0MvMCK3f1_EZEPC_744q",
+          value: value,
+          currency: "KRW",
+        });
+      }
+
+      function gtag_conversion_view_pricing_page(user_email) {
+        gtag_set_user(user_email);
+        gtag("event", "conversion", {
+          send_to: "AW-11305476080/Vi-TCLDf1_EZEPC_744q",
+          value: 1.0,
+          currency: "KRW",
+        });
+      }
+
+      // analysis event 6
+
+      function gtag_conversion_success_digest_after_day7(user_email) {
+        gtag_set_user(user_email);
+        gtag("event", "conversion", {
+          send_to: "AW-11305476080/SIPmCPK6yfEZEPC_744q",
+          value: 1.0,
+          currency: "KRW",
+        });
+      }
+
+      function gtag_conversion_success_digest_after_day1(user_email) {
+        gtag_set_user(user_email);
+        gtag("event", "conversion", {
+          send_to: "AW-11305476080/a1qMCPW6yfEZEPC_744q",
+          value: 1.0,
+          currency: "KRW",
+        });
+      }
+
+      function gtag_conversion_success_digest_firstday(user_email) {
+        gtag_set_user(user_email);
+        gtag("event", "conversion", {
+          send_to: "AW-11305476080/TrAoCPi6yfEZEPC_744q",
+          value: 1.0,
+          currency: "KRW",
+        });
+      }
+
+      function gtag_conversion_click_digest_btn_after_day7(user_email) {
+        gtag_set_user(user_email);
+        gtag("event", "conversion", {
+          send_to: "AW-11305476080/cv7OCPu6yfEZEPC_744q",
+          value: 1.0,
+          currency: "KRW",
+        });
+      }
+
+      function gtag_conversion_click_digest_btn_after_day1(user_email) {
+        gtag_set_user(user_email);
+        gtag("event", "conversion", {
+          send_to: "AW-11305476080/ByoiCP66yfEZEPC_744q",
+          value: 1.0,
+          currency: "KRW",
+        });
+      }
+
+      function gtag_conversion_click_digest_btn_firstday(user_email) {
+        gtag_set_user(user_email);
+        gtag("event", "conversion", {
+          send_to: "AW-11305476080/ES5nCIG7yfEZEPC_744q",
+          value: 1.0,
+          currency: "KRW",
+        });
+      }
+
+      function gtag_conversion_summary_count_2(user_email) {
+        gtag_set_user(user_email);
+        gtag("event", "conversion", {
+          send_to: "AW-11305476080/4rtFCI7Qm_gZEPC_744q",
+          value: 1.0,
+          currency: "KRW",
+        });
+      }
+
+      function gtag_conversion_summary_count_3(user_email) {
+        gtag_set_user(user_email);
+        gtag("event", "conversion", {
+          send_to: "AW-11305476080/83YsCJHQm_gZEPC_744q",
+          value: 1.0,
+          currency: "KRW",
+        });
+      }
+
+      function gtag_conversion_summary_count_5(user_email) {
+        gtag_set_user(user_email);
+        gtag("event", "conversion", {
+          send_to: "AW-11305476080/nBCgCJTQm_gZEPC_744q",
+          value: 1.0,
+          currency: "KRW",
+        });
+      }
+
+      function gtag_conversion_summary_count_10(user_email) {
+        gtag_set_user(user_email);
+        gtag("event", "conversion", {
+          send_to: "AW-11305476080/9-UmCJfQm_gZEPC_744q",
+          value: 1.0,
+          currency: "KRW",
+        });
+      }
+    </script>
+
+    <!-- Language alternates -->
+    <link rel="alternate" href="https://lilys.ai/ko/" hreflang="ko" />
+    <link rel="alternate" href="https://lilys.ai/en/" hreflang="en" />
+    <link rel="alternate" href="https://lilys.ai/ja/" hreflang="ja" />
+    <link rel="alternate" href="https://lilys.ai/zh/" hreflang="zh" />
+    <link rel="alternate" href="https://lilys.ai/es/" hreflang="es" />
+    <link rel="alternate" href="https://lilys.ai/fr/" hreflang="fr" />
+    <link rel="alternate" href="https://lilys.ai/de/" hreflang="de" />
+    <link rel="alternate" href="https://lilys.ai/ru/" hreflang="ru" />
+    <link rel="alternate" href="https://lilys.ai/pt/" hreflang="pt" />
+    <link rel="alternate" href="https://lilys.ai/vi/" hreflang="vi" />
+    <link rel="alternate" href="https://lilys.ai/it/" hreflang="it" />
+    <link rel="alternate" href="https://lilys.ai/id/" hreflang="id" />
+    <link rel="alternate" href="https://lilys.ai/th/" hreflang="th" />
+    <link rel="alternate" href="https://lilys.ai/ms/" hreflang="ms" />
+    <link rel="alternate" href="https://lilys.ai/ar/" hreflang="ar" />
+    <link rel="alternate" href="https://lilys.ai/hi/" hreflang="hi" />
+    <link rel="alternate" href="https://lilys.ai/bn/" hreflang="bn" />
+    <link rel="alternate" href="https://lilys.ai/en/" hreflang="x-default" />
+
+    <!-- Meta Pixel Code -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '926057023343464');
+    fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=926057023343464&ev=PageView&noscript=1"
+    /></noscript>
+    <!-- End Meta Pixel Code -->
+
+    <script type="module" crossorigin src="/assets/index-Wbvtv36e.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BOdN1zQz.css">
+  </head>
+
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <noscript>
+      <img
+        src="https://c.paypal.com/v1/r/d/b/ns?f=RISK_SESSION_CORRELATION_ID&s=SOURCE_IDENTIFIER&js=0&r=1"
+      />
+    </noscript>
+    <style>
+      @keyframes splash-dot {
+        0%, 100% { transform: scale(0.6); }
+        50% { transform: scale(1); }
+      }
+      .splash-dots {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+      .splash-dot {
+        width: 12px;
+        height: 12px;
+        background-color: #a1a1aa;
+        border-radius: 50%;
+        animation: splash-dot 1s ease-in-out infinite;
+      }
+      .splash-dot:nth-child(1) { animation-delay: 0s; }
+      .splash-dot:nth-child(2) { animation-delay: 0.33s; }
+      .splash-dot:nth-child(3) { animation-delay: 0.66s; }
+    </style>
+    <div id="app-splash" style="
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 9999;
+      opacity: 1;
+      transition: opacity 0.3s ease-out;
+    ">
+      <div class="splash-dots">
+        <div class="splash-dot"></div>
+        <div class="splash-dot"></div>
+        <div class="splash-dot"></div>
+      </div>
+    </div>
+    <div id="root"></div>
+    <div id="hidden"></div>
+  </body>
+</html>

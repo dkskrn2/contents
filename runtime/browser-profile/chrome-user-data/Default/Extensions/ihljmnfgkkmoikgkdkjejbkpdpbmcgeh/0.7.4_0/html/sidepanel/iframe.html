@@ -1,0 +1,60 @@
+<html>
+	<head>
+		<link rel="stylesheet" href="./bootstrap5.3/css/bootstrap.min.css">
+		<link rel="stylesheet" href="./fontawesome6.4.2/css/all.min.css">
+		<link rel="stylesheet" href="./css/iframe.css">
+	</head>
+
+	<body>
+
+		<div class="panel">
+			<div class="panel-header">
+				<div style="margin: 15px;" class="position-absolute top-0 start-0">
+					<a href="#" id="panel-listly-move-left">
+						<i class="fa-regular fa-angle-left text-white fw-bolder fs-5"></i>
+					</a>
+					<a href="#" class="ms-2" id="panel-listly-move-right">
+						<i class="fa-regular fa-angle-right text-white fw-bolder fs-5"></i>
+					</a>
+				</div>
+<!--				<div style="padding:15px 20px;font-size: 14px;" class="text-left fw-semibold">-->
+<!--					PARTS SELECTION-->
+<!--				</div>-->
+				<div style="margin: 15px;" class="position-absolute top-0 end-0">
+					<a href="#" class="me-2" id="panel-listly-collapse" listly-parts-minimize="false">
+						<!-- Send postMessage to Content from Iframe. Set 'listly-panel-wrapper' element height as 100 px to minimize it -->
+						<i class="fa-regular fa-circle-minus text-white fw-bolder fs-2" id="min-icon"></i>
+						<i class="fa-regular fa-circle-plus text-white fw-bolder fs-2" style="display: none;" id="max-icon"></i>
+					</a>
+					<a href="#" class="" id="panel-listly-close">
+						<i class="fas fa-circle-xmark text-white fw-bolder fs-2"></i>
+					</a>
+				</div>
+			</div>
+			<div class="panel-body">
+				<div class="list-group list-group-flush" id="data-basket">
+
+				</div>
+			</div>
+			<div class="panel-footer">
+				<div style="padding:14px 20px;" class="d-flex justify-content-around">
+					<button class="btn btn-outline-dark fw-bolder fs-6 px-5" style="border-color:#fff;color:#fff;" id="panel-listly-run">
+						RUN LISTLY
+					</button>
+				</div>
+			</div>
+		</div>
+
+		<div class="how-to-use text-center">
+			<a href="#" target="_blank" class="w-100" id="how-to-use"></a>
+		</div>
+
+
+
+		<script type="text/javascript" src="/js/lib/jquery/jquery-3.7.1.min.js"></script>
+		<script type="text/javascript" src="/html/sidepanel/bootstrap5.3/js/bootstrap.bundle.min.js"></script>
+		<script type="text/javascript" src="/html/sidepanel/js/postMessage.js"></script>
+		<script type="text/javascript" src="/html/sidepanel/js/sidePanel.js"></script>
+	</body>
+
+</html>

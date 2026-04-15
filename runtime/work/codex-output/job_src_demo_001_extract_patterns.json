@@ -1,0 +1,18 @@
+{
+  "source_id": "src_demo_001",
+  "topic": "automation",
+  "angle": "manual stub extraction from source input",
+  "hook_type": "claim",
+  "format_type": "blog",
+  "evidence_type": "insight",
+  "tone": "practical",
+  "visual_style": "text-led",
+  "cta_type": "learn_more",
+  "estimated_depth": "medium",
+  "summary": "Teams often automate publishing before they design approval and review boundaries.",
+  "channel_fit": [
+    "website",
+    "linkedin"
+  ],
+  "confidence": 0.42
+}

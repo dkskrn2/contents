@@ -1,0 +1,37 @@
+2026/04/02-13:43:41.599 5b18 Reusing MANIFEST C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_www.notion.so_0.indexeddb.leveldb/MANIFEST-000001
+2026/04/02-13:43:41.606 5b18 Recovering log #420
+2026/04/02-13:43:41.609 5b18 Reusing old log C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_www.notion.so_0.indexeddb.leveldb/000420.log 
+2026/04/02-13:43:42.371 42dc Level-0 table #425: started
+2026/04/02-13:43:42.380 42dc Level-0 table #425: 66620 bytes OK
+2026/04/02-13:43:42.389 42dc Delete type=0 #420
+2026/04/02-13:43:42.390 7078 Manual compaction at level-0 from '\x00f\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00g\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/04/02-13:50:24.265 42dc Level-0 table #427: started
+2026/04/02-13:50:24.280 42dc Level-0 table #427: 3263 bytes OK
+2026/04/02-13:50:24.286 42dc Delete type=0 #424
+2026/04/02-13:50:24.287 7078 Manual compaction at level-0 from '\x00g\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00h\x00\x00\x00' @ 0 : 0; will stop at '\x00g\x00\x00\x05' @ 464282 : 1
+2026/04/02-13:50:24.287 7078 Compacting 1@0 + 1@1 files
+2026/04/02-13:50:24.299 7078 Generated table #428@0: 978 keys, 13375 bytes
+2026/04/02-13:50:24.299 7078 Compacted 1@0 + 1@1 files => 13375 bytes
+2026/04/02-13:50:24.303 7078 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/04/02-13:50:24.303 7078 Delete type=2 #427
+2026/04/02-13:50:24.304 7078 Manual compaction at level-0 from '\x00g\x00\x00\x05' @ 464282 : 1 .. '\x00h\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/04/02-14:18:22.914 7078 Level-0 table #430: started
+2026/04/02-14:18:22.922 7078 Level-0 table #430: 600 bytes OK
+2026/04/02-14:18:22.925 7078 Delete type=2 #425
+2026/04/02-14:18:22.926 7078 Delete type=0 #426
+2026/04/02-14:18:22.926 7078 Manual compaction at level-0 from (begin) .. (end); will stop at '\x00-\x01\x02\x01\x1c\x00s\x00t\x00a\x00t\x00s\x00i\x00g\x00.\x00s\x00t\x00a\x00b\x00l\x00e\x00_\x00i\x00d\x00.\x001\x000\x006\x004\x007\x009\x002\x006\x007\x005' @ 464301 : 1
+2026/04/02-14:18:22.927 7078 Compacting 1@0 + 1@1 files
+2026/04/02-14:18:22.932 7078 Generated table #431@0: 980 keys, 12943 bytes
+2026/04/02-14:18:22.932 7078 Compacted 1@0 + 1@1 files => 12943 bytes
+2026/04/02-14:18:22.937 7078 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/04/02-14:18:22.938 7078 Delete type=2 #428
+2026/04/02-14:18:22.938 7078 Delete type=2 #430
+2026/04/02-14:18:22.939 7078 Manual compaction at level-0 from '\x00-\x01\x02\x01\x1c\x00s\x00t\x00a\x00t\x00s\x00i\x00g\x00.\x00s\x00t\x00a\x00b\x00l\x00e\x00_\x00i\x00d\x00.\x001\x000\x006\x004\x007\x009\x002\x006\x007\x005' @ 464301 : 1 .. (end); will stop at (end)
+2026/04/02-14:18:22.939 7078 Manual compaction at level-1 from (begin) .. (end); will stop at '\x00-\x01\x03\x01%\x00s\x00t\x00a\x00t\x00s\x00i\x00g\x00.\x00c\x00a\x00c\x00h\x00e\x00d\x00.\x00e\x00v\x00a\x00l\x00u\x00a\x00t\x00i\x00o\x00n\x00s\x00.\x002\x009\x007\x006\x000\x003\x006\x003\x009\x006' @ 464235 : 1
+2026/04/02-14:18:22.939 7078 Compacting 1@1 + 1@2 files
+2026/04/02-14:18:22.978 7078 Generated table #432@1: 31532 keys, 1141410 bytes
+2026/04/02-14:18:22.978 7078 Compacted 1@1 + 1@2 files => 1141410 bytes
+2026/04/02-14:18:22.981 7078 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/04/02-14:18:22.981 7078 Delete type=2 #422
+2026/04/02-14:18:22.981 7078 Delete type=2 #431
+2026/04/02-14:18:22.983 7078 Manual compaction at level-1 from '\x00-\x01\x03\x01%\x00s\x00t\x00a\x00t\x00s\x00i\x00g\x00.\x00c\x00a\x00c\x00h\x00e\x00d\x00.\x00e\x00v\x00a\x00l\x00u\x00a\x00t\x00i\x00o\x00n\x00s\x00.\x002\x009\x007\x006\x000\x003\x006\x003\x009\x006' @ 464235 : 1 .. (end); will stop at (end)

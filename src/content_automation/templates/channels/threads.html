@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<style>
+:root{
+  --graphite:#12161c;
+  --charcoal:#201c18;
+  --ivory:#f7f3eb;
+  --mist:#ece5d7;
+  --copper:#b86b3e;
+  --slate:#31424f;
+  --border:rgba(255,255,255,.10);
+  --shadow:0 22px 60px rgba(18,22,28,.18);
+  --font-ui:"Pretendard Variable","Pretendard","SUIT Variable","SUIT","Noto Sans KR",system-ui,sans-serif;
+  --font-display:"MaruBuri","Noto Serif KR",Georgia,serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  font-family:var(--font-ui);
+  color:var(--charcoal);
+  background:linear-gradient(180deg,#efe8dc 0%,#e2d9ca 100%);
+}
+h1,h2,.threads-kicker{font-family:var(--font-display)}
+.content-shell{width:min(100%,1080px);margin:0 auto;padding:30px 18px 56px}
+.threads-post{}
+.threads-frame{
+  border-radius:28px;
+  overflow:hidden;
+  border:1px solid rgba(0,0,0,.22);
+  box-shadow:var(--shadow);
+  background:linear-gradient(180deg,#171514,#211d1a);
+  color:var(--ivory);
+}
+.threads-header{
+  padding:24px 24px 18px;
+  border-bottom:1px solid rgba(255,255,255,.07);
+}
+.threads-kicker{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12px;text-transform:uppercase;letter-spacing:.14em;color:#d7c8b5;
+}
+.threads-kicker::before{
+  content:"";width:8px;height:8px;border-radius:50%;background:var(--copper);
+}
+.threads-header h1{
+  margin:16px 0 10px;
+  font-size:clamp(32px,4vw,48px);
+  line-height:1.04;
+  max-width:14ch;
+}
+.threads-header p{
+  margin:0;
+  color:#dacdbb;
+  line-height:1.74;
+  max-width:720px;
+}
+.threads-feed{
+  display:grid;
+  gap:12px;
+  padding:14px;
+}
+.threads-card{
+  position:relative;
+  padding:18px 18px 18px 22px;
+  border-radius:22px;
+  border:1px solid var(--border);
+  background:rgba(255,255,255,.05);
+}
+.threads-card::before{
+  content:"";
+  position:absolute;left:0;top:16px;bottom:16px;width:4px;border-radius:999px;
+  background:linear-gradient(180deg,var(--copper),#e2b486);
+}
+.threads-card h2{
+  margin:0 0 8px;
+  font-size:24px;
+  line-height:1.12;
+}
+.threads-card p{
+  margin:0;
+  color:#e8ddcf;
+  line-height:1.72;
+}
+.threads-footer{
+  padding:0 24px 24px;
+}
+.threads-footer strong{
+  display:block;
+  padding:16px 18px;
+  border-radius:18px;
+  background:rgba(255,255,255,.08);
+  font-size:22px;
+  line-height:1.2;
+}
+@media (max-width: 768px){
+  .content-shell{padding:20px 14px 40px}
+  .threads-header{padding:20px 18px 14px}
+  .threads-feed{padding:12px}
+  .threads-footer{padding:0 12px 12px}
+}
+</style>
+</head>
+<body class="theme-threads">
+<main class="content-shell threads-post" data-layout="threads-v3">
+<article class="threads-frame">
+<header class="threads-header">
+  <div class="threads-kicker">Growthline public thinking</div>
+  <h1>{{headline}}</h1>
+  <p>{{summary}}</p>
+</header>
+<section class="threads-feed">
+  {{cards}}
+</section>
+<footer class="threads-footer">
+  <strong>{{cta}}</strong>
+</footer>
+</article>
+</main>
+</body>
+</html>

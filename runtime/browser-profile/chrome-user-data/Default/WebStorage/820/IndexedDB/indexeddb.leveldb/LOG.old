@@ -1,0 +1,18 @@
+2025/11/20-10:58:13.249 43e8 Creating DB C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\WebStorage\820\IndexedDB\indexeddb.leveldb since it was missing.
+2025/11/20-10:58:13.261 43e8 Reusing MANIFEST C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\WebStorage\820\IndexedDB\indexeddb.leveldb/MANIFEST-000001
+2025/11/20-10:58:14.000 3f9c Level-0 table #5: started
+2025/11/20-10:58:14.005 3f9c Level-0 table #5: 3730 bytes OK
+2025/11/20-10:58:14.014 3f9c Delete type=0 #3
+2025/11/20-10:58:14.015 3f9c Manual compaction at level-0 from '\x00\x03\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x04\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/11/20-10:58:22.963 364c Level-0 table #7: started
+2025/11/20-10:58:22.967 364c Level-0 table #7: 1408 bytes OK
+2025/11/20-10:58:22.973 364c Delete type=0 #4
+2025/11/20-10:58:22.974 364c Manual compaction at level-0 from (begin) .. (end); will stop at (end)
+2025/11/20-10:58:22.974 364c Manual compaction at level-1 from (begin) .. (end); will stop at '\x00\x04\x01\x02\x013\x00[\x00D\x00E\x00F\x00A\x00U\x00L\x00T\x00]\x00!\x001\x00:\x008\x001\x002\x000\x001\x005\x001\x006\x003\x003\x003\x008\x00:\x00w\x00e\x00b\x00:\x000\x00c\x003\x001\x001\x004\x008\x00f\x004\x000\x00e\x001\x008\x00d\x00e\x008\x00e\x002\x00a\x001\x003\x003' @ 313 : 1
+2025/11/20-10:58:22.974 364c Compacting 1@1 + 1@2 files
+2025/11/20-10:58:22.977 364c Generated table #8@1: 96 keys, 1943 bytes
+2025/11/20-10:58:22.977 364c Compacted 1@1 + 1@2 files => 1943 bytes
+2025/11/20-10:58:22.981 364c compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/11/20-10:58:22.982 364c Delete type=2 #5
+2025/11/20-10:58:22.982 364c Delete type=2 #7
+2025/11/20-10:58:22.982 364c Manual compaction at level-1 from '\x00\x04\x01\x02\x013\x00[\x00D\x00E\x00F\x00A\x00U\x00L\x00T\x00]\x00!\x001\x00:\x008\x001\x002\x000\x001\x005\x001\x006\x003\x003\x003\x008\x00:\x00w\x00e\x00b\x00:\x000\x00c\x003\x001\x001\x004\x008\x00f\x004\x000\x00e\x001\x008\x00d\x00e\x008\x00e\x002\x00a\x001\x003\x003' @ 313 : 1 .. (end); will stop at (end)

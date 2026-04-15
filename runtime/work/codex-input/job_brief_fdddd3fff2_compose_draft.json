@@ -1,0 +1,28 @@
+{
+  "job_id": "job_brief_fdddd3fff2",
+  "content_id": "brief_fdddd3fff2",
+  "step_name": "compose_draft",
+  "prompt": "Generate a first-pass channel-ready draft package from the brief. Keep the copy concise and structurally reusable. The final draft must be written in Korean, even if the source material was collected from global non-Korean channels.",
+  "payload": {
+    "brief": {
+      "brief_id": "brief_fdddd3fff2",
+      "goal": "click",
+      "audience": [
+        "designer",
+        "operator"
+      ],
+      "topic": "automation",
+      "angle": "manual stub extraction from source input",
+      "hook": "문제는 실행보다 구조에 있다: automation",
+      "core_message": "Teams often automate publishing before they design approval and review boundaries.",
+      "cta": "이 구조를 기준으로 현재 운영 방식을 점검해보세요.",
+      "format_family": "article",
+      "channel_plan": [
+        "website",
+        "linkedin"
+      ],
+      "score": 0.47,
+      "created_at": "2026-04-15T01:36:59Z"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "count": 1,
+  "channel": "youtube",
+  "sources": [
+    {
+      "status": "skipped_duplicate",
+      "source_id": "youtube_db13c06532ee",
+      "source_url": "https://www.youtube.com/watch?v=rgyIkxhk1TY"
+    }
+  ]
+}

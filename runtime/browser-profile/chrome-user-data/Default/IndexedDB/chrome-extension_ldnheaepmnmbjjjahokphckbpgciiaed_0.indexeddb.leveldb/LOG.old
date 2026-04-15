@@ -1,0 +1,5 @@
+2026/03/31-20:54:32.692 1824 Reusing MANIFEST C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\chrome-extension_ldnheaepmnmbjjjahokphckbpgciiaed_0.indexeddb.leveldb/MANIFEST-000001
+2026/03/31-20:54:32.695 1824 Recovering log #3981
+2026/03/31-20:54:32.696 1824 Reusing old log C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\chrome-extension_ldnheaepmnmbjjjahokphckbpgciiaed_0.indexeddb.leveldb/003981.log 
+2026/03/31-20:54:32.696 1824 Delete type=2 #3980
+2026/03/31-20:54:32.716 590c Manual compaction at level-0 from ' v\x06\x00\x00\x00' @ 72057594037927935 : 1 .. ' w\x06\x00\x00\x00' @ 0 : 0; will stop at (end)

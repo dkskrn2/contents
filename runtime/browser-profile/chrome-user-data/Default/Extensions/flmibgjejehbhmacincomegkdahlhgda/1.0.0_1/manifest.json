@@ -1,0 +1,51 @@
+{
+   "action": {
+      "default_icon": "icon-34.png",
+      "default_popup": "popup/index.html"
+   },
+   "background": {
+      "service_worker": "background.js",
+      "type": "module"
+   },
+   "content_scripts": [ {
+      "js": [ "content-ui/claude.iife.js" ],
+      "matches": [ "https://claude.ai/*" ]
+   }, {
+      "js": [ "content-ui/chatgpt.iife.js" ],
+      "matches": [ "https://chatgpt.com/*" ]
+   }, {
+      "js": [ "content-ui/v0.iife.js" ],
+      "matches": [ "https://v0.app/*" ]
+   }, {
+      "js": [ "content-ui/gemini.iife.js" ],
+      "matches": [ "https://gemini.google.com/*" ]
+   }, {
+      "js": [ "content-ui/grok.iife.js" ],
+      "matches": [ "https://grok.com/*" ]
+   }, {
+      "js": [ "content-ui/aistudio.iife.js" ],
+      "matches": [ "https://aistudio.google.com/*" ]
+   }, {
+      "js": [ "content-ui/lovable.iife.js" ],
+      "matches": [ "https://lovable.dev/*" ]
+   } ],
+   "default_locale": "en",
+   "description": "Transform questions into expert prompts. Works with ChatGPT, Claude, & all AI platforms. Better prompts. Better answers.",
+   "externally_connectable": {
+      "matches": [ "https://www.maskara.ai/*" ]
+   },
+   "host_permissions": [ "https://claude.ai/*", "https://chatgpt.com/*", "https://v0.app/*", "https://gemini.google.com/*", "https://grok.com/*", "https://aistudio.google.com/*", "https://lovable.dev/*", "https://www.maskara.ai/*", "https://maskara-main-529622734204.us-central1.run.app/*" ],
+   "icons": {
+      "128": "icon-128.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAsM1nIntdqkY5gHAYKdsshjCpRCBrctuUF5rzkcLuNxjAgUclXwSBpHU0eFSLjpqpITlEBdf3yTaxMO5IjFd2r8xt5WLtEFZwY0PFuGQH2WwICzJChsT0NLmQf+cuFcy+IxM4f08Yb2pX2r4rbNl52a8X1UxJIfqcrKo5/b/liaNeVBtpCE1xUq3Mb7PP4++XYktJHjLtAf+1zId5aaMApaBsgvNsxm73QTxvAOrKKCYIXh6a1at6wBZ7h+S8ytwxzeu3ll8KYmK0xdbFhmkEHynCFOv8PMV2nHqEdNXma0IpcTgSh1mvaotG3YrC8Y60UBe1PrkY3g1axtvyl3pfpwIDAQAB",
+   "manifest_version": 3,
+   "name": "Maskara - AI Prompt Optimizer for ChatGPT, Claude, Loveable and more",
+   "permissions": [ "storage", "tabs" ],
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "1.0.0",
+   "web_accessible_resources": [ {
+      "matches": [ "https://claude.ai/*", "https://chatgpt.com/*", "https://v0.app/*", "https://gemini.google.com/*", "https://grok.com/*", "https://aistudio.google.com/*", "https://lovable.dev/*", "https://www.maskara.ai/*", "https://maskara-main-529622734204.us-central1.run.app/*" ],
+      "resources": [ "*.js", "*.css", "*.svg", "icon-128.png", "icon-34.png" ]
+   } ]
+}

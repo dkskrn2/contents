@@ -1,0 +1,334 @@
+{
+   "alertChromeInternal": {
+      "description": "Internal page warning",
+      "message": "在Chrome/Edge內部頁面無法運行。"
+   },
+   "alertExtensionError": {
+      "description": "General error message",
+      "message": "擴充功能運行時發生錯誤。\n請檢查控制台。"
+   },
+   "alertRestrictedPage": {
+      "description": "Restricted page warning",
+      "message": "無法在此頁面使用擴充功能。\n(受限頁面)"
+   },
+   "alertStorePage": {
+      "description": "Store page warning",
+      "message": "在商店頁面無法運行。"
+   },
+   "calcClose": {
+      "description": "Close button",
+      "message": "關閉"
+   },
+   "calcConfirm": {
+      "description": "Confirm button",
+      "message": "確認"
+   },
+   "calcHeight": {
+      "description": "Height label",
+      "message": "Height"
+   },
+   "calcHeightPlaceholder": {
+      "description": "高度輸入欄位佔位符",
+      "message": "例如：48"
+   },
+   "calcResults": {
+      "description": "Results title",
+      "message": "Results"
+   },
+   "calcStandard": {
+      "description": "Standard label",
+      "message": "標準"
+   },
+   "calcTitle": {
+      "description": "Calculator title",
+      "message": "手動計算"
+   },
+   "calcWidth": {
+      "description": "Width label",
+      "message": "Width"
+   },
+   "calcWidthPlaceholder": {
+      "description": "寬度輸入欄位佔位符",
+      "message": "例如：48"
+   },
+   "contextMenuCalc": {
+      "description": "Context menu item",
+      "message": "開啟手動計算彈窗"
+   },
+   "contrastRatioLabel": {
+      "description": "Contrast ratio label",
+      "message": "Contrast Ratio"
+   },
+   "cssPixelSize": {
+      "description": "CSS pixel unit",
+      "message": "CSS 像素"
+   },
+   "errorCalcInit": {
+      "description": "Calculator initialization error",
+      "message": "計算器初始化失敗。"
+   },
+   "errorCalculation": {
+      "description": "Calculation error",
+      "message": "計算過程中發生錯誤。"
+   },
+   "errorInputValidation": {
+      "description": "Input validation error",
+      "message": "只能輸入正數。"
+   },
+   "errorInvalidInput": {
+      "description": "Invalid input error",
+      "message": "無效的輸入值。"
+   },
+   "errorMissingElement": {
+      "description": "Element missing error",
+      "message": "找不到必需的元素。"
+   },
+   "errorResultDisplay": {
+      "description": "Result display error",
+      "message": "顯示結果時發生錯誤。"
+   },
+   "errorStorage": {
+      "description": "Storage error",
+      "message": "無法從儲存讀取資料。"
+   },
+   "errorUIInit": {
+      "description": "UI initialization error",
+      "message": "UI初始化失敗。"
+   },
+   "extDescription": {
+      "description": "Extension description",
+      "message": "KWCAG 2.1.3 可操作性檢查項目測量工具"
+   },
+   "extName": {
+      "description": "Extension name",
+      "message": "KWCAG 無障礙檢查器"
+   },
+   "introDesc1": {
+      "description": "Introduction description 1",
+      "message": "提供用於測量KWCAG 2.1的2.1.3可操作性檢查項目的功能"
+   },
+   "introDesc2": {
+      "description": "Introduction description 2",
+      "message": "WCAG 2.2 目標尺寸檢查：即時顯示 WCAG 2.5.8 (AA) 和 2.5.5 (AAA) 合規狀態"
+   },
+   "introDesc3": {
+      "description": "Introduction description 3",
+      "message": "標準: box + padding + border"
+   },
+   "introTip": {
+      "description": "Tip label",
+      "message": "提示"
+   },
+   "introWarning1": {
+      "description": "Introduction warning 1",
+      "message": "* 注意事項：遺憾的是，由於Chrome的特性，無法檢查iframe、frame內部文件。"
+   },
+   "introWarning2": {
+      "description": "Introduction warning 2",
+      "message": "* 按右鍵時顯示的上下文選單中可以開啟手動計算彈窗。"
+   },
+   "kwcag213Label": {
+      "description": "KWCAG 2.1.3 minimum size label",
+      "message": "KWCAG 2.1.3"
+   },
+   "menuIntro": {
+      "description": "Introduction menu",
+      "message": "簡介"
+   },
+   "menuReferences": {
+      "description": "References menu",
+      "message": "參考資料"
+   },
+   "menuSettings": {
+      "description": "Settings menu",
+      "message": "環境設定"
+   },
+   "menuShortcuts": {
+      "description": "Shortcuts menu",
+      "message": "快捷鍵指南"
+   },
+   "menuSupport": {
+      "description": "Support menu",
+      "message": "支援"
+   },
+   "optionContent": {
+      "description": "Options content title",
+      "message": "選項內容"
+   },
+   "optionMenu": {
+      "description": "Options menu title",
+      "message": "選項選單"
+   },
+   "optionPageTitle": {
+      "description": "Options page title",
+      "message": "KWCAG A11y Inspector - 選項"
+   },
+   "optionVersion": {
+      "description": "Version label",
+      "message": "版本"
+   },
+   "pauseMessage": {
+      "description": "Pause message",
+      "message": "已暫停。按ESC鍵繼續。"
+   },
+   "refBasedOn": {
+      "description": "CSSViewer reference description",
+      "message": "基於CSSViewer構建。"
+   },
+   "refContrast": {
+      "description": "WebAIM reference description",
+      "message": "明度對比檢查功能參考了WebAIM的Color Contrast Checker。"
+   },
+   "refDiagonal": {
+      "description": "Diagonal tool reference description",
+      "message": "參考了無障礙元件對角線工具的診斷方法。"
+   },
+   "refMoreLink": {
+      "description": "More link text",
+      "message": "更多"
+   },
+   "refPageRuler": {
+      "description": "Page Ruler reference description",
+      "message": "計算寬度/高度為auto的元素的方法從Page Ruler獲得靈感。"
+   },
+   "reportTranslationError": {
+      "description": "Report translation error link",
+      "message": "報告翻譯錯誤"
+   },
+   "resumeMessage": {
+      "description": "Resume message",
+      "message": "繼續。"
+   },
+   "settingBoxCheck": {
+      "description": "Box model check setting label",
+      "message": "Box Model Check"
+   },
+   "settingContrastCheck": {
+      "description": "Contrast check setting label",
+      "message": "明度對比檢查"
+   },
+   "settingLineTypeDashed": {
+      "description": "Dashed line label",
+      "message": "虛線（dashed）"
+   },
+   "settingLineTypeDotted": {
+      "description": "Dotted line label",
+      "message": "點線（dotted）"
+   },
+   "settingLineTypeSolid": {
+      "description": "Solid line label",
+      "message": "實線（solid）"
+   },
+   "settingLinkMode": {
+      "description": "Link mode setting label",
+      "message": "連結模式"
+   },
+   "settingLinkModeDesc": {
+      "description": "Link mode description",
+      "message": "- 僅檢查到父元素"
+   },
+   "settingLinkModeOff": {
+      "description": "Link mode OFF label",
+      "message": "OFF（所有元素）"
+   },
+   "settingLinkModeOn": {
+      "description": "Link mode ON label",
+      "message": "ON（限定為a、button、input元素）"
+   },
+   "settingMonitor": {
+      "description": "Monitor setting label",
+      "message": "顯示器標準"
+   },
+   "settingOff": {
+      "description": "OFF label",
+      "message": "OFF"
+   },
+   "settingOn": {
+      "description": "ON label",
+      "message": "ON"
+   },
+   "settingResolution": {
+      "description": "Resolution setting label",
+      "message": "解析度標準"
+   },
+   "settingSaveButton": {
+      "description": "Save settings button",
+      "message": "儲存設定"
+   },
+   "settingSaved": {
+      "description": "Settings saved message",
+      "message": "設定已成功儲存。"
+   },
+   "settingSelectorBorder": {
+      "description": "Selector border setting label",
+      "message": "選擇器邊框"
+   },
+   "settingSelectorColor": {
+      "description": "Selector color setting label",
+      "message": "選擇器顏色"
+   },
+   "settingSelectorLine": {
+      "description": "Selector line setting label",
+      "message": "選擇器線條"
+   },
+   "settingTargetSizeCheck": {
+      "description": "Target size check setting label",
+      "message": "目標大小檢查 (WCAG 2.2)"
+   },
+   "shortcutDesc": {
+      "description": "Shortcut description",
+      "message": "使用快捷鍵會更加方便。"
+   },
+   "shortcutEsc": {
+      "description": "ESC shortcut description",
+      "message": "暫停 / 恢復（啟動狀態下可用）"
+   },
+   "supportDesc": {
+      "description": "Support description",
+      "message": "如有疑問或改進建議，請隨時聯繫我們。"
+   },
+   "supportLink": {
+      "description": "Contact link text",
+      "message": "聯繫我們"
+   },
+   "targetSizeEnhanced": {
+      "description": "Enhanced target size label",
+      "message": "目標大小（增強）"
+   },
+   "targetSizeFail": {
+      "description": "Target size requirement failed",
+      "message": "不合格"
+   },
+   "targetSizeInfo": {
+      "description": "Target size check section label",
+      "message": "目標大小檢查"
+   },
+   "targetSizeMinimum": {
+      "description": "Minimum target size label",
+      "message": "目標大小（最小）"
+   },
+   "targetSizePass": {
+      "description": "Target size requirement passed",
+      "message": "合格"
+   },
+   "translationDisclaimer": {
+      "description": "Translation disclaimer",
+      "message": "翻譯由機器翻譯提供，可能包含錯誤。如發現不準確之處，請報告。"
+   },
+   "wcag143AAALabel": {
+      "description": "WCAG 1.4.3 contrast Level AAA label",
+      "message": "WCAG 1.4.3 (AAA)"
+   },
+   "wcag143AALabel": {
+      "description": "WCAG 1.4.3 contrast Level AA label",
+      "message": "WCAG 1.4.3 (AA)"
+   },
+   "wcag255Label": {
+      "description": "WCAG 2.5.5 Target Size Enhanced label",
+      "message": "WCAG 2.5.5 (AAA)"
+   },
+   "wcag258Label": {
+      "description": "WCAG 2.5.8 Target Size Minimum label",
+      "message": "WCAG 2.5.8 (AA)"
+   }
+}

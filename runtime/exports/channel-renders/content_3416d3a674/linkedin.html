@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>인스타그램 성과가 막혔다면, 더 올리기 전에 구조부터 보세요</title>
+<style>
+:root{
+  --graphite:#12161c;
+  --charcoal:#201c18;
+  --ivory:#f7f3eb;
+  --mist:#ece5d7;
+  --copper:#b86b3e;
+  --slate:#31424f;
+  --border:rgba(18,22,28,.10);
+  --shadow:0 22px 60px rgba(18,22,28,.12);
+  --font-ui:"Pretendard Variable","Pretendard","SUIT Variable","SUIT","Noto Sans KR",system-ui,sans-serif;
+  --font-display:"MaruBuri","Noto Serif KR",Georgia,serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  font-family:var(--font-ui);
+  color:var(--charcoal);
+  background:linear-gradient(180deg,#f1ece3 0%,#e7ddd0 100%);
+}
+h1,h2,.linkedin-eyebrow,.linkedin-cta-label{font-family:var(--font-display)}
+.content-shell{width:min(100%,1120px);margin:0 auto;padding:30px 18px 56px}
+.linkedin-post{}
+.linkedin-frame{
+  overflow:hidden;
+  border-radius:30px;
+  border:1px solid var(--border);
+  background:#fffdf8;
+  box-shadow:var(--shadow);
+}
+.linkedin-hero{
+  display:grid;
+  grid-template-columns:minmax(0,1.25fr) 280px;
+  gap:20px;
+  padding:32px 28px 22px;
+  background:linear-gradient(135deg,var(--graphite),var(--slate));
+  color:var(--ivory);
+}
+.linkedin-eyebrow{
+  font-size:12px;
+  text-transform:uppercase;
+  letter-spacing:.14em;
+  color:#d5e0e4;
+}
+.linkedin-hero h1{
+  margin:16px 0 10px;
+  font-size:clamp(32px,4.2vw,52px);
+  line-height:1.02;
+  max-width:13ch;
+}
+.linkedin-hero p{
+  margin:0;
+  max-width:720px;
+  color:#dce4e8;
+  line-height:1.72;
+}
+.linkedin-side-note{
+  padding:16px 18px;
+  border-radius:18px;
+  background:rgba(255,255,255,.08);
+  border:1px solid rgba(255,255,255,.08);
+  align-self:end;
+}
+.linkedin-side-note strong{
+  display:block;
+  margin-bottom:8px;
+  font-size:18px;
+}
+.linkedin-side-note p{
+  margin:0;
+  color:#dce4e8;
+  font-size:14px;
+}
+.linkedin-pulse{
+  display:flex;gap:8px;padding:16px 28px 0;
+}
+.linkedin-pulse div{
+  height:6px;flex:1;border-radius:999px;
+  background:linear-gradient(90deg,var(--copper),#dca16b);
+}
+.linkedin-cards{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:14px;
+  padding:18px;
+}
+.linkedin-card{
+  padding:22px;
+  border-radius:22px;
+  border:1px solid var(--border);
+  background:#fff;
+  display:grid;
+  grid-template-columns:54px minmax(0,1fr);
+  gap:16px;
+  align-items:start;
+}
+.linkedin-index{
+  display:grid;place-items:center;
+  width:54px;height:54px;border-radius:16px;
+  background:var(--graphite);color:var(--ivory);font-weight:700;
+}
+.linkedin-card h2{
+  margin:0 0 10px;
+  font-size:25px;
+  line-height:1.12;
+}
+.linkedin-card p{
+  margin:0;
+  color:#473d34;
+  line-height:1.72;
+}
+.linkedin-footer{
+  margin:0 18px 18px;
+  padding:24px;
+  border-radius:24px;
+  background:linear-gradient(135deg,#eadbc6,#f5ecdf);
+  border:1px solid rgba(18,22,28,.08);
+}
+.linkedin-cta-label{
+  display:block;
+  margin-bottom:8px;
+  font-size:12px;
+  text-transform:uppercase;
+  letter-spacing:.14em;
+  color:var(--slate);
+}
+.linkedin-footer strong{
+  display:block;
+  margin-bottom:8px;
+  font-size:28px;
+  line-height:1.14;
+}
+.linkedin-footer p{
+  margin:0;
+  color:#4c4035;
+  line-height:1.68;
+}
+@media (max-width: 860px){
+  .content-shell{padding:20px 14px 40px}
+  .linkedin-hero{grid-template-columns:1fr;padding:24px 18px 16px}
+  .linkedin-pulse{padding:14px 18px 0}
+  .linkedin-cards{grid-template-columns:1fr;padding:12px}
+  .linkedin-card{grid-template-columns:1fr;padding:16px}
+  .linkedin-index{height:auto;padding:8px 12px;width:max-content}
+  .linkedin-footer{margin:0 12px 12px;padding:18px}
+}
+</style>
+</head>
+<body class="theme-linkedin">
+<main class="content-shell linkedin-post" data-layout="linkedin-v3">
+<article class="linkedin-frame">
+<header class="linkedin-hero">
+  <section>
+    <div class="linkedin-eyebrow">Growthline / Boardroom Note</div>
+    <h1>인스타그램 성과가 막혔다면, 더 올리기 전에 구조부터 보세요</h1>
+    <p>인스타그램 마케팅 성과가 막힐 때 실행량보다 구조를 먼저 점검하도록 유도하는 캐러셀 초안을 생성했습니다.</p>
+  </section>
+  <aside class="linkedin-side-note">
+    <strong>Conversation-first CTA</strong>
+    <p>Slides stay dense enough for authority, but each card still lands one clear point before the next swipe.</p>
+  </aside>
+</header>
+<section class="linkedin-pulse">
+  <div></div><div></div><div></div>
+</section>
+<section class="linkedin-cards">
+  <section class="linkedin-card"><span class="linkedin-index">01</span><h2>인스타그램 성과가 막혔다면, 더 올리기 전에 구조부터 보세요</h2><p>인스타그램 마케팅 성과가 막힐 때 실행량보다 구조를 먼저 점검하도록 유도하는 캐러셀 초안을 생성했습니다.</p></section><section class="linkedin-card"><span class="linkedin-index">02</span><h2>인스타그램 성과가 막혔다면, 더 올리기 전에 구조부터 보세요</h2><p>## 1. Hook 마케팅이 막히는 이유는 실행량 부족이 아니라 구조 부재일 수 있습니다.</p></section><section class="linkedin-card"><span class="linkedin-index">03</span><h2>1. Hook
+마케팅이 막히는 이유는
+실행량 부족이 아니라
+구조 부재일 수 있습니다.</h2><p>## 2. 문제 제기 게시물을 더 자주 올리고, 트렌드를 더 빨리 따라가고, 바이럴을 더 세게 노려도 성과가 쌓이지 않는 순간이 있습니다.</p></section><section class="linkedin-card"><span class="linkedin-index">04</span><h2>2. 문제 제기
+게시물을 더 자주 올리고,
+트렌드를 더 빨리 따라가고,
+바이럴을 더 세게 노려도
+성과가 쌓이지 않는 순간이 있습니다.</h2><p>## 3. 왜 그럴까 콘텐츠가 부족한 게 아니라 고객이 움직이는 흐름이 끊겨 있을 수 있습니다.</p></section><section class="linkedin-card"><span class="linkedin-index">05</span><h2>3. 왜 그럴까
+콘텐츠가 부족한 게 아니라
+고객이 움직이는 흐름이
+끊겨 있을 수 있습니다.</h2><p>## 4. 먼저 볼 것 1 우리는 누구에게 말하고 있나요?</p></section>
+</section>
+<footer class="linkedin-footer">
+  <span class="linkedin-cta-label">Next Move</span>
+  <strong>이 기준으로 지금 운영 중인 인스타그램 콘텐츠 흐름을 점검해보세요.</strong>
+  <p>LinkedIn should read like compressed strategic thinking: decisive, legible, and easy to discuss in comments or DMs.</p>
+</footer>
+</article>
+</main>
+</body>
+</html>

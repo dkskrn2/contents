@@ -1,0 +1,33 @@
+{
+   "action": {
+      "default_icon": "logo_19.png",
+      "default_popup": "popup.html"
+   },
+   "background": {
+      "service_worker": "background.js"
+   },
+   "content_scripts": [ {
+      "all_frames": false,
+      "css": [ "achecker.css" ],
+      "js": [ "lib/Section.js", "lib/Sections.js", "i18n.js", "achecker.js" ],
+      "matches": [ "http://*/*", "https://*/*" ]
+   } ],
+   "content_security_policy": {
+      "extension_pages": "script-src 'self'; object-src 'self'"
+   },
+   "default_locale": "en",
+   "description": "OpenWAX(Open Web Accessibility eXtension) is a tool that can help diagnose and fix the accessibility problem.",
+   "icons": {
+      "128": "logo_128.png",
+      "16": "logo_16.png",
+      "19": "logo_19.png",
+      "48": "logo_48.png"
+   },
+   "key": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQDfaHuiwh1NCPXIq+GcV2QSQfHk4eCOLBlcUU8rTV9N5PE3XuQ9F2V1x0A/TKLTqQpmAdNmBLUgKYCJEDwfBn/yG8M72aBdX+2BGLrpPzaWFz7o3oXfCZy9ZkS/42pGpVxglaMLP8tR8Czwzr5uUBPkIp+fomFHyvbk+NGhSOiGKQIDAQAB",
+   "manifest_version": 3,
+   "name": "OpenWAX",
+   "options_page": "options.html",
+   "permissions": [ "tabs" ],
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "2.0.10"
+}

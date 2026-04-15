@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "channels": [
+    {
+      "channel": "instagram",
+      "seed_path": "config/watchlists/instagram_watchers.seed.json",
+      "mode": "fixed_watchlist",
+      "status": "active"
+    },
+    {
+      "channel": "instagram_business_reels",
+      "seed_path": "config/watchlists/instagram_business_reel_watchers.seed.json",
+      "mode": "fixed_watchlist",
+      "status": "active"
+    },
+    {
+      "channel": "youtube",
+      "seed_path": "config/watchlists/youtube_watchers.seed.json",
+      "mode": "fixed_watchlist",
+      "status": "active"
+    },
+    {
+      "channel": "linkedin",
+      "seed_path": "config/watchlists/linkedin_watchers.seed.json",
+      "mode": "fixed_watchlist",
+      "status": "active"
+    },
+    {
+      "channel": "website",
+      "seed_path": "config/watchlists/website_watchers.seed.json",
+      "mode": "fixed_watchlist",
+      "status": "active"
+    },
+    {
+      "channel": "threads",
+      "seed_path": "config/watchlists/threads_watchers.seed.json",
+      "mode": "search_pool_only",
+      "status": "seed_empty"
+    },
+    {
+      "channel": "line",
+      "seed_path": "config/watchlists/line_watchers.seed.json",
+      "mode": "publish_only",
+      "status": "seed_empty"
+    }
+  ]
+}

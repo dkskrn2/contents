@@ -1,0 +1,14 @@
+2026/03/31-00:26:43.163 5810 Reusing MANIFEST C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\WebStorage\1918\IndexedDB\indexeddb.leveldb/MANIFEST-000001
+2026/03/31-00:26:43.164 5810 Recovering log #29
+2026/03/31-00:26:43.164 5810 Reusing old log C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\WebStorage\1918\IndexedDB\indexeddb.leveldb/000029.log 
+2026/03/31-00:26:43.165 5810 Delete type=2 #27
+2026/03/31-00:26:43.178 5200 Level-0 table #34: started
+2026/03/31-00:26:43.183 5200 Level-0 table #34: 4487 bytes OK
+2026/03/31-00:26:43.186 5200 Delete type=0 #29
+2026/03/31-00:26:43.186 5200 Manual compaction at level-0 from '\x00\x0a\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x0b\x00\x00\x00' @ 0 : 0; will stop at '\x00\x0a\x00\x00\x05' @ 525 : 1
+2026/03/31-00:26:43.187 5200 Compacting 1@0 + 1@1 files
+2026/03/31-00:26:43.191 5200 Generated table #35@0: 31 keys, 2449 bytes
+2026/03/31-00:26:43.191 5200 Compacted 1@0 + 1@1 files => 2449 bytes
+2026/03/31-00:26:43.193 5200 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/03/31-00:26:43.194 5200 Delete type=2 #34
+2026/03/31-00:26:43.194 5200 Manual compaction at level-0 from '\x00\x0a\x00\x00\x05' @ 525 : 1 .. '\x00\x0b\x00\x00\x00' @ 0 : 0; will stop at (end)

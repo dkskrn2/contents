@@ -1,0 +1,6 @@
+2026/03/24-11:13:43.928 1ab8 Creating DB C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_calendar.kakao.com_0.indexeddb.leveldb since it was missing.
+2026/03/24-11:13:43.940 1ab8 Reusing MANIFEST C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_calendar.kakao.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/03/24-11:14:08.737 772c Level-0 table #5: started
+2026/03/24-11:14:08.740 772c Level-0 table #5: 1939 bytes OK
+2026/03/24-11:14:08.746 772c Delete type=0 #3
+2026/03/24-11:14:08.746 772c Manual compaction at level-0 from (begin) .. (end); will stop at (end)

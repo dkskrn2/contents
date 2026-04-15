@@ -1,0 +1,274 @@
+*, *:before, *:after {
+  -moz-box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+body {
+	font-family: 'Noto Sans', 'Arial', 'Helvetica Neue', 'San Francisco', 'Segoe UI', 'DejaVu Sans', 'Liberation Sans', 'Roboto', sans-serif;
+	background-color: #fff;
+	color: rgb(255,255,255);
+
+	margin: 0;
+	padding: 0;
+
+	min-width: 290px;
+	/*min-height: 252px;*/
+}
+
+#popup-content {
+	padding: 15px 20px;
+	-webkit-transition: all 5s ease-in-out;
+	-o-transition: all 5s ease-in-out;
+	transition: all 5s ease-in-out;
+
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+
+#service {
+	font-weight: bold;
+	text-transform: uppercase;
+}
+#email {
+	font-weight: normal;
+}
+#notice_title {
+	font-size: 14px;
+}
+#databoard {
+}
+
+p {
+	font-size: 15px;
+	margin-bottom: 5px;
+	margin-top: 5px;
+}
+
+ul {
+	margin: 0;
+	padding:0;
+}
+
+ul li {
+	display: inline;
+	list-style-type: none;
+}
+
+.buttons-container {
+	width: 90%;
+	margin: auto;
+	margin-top: 15px;
+}
+
+ul.logout {
+	margin-top: 15px;
+}
+
+
+div.review {
+	margin-bottom: 10px;
+	padding: 5px 10px;
+	text-align: right;
+}
+
+div.review a {
+	font-size: 11px;
+	color: #222222;
+	text-decoration: none;
+	font-weight: bold;
+}
+
+div.review > a > span {
+	display: table-caption;
+}
+/*
+Next block overrides chrome autofill yellow background color and black font.
+Note that the selected background color MUST be a solid color or this won't work.
+*/
+
+
+
+.listly-field {
+	font-family: 'Raleway', sans-serif;
+	font-size: 15px;
+	text-overflow: ellipsis;
+	
+	color: #495057;
+	background-color: rgba(255,255,255,1);
+
+	width: 100%;
+	height: 40px;
+	line-height: 40px;
+	margin: 0 auto 10px;
+	padding: 0 20px;
+
+	border: 1px solid rgba(0,0,0,0.15);
+    border-radius: 5px;
+}
+
+.listly-field::-webkit-input-placeholder {
+	color: #495057;
+}
+
+.listly-field:-moz-placeholder { /* Firefox 18- */
+	color: #495057; 
+}
+
+.listly-field::-moz-placeholder {  /* Firefox 19+ */
+	color: #495057; 
+}
+
+.listly-field:-ms-input-placeholder {  
+	color: #495057;
+}
+
+.listly-field:focus {
+	border: 1px solid #be0000;
+	outline: none;
+}
+
+.listly-button {
+	font-family: 'Libre Franklin', sans-serif;
+	font-size: 14px;
+	font-weight: bold;
+	text-decoration: none;
+    text-overflow: ellipsis;
+
+	color: rgb(252, 250, 250);
+	background-color: #00633e;
+
+	display: inline-block;
+	width: 100%;
+	height: 40px;
+	line-height: 40px;
+
+	margin: 0 auto 10px;
+	padding: 0 20px;
+	border: none;
+    border-radius: 25px;
+	text-align: center;
+	cursor: pointer;
+}
+
+.listly-button:focus {
+	border: 2px solid #00633e;
+}
+
+.listly-button:hover {
+	border: 2px solid #00633e;
+	color: #00633e;
+	background-color: rgba(255,255,255,0.25);
+}
+
+.listly-button:hover img {
+	filter: invert(75%) sepia(15%) saturate(4000%) hue-rotate(120deg) brightness(90%) contrast(100%)
+}
+
+.listly-button.disabled {
+	background: #eee;
+	color: #b2abab;
+	/* color: rgba(255,255,255,0.5); */
+	pointer-events: none;
+   	cursor: default;
+}
+
+.listly-button strong {
+	font-size: 14px;
+	padding-left: 3px;
+	text-transform: uppercase;
+}
+
+.listly-button.review-button {
+	background: #ffea74;
+	color: #000000;
+	font-weight: bold;
+}
+.listly-button.review-button:focus {
+	border: 2px solid #ffc600;
+	font-weight: bold;
+}
+
+.listly-button.review-button:hover {
+	border: 2px solid #ffc600;
+	color: #000000;
+	background-color: #ffc600;
+	font-weight: bold;
+}
+
+.strong-text {
+	font-weight: 900;
+}
+
+
+#login-error {
+	margin-top: 18px;
+}
+
+#login_button {
+	margin-top: 10px;
+}
+
+#login_footer {
+	margin: 5px 0 20px 0;
+}
+
+.header,
+.footer {
+	display: flex;
+	justify-content: space-between;
+}
+
+#login_footer a,
+.header a,
+.footer a {
+	color: #495057;
+	font-size: 12px;
+	font-weight: normal;
+	text-decoration: none;
+}
+
+#forgot_password {
+	float: left;
+}
+#create_account {
+	float: right;
+}
+
+.divider {
+	border-top: 1px dotted #e8e8e8;
+	width: 100%;
+	margin: 20px 0;
+}
+
+.divider-bottom {
+	border-top: 1px dotted #e8e8e8;
+	width: 100%;
+	margin: 20px 0;
+}
+
+#login-error {
+	color: #df0000;
+	font-size: 15px;
+	line-height: 25px;
+	text-align: center;
+}
+
+#offline_text p {
+	color: #495057;
+	font-size: 15px;
+	line-height: 45px;
+	text-align: center;
+}
+
+
+@keyframes fadeEffect {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+}
+
+.fa-fade-three-times {
+    animation: fadeEffect 1s ease-in-out 1; /* 3회 반복 */
+}

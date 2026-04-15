@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CodexTaskResult",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "job_id",
+    "content_id",
+    "step_name",
+    "status",
+    "result",
+    "warnings",
+    "error"
+  ],
+  "properties": {
+    "job_id": {
+      "type": "string"
+    },
+    "content_id": {
+      "type": "string"
+    },
+    "step_name": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "success",
+        "error"
+      ]
+    },
+    "result": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "mode",
+        "summary",
+        "headline",
+        "body_markdown",
+        "cta",
+        "notes"
+      ],
+      "properties": {
+        "mode": {
+          "type": "string"
+        },
+        "summary": {
+          "type": "string"
+        },
+        "headline": {
+          "type": "string"
+        },
+        "body_markdown": {
+          "type": "string"
+        },
+        "cta": {
+          "type": "string"
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "warnings": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "error": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "additionalProperties": false,
+      "required": [
+        "type",
+        "message"
+      ],
+      "properties": {
+        "type": {
+          "type": "string"
+        },
+        "message": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+2026/03/18-13:01:24.002 cf8 Creating DB C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_st.blumn.ai_0.indexeddb.leveldb since it was missing.
+2026/03/18-13:01:24.013 cf8 Reusing MANIFEST C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_st.blumn.ai_0.indexeddb.leveldb/MANIFEST-000001
+2026/03/18-13:01:24.128 823c Level-0 table #5: started
+2026/03/18-13:01:24.133 823c Level-0 table #5: 1180 bytes OK
+2026/03/18-13:01:24.141 823c Delete type=0 #3
+2026/03/18-13:01:24.142 823c Manual compaction at level-0 from '\x00\x02\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x03\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/03/18-13:01:24.310 823c Level-0 table #7: started
+2026/03/18-13:01:24.316 823c Level-0 table #7: 919 bytes OK
+2026/03/18-13:01:24.325 823c Delete type=0 #4
+2026/03/18-13:01:24.326 823c Manual compaction at level-0 from '\x00\x03\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x04\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/03/18-13:01:32.963 cf8 Level-0 table #9: started
+2026/03/18-13:01:32.975 cf8 Level-0 table #9: 4103 bytes OK
+2026/03/18-13:01:32.987 cf8 Delete type=0 #6
+2026/03/18-13:01:32.991 cf8 Manual compaction at level-0 from (begin) .. (end); will stop at '\x00\x06\x00\x00\xc8\x19\x00m\x00i\x00x\x00p\x00a\x00n\x00e\x00l\x00R\x00e\x00c\x00o\x00r\x00d\x00i\x00n\x00g\x00R\x00e\x00g\x00i\x00s\x00t\x00r\x00y' @ 239 : 1
+2026/03/18-13:01:32.992 cf8 Compacting 1@0 + 1@1 files
+2026/03/18-13:01:33.000 cf8 Generated table #10@0: 132 keys, 2681 bytes
+2026/03/18-13:01:33.000 cf8 Compacted 1@0 + 1@1 files => 2681 bytes
+2026/03/18-13:01:33.006 cf8 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/03/18-13:01:33.007 cf8 Delete type=2 #7
+2026/03/18-13:01:33.007 cf8 Delete type=2 #9
+2026/03/18-13:01:33.008 cf8 Manual compaction at level-0 from '\x00\x06\x00\x00\xc8\x19\x00m\x00i\x00x\x00p\x00a\x00n\x00e\x00l\x00R\x00e\x00c\x00o\x00r\x00d\x00i\x00n\x00g\x00R\x00e\x00g\x00i\x00s\x00t\x00r\x00y' @ 239 : 1 .. (end); will stop at (end)
+2026/03/18-13:01:33.008 cf8 Manual compaction at level-1 from (begin) .. (end); will stop at '\x00\x06\x00\x00\xc8\x19\x00m\x00i\x00x\x00p\x00a\x00n\x00e\x00l\x00R\x00e\x00c\x00o\x00r\x00d\x00i\x00n\x00g\x00R\x00e\x00g\x00i\x00s\x00t\x00r\x00y' @ 239 : 1
+2026/03/18-13:01:33.008 cf8 Compacting 1@1 + 1@2 files
+2026/03/18-13:01:33.011 cf8 Generated table #11@1: 73 keys, 2102 bytes
+2026/03/18-13:01:33.011 cf8 Compacted 1@1 + 1@2 files => 2102 bytes
+2026/03/18-13:01:33.016 cf8 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/03/18-13:01:33.016 cf8 Delete type=2 #5
+2026/03/18-13:01:33.016 cf8 Delete type=2 #10
+2026/03/18-13:01:33.017 cf8 Manual compaction at level-1 from '\x00\x06\x00\x00\xc8\x19\x00m\x00i\x00x\x00p\x00a\x00n\x00e\x00l\x00R\x00e\x00c\x00o\x00r\x00d\x00i\x00n\x00g\x00R\x00e\x00g\x00i\x00s\x00t\x00r\x00y' @ 239 : 1 .. (end); will stop at (end)

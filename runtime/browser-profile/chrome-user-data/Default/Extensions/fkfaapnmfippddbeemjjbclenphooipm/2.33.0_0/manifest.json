@@ -1,0 +1,32 @@
+{
+   "action": {
+   },
+   "author": "Stark Lab, Inc.",
+   "background": {
+      "service_worker": "background.bundle.js"
+   },
+   "content_scripts": [ {
+      "all_frames": true,
+      "js": [ "devtool/content-script.bundle.js" ],
+      "matches": [ "\u003Call_urls>" ]
+   } ],
+   "description": "Find and fix compliance issues in record time with automated checks and smart suggestions.",
+   "devtools_page": "devtool/background.html",
+   "host_permissions": [ "*://*/*" ],
+   "icons": {
+      "128": "stark-128.png",
+      "16": "stark-16.png",
+      "32": "stark-32.png",
+      "48": "stark-48.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAi+E21v1gKMEXevYXygL+9nUISkPiRaA74RcKu7PWFLumzuE0KQZB1qRT5x0bwTq5j4PynSUfjUSJO132o3sqDajwnEkEczZhxy3LEYex/KHFYJ+L8ckTVEP9qYTZHRA6Wp0LNeQzwZptss/5FWjr/mYLi4dkC7mQfyDSfR3UMpgxXpxCQReeB0/kPgOwHaRzVws1odC5mC05ExW+r6aWa3OlqF7EyFYg3mxDwi823PKG/crQFDz65SpUXy+74SJ26geI6CVP6X2zkF3N9s203glrR0qaRSd24zPgMmAxsraCDI395lwL5FZlsQdDkBecH1/ofHK8EbNhqUTHhxdEdwIDAQAB",
+   "manifest_version": 3,
+   "name": "Stark Accessibility Checker",
+   "permissions": [ "storage", "activeTab", "scripting" ],
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "2.33.0",
+   "web_accessible_resources": [ {
+      "matches": [ "\u003Call_urls>" ],
+      "resources": [ "scan-illo.png", "scan-illo--dark.png", "sidekick-gradient-light.png", "sidekick-gradient-dark.png", "premium-upsell.png", "projects-chart.png" ]
+   } ]
+}

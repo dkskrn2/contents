@@ -1,0 +1,19 @@
+{
+  "brief_id": "brief_fdddd3fff2",
+  "goal": "click",
+  "audience": [
+    "designer",
+    "operator"
+  ],
+  "topic": "automation",
+  "angle": "manual stub extraction from source input",
+  "hook": "문제는 실행보다 구조에 있다: automation",
+  "core_message": "Teams often automate publishing before they design approval and review boundaries.",
+  "cta": "이 구조를 기준으로 현재 운영 방식을 점검해보세요.",
+  "format_family": "article",
+  "channel_plan": [
+    "website",
+    "linkedin"
+  ],
+  "score": 0.47
+}

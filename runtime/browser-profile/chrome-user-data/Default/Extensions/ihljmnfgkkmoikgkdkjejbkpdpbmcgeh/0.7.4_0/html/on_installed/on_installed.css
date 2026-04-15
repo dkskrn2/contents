@@ -1,0 +1,37 @@
+html, body {
+    /*background-color: #F5F3F0;*/
+    background-image: url('./on_installed_2.png'); /* 배경 이미지 경로 */
+    background-size: cover; /* 이미지를 화면 전체에 맞춤 */
+    background-position: center; /* 이미지를 가운데에 배치 */
+    background-repeat: no-repeat; /* 이미지 반복 없음 */
+    text-align: center;
+}
+
+.installed-logo {
+    text-align: left;
+    padding: 30px 30px;
+    margin-bottom: 100px;
+
+}
+.installed-msg {
+    font-family: 'Noto Sans', 'Arial', 'Helvetica Neue', 'San Francisco', 'Segoe UI', 'DejaVu Sans', 'Liberation Sans', 'Roboto', sans-serif;
+    font-weight: bold;
+    font-size: 3.2rem;
+    color: #fff;
+    padding: 0px 0px 60px 0px;
+}
+
+
+.video-container {
+    display: inline-block;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2), 0 6px 20px rgba(0, 0, 0, 0.19);
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 0 auto; /* 중앙 정렬을 위해 좌우 마진을 자동으로 설정합니다 */
+}
+
+video {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}

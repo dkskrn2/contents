@@ -1,0 +1,37 @@
+{
+  "Source Items": {
+    "database_id": "2ede5c80-de6d-46c2-8298-5acda8be0812",
+    "data_source_id": "54d93d83-8c27-4431-b85c-263a63df7cef",
+    "env_key": "NOTION_SOURCE_ITEMS_DATA_SOURCE_ID"
+  },
+  "Briefs": {
+    "database_id": "c8182a11-bf27-4e5e-a8fe-613a83cda1fa",
+    "data_source_id": "cc66f951-433c-4f7f-b537-46563888a3de",
+    "env_key": "NOTION_BRIEFS_DATA_SOURCE_ID"
+  },
+  "Content Items": {
+    "database_id": "7f82949d-aed1-41d0-add2-3d72b3b2faa3",
+    "data_source_id": "f761c280-4b37-477c-8669-70c396fac3c6",
+    "env_key": "NOTION_CONTENT_ITEMS_DATA_SOURCE_ID"
+  },
+  "Assets": {
+    "database_id": "c37fd44d-dd69-44e9-9ce7-8749bb7c9b1c",
+    "data_source_id": "d460eeb5-4fab-4483-9aee-21a547d13388",
+    "env_key": "NOTION_ASSETS_DATA_SOURCE_ID"
+  },
+  "Publish Attempts": {
+    "database_id": "b8d2248e-e997-4c6f-8d2a-ee9945c00d2c",
+    "data_source_id": "638dbbc2-ba79-4c66-bfc2-80943aa7ed1c",
+    "env_key": "NOTION_PUBLISH_ATTEMPTS_DATA_SOURCE_ID"
+  },
+  "Failures": {
+    "database_id": "7dbaf573-a389-4b4a-8e57-3b816d0aa0dd",
+    "data_source_id": "25d1b298-f582-4a43-bde9-54916098c05c",
+    "env_key": "NOTION_FAILURES_DATA_SOURCE_ID"
+  },
+  "Experiments": {
+    "database_id": "2f66a988-9bb4-48d6-96bf-e129f9afacf8",
+    "data_source_id": "1a3986a9-97b9-4656-987a-81ceb3055601",
+    "env_key": "NOTION_EXPERIMENTS_DATA_SOURCE_ID"
+  }
+}

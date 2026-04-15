@@ -1,0 +1,374 @@
+{
+   "TabsInsufficientUrlAvailable": {
+      "message": "Доступно"
+   },
+   "TabsInsufficientUrlDesc": {
+      "message": "Недостаточно URL для извлечения вкладок."
+   },
+   "TabsInsufficientUrlRequired": {
+      "message": "Требуется"
+   },
+   "TabsInsufficientUrlShortage": {
+      "message": "Не хватает"
+   },
+   "TabsInsufficientUrlTipText": {
+      "message": "Пополните баланс или закройте вкладки."
+   },
+   "TabsInsufficientUrlTitle": {
+      "message": "Недостаточно Advanced URL"
+   },
+   "TabsNoUrlClose": {
+      "message": "Закрыть"
+   },
+   "TabsNoUrlDesc": {
+      "message": "Вы израсходовали все кредиты для извлечения вкладок."
+   },
+   "TabsNoUrlFAQ": {
+      "message": "Как пополнить?"
+   },
+   "TabsNoUrlFAQLink": {
+      "message": "https://help.listly.io/support/faq/credits/i-used-up-all-my-credits-advanced-urls-.-how-do-i-recharge"
+   },
+   "TabsNoUrlRecharge": {
+      "message": "Пополнить"
+   },
+   "TabsNoUrlTitle": {
+      "message": "Advanced URL исчерпаны"
+   },
+   "accessCookie": {
+      "description": "",
+      "message": "ИСПОЛЬЗОВАТЬ COOKIE"
+   },
+   "appDesc": {
+      "message": "Бесплатный и простой в использовании инструмент для веб-скрапинга. Извлекайте данные из веб-страниц в несколько кликов"
+   },
+   "appName": {
+      "message": "Listly - Веб-скрапинг"
+   },
+   "appTitle": {
+      "message": "Веб-страница в электронную таблицу"
+   },
+   "availableFreeUsage": {
+      "message": "Бесплатно 10 URL в месяц"
+   },
+   "availableTryforfree": {
+      "message": ""
+   },
+   "availableUnlimited": {
+      "message": "Безлимитно"
+   },
+   "biggerElement": {
+      "message": "[Ошибка]\nВыберите другой элемент"
+   },
+   "copyrightDescription": {
+      "message": "Большинство изображений имеют разные лицензии. Убедитесь, что вы проверили, требуется ли лицензия для использования или распространения загруженных изображений, и соблюдайте законы об авторском праве."
+   },
+   "copyrightTitle": {
+      "message": "Уведомление об авторских правах на изображения"
+   },
+   "createAccount": {
+      "message": "Создать аккаунт"
+   },
+   "databoard": {
+      "message": "Панель данных"
+   },
+   "downloadBtn": {
+      "message": "Скачать"
+   },
+   "editLimitModalConfirm": {
+      "message": "Продолжить"
+   },
+   "editLimitModalMessage": {
+      "message": "\u003Cb>5 умных опций\u003C/b> бесплатного плана\u003Cbr>покрывают большинство потребностей именования файлов"
+   },
+   "editLimitModalNotice": {
+      "message": "Настраиваемое именование доступно в премиум-версии"
+   },
+   "editLimitModalTitle": {
+      "message": "Хотите редактировать имена файлов?"
+   },
+   "editLimitModalUpgrade": {
+      "message": "Включить настраиваемое именование"
+   },
+   "emailAddress": {
+      "message": "Электронная почта"
+   },
+   "excelOptionTooltip": {
+      "message": "Сначала выберите опцию 'Excel'"
+   },
+   "filenameError": {
+      "message": "Пожалуйста, назовите все изображения."
+   },
+   "filenameOption1": {
+      "message": "Оригинальное имя"
+   },
+   "filenameOption2": {
+      "message": "Из Excel"
+   },
+   "filenameOption3": {
+      "message": "Только номера"
+   },
+   "filenameOption4": {
+      "message": "Номер + оригинал"
+   },
+   "filenameOption5": {
+      "message": "Номер + Excel"
+   },
+   "filenameOption6": {
+      "message": "Номер + своё"
+   },
+   "filenamePlaceholder": {
+      "message": "Введите имена файлов или загрузите из файла Excel\n\nПример:\nfilename_A\nfilename_B\nfilename_C\n..."
+   },
+   "filenamePlaceholderCanvas": {
+      "message": "Выберите вариант именования файлов\n\nПример:\nfilename_A\nfilename_B\nfilename_C\n..."
+   },
+   "filenameTitle": {
+      "message": "Имена файлов"
+   },
+   "forgotPassword": {
+      "message": "Забыли пароль"
+   },
+   "imgDownHowToUse": {
+      "message": "Как использовать"
+   },
+   "imgDownHowToUseLink": {
+      "message": "https://help.listly.io/support/faq/listly-image-downloader"
+   },
+   "imgDownSubTitle": {
+      "message": "Загружайте несколько изображений одновременно - сохраняйте исходное качество, порядок и выбирайте имена файлов"
+   },
+   "installedHelloMessage1": {
+      "message": "1. Закрепите для быстрого доступа!"
+   },
+   "installedHelloMessage2": {
+      "message": "2. Извлекайте данные одним кликом"
+   },
+   "installedHelloVideo": {
+      "description": "file path of hello video",
+      "message": "../../media/on_installed_en.mp4"
+   },
+   "invalidModalBase64": {
+      "message": "Base64 данные изображения, начинающиеся с \u003Cb>data:image/\u003C/b>"
+   },
+   "invalidModalClose": {
+      "message": "Закрыть"
+   },
+   "invalidModalSubtitle": {
+      "message": "URL изображения должен быть одним из:"
+   },
+   "invalidModalTitle": {
+      "message": "Неверный URL изображения"
+   },
+   "invalidModalWebUrl": {
+      "message": "Веб-URL, начинающийся с \u003Cb>http://\u003C/b> или \u003Cb>https://\u003C/b>"
+   },
+   "loadExcelBtn": {
+      "message": "Загрузить URL из Excel"
+   },
+   "logIn": {
+      "message": "Войти"
+   },
+   "logOut": {
+      "message": "Выйти"
+   },
+   "loginModalSubtitle": {
+      "message": "Получите мгновенный доступ к бесплатным функциям"
+   },
+   "loginModalText1": {
+      "message": "Загружайте до 50 изображений одновременно"
+   },
+   "loginModalText2": {
+      "message": "Легко переименовывайте изображения через URL и Excel"
+   },
+   "loginModalText3": {
+      "message": "Загружайте в оригинальном качестве и формате"
+   },
+   "loginModalTitle": {
+      "message": "Войдите для загрузки"
+   },
+   "loginRequired": {
+      "message": "Пожалуйста, войдите"
+   },
+   "needUpgrade": {
+      "message": "Улучшить план"
+   },
+   "networkError": {
+      "message": "Ошибка сети"
+   },
+   "openTabsConfirmButtonCopy": {
+      "message": "Копировать"
+   },
+   "openTabsConfirmButtonOpen": {
+      "message": "Открыть"
+   },
+   "openTabsConfirmHeaderLinkCopied": {
+      "message": "Скопировано!"
+   },
+   "openTabsConfirmHeaderLinkCopyFailed": {
+      "message": "Не удалось скопировать"
+   },
+   "openTabsConfirmHeaderLinkCopying": {
+      "message": "Копирование..."
+   },
+   "openTabsConfirmHeaderLinkSelected": {
+      "message": "выбрано"
+   },
+   "openTabsSettingCancel": {
+      "message": "Отмена"
+   },
+   "openTabsSettingInstruction1": {
+      "message": "\u003Cstrong>Удерживайте клавишу \u003Cspan id=\"active-key-name\">Shift\u003C/span> и перетаскивайте мышью\u003C/strong> для выбора ссылок."
+   },
+   "openTabsSettingInstruction2": {
+      "message": "После выбора вы можете скопировать ссылки или открыть их в новых вкладках."
+   },
+   "openTabsSettingLabel1": {
+      "message": "Клавиша активации:"
+   },
+   "openTabsSettingLabel2": {
+      "message": "Задержка:"
+   },
+   "openTabsSettingSave": {
+      "message": "Сохранить"
+   },
+   "openTabsSettingSecond": {
+      "message": "секунд"
+   },
+   "part": {
+      "message": "Частично"
+   },
+   "parts": {
+      "message": "Частично"
+   },
+   "partsIntro": {
+      "message": "Введение в частичное извлечение"
+   },
+   "partsIntroLink": {
+      "message": "https://help.listly.io/getting-started/extension-features/parts"
+   },
+   "password": {
+      "message": "Пароль"
+   },
+   "premiumFeature1": {
+      "message": "Безлимитные загрузки"
+   },
+   "premiumFeature2": {
+      "message": "Прямое редактирование имён файлов"
+   },
+   "premiumFeatureTitle": {
+      "message": "Функции Light Plan"
+   },
+   "preview": {
+      "message": "Предпросмотр"
+   },
+   "previewFilename1": {
+      "message": "01_filename_A.png"
+   },
+   "previewFilename2": {
+      "message": "02_filename_B.png"
+   },
+   "previewFilename3": {
+      "message": "03_filename_C.png"
+   },
+   "previewInvalidUrl": {
+      "message": "Неверный URL"
+   },
+   "previewSubTitle": {
+      "message": "Первые 3 изображения (Имя файла, Размеры, Формат)"
+   },
+   "readyToDownload": {
+      "message": "Готово к загрузке"
+   },
+   "reload": {
+      "message": "Перезагрузить"
+   },
+   "resetBtn": {
+      "message": "Сбросить"
+   },
+   "selectFilenameOption": {
+      "message": "👆 Выберите вариант именования файлов"
+   },
+   "signInBtn": {
+      "message": "Вход"
+   },
+   "signUpBtn": {
+      "message": "Регистрация"
+   },
+   "stopBtn": {
+      "message": "Остановить"
+   },
+   "suggestLink": {
+      "message": "https://www.listly.io/contact?about=suggest"
+   },
+   "suggestTitle": {
+      "message": "Предложить"
+   },
+   "tableLike": {
+      "description": "",
+      "message": "ТАБЛИЧНЫЕ ДАННЫЕ"
+   },
+   "tabsIntro1": {
+      "message": "Что такое извлечение данных из вкладок?"
+   },
+   "tabsIntro2": {
+      "message": "Попробуйте бесплатно"
+   },
+   "tabsIntroLink": {
+      "message": "https://help.listly.io/getting-started/extension-features/tabs-parts"
+   },
+   "tabsMenuTooltip": {
+      "message": "Извлечение из нескольких вкладок"
+   },
+   "tabsOpen": {
+      "message": "Открыть вкладки"
+   },
+   "unableLogIn": {
+      "message": "Не удалось войти"
+   },
+   "upgradeModalBtn": {
+      "message": "Улучшить план"
+   },
+   "upgradeModalTitle": {
+      "message": "Доступно в \u003Cb class=\"text-uppercase mx-1\">Light Plan\u003C/b>"
+   },
+   "upgradeToEdit": {
+      "message": "🔒 Редактировать имена"
+   },
+   "urlError": {
+      "message": "Неверный URL:"
+   },
+   "urlLimitModalConfirm": {
+      "message": "Продолжить"
+   },
+   "urlLimitModalMessage": {
+      "message": "Бесплатные аккаунты могут добавлять\u003Cbr>\u003Cb>до 50 URL одновременно\u003C/b>"
+   },
+   "urlLimitModalNotice": {
+      "message": "Оставшиеся URL были удалены"
+   },
+   "urlLimitModalTitle": {
+      "message": "Достигнут максимум URL"
+   },
+   "urlLimitModalUpgrade": {
+      "message": "Разблокировать безлимитные URL"
+   },
+   "urlPlaceholder": {
+      "message": "Введите URL изображений или загрузите из файла Excel\n\nПример:\nhttps://example.com/image_1.jpg\nhttps://example.com/image_2.jpg\ndata:image/jpeg;base64,/9j/4... (поддерживается base64)\n..."
+   },
+   "urlTitle": {
+      "message": "URL изображений"
+   },
+   "verifyEmail": {
+      "message": "Подтвердите адрес электронной почты.\u003Cbr>Мы только что отправили письмо повторно"
+   },
+   "whole": {
+      "message": "Целиком"
+   },
+   "wrongEmail": {
+      "message": "Неверный адрес электронной почты"
+   },
+   "wrongPassword": {
+      "message": "Неверный пароль"
+   }
+}

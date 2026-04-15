@@ -1,0 +1,6 @@
+2026/03/25-15:11:35.983 536c Creating DB C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_my247.etoos.com_0.indexeddb.leveldb since it was missing.
+2026/03/25-15:11:35.995 536c Reusing MANIFEST C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_my247.etoos.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/03/25-15:20:26.159 536c Level-0 table #5: started
+2026/03/25-15:20:26.163 536c Level-0 table #5: 1937 bytes OK
+2026/03/25-15:20:26.168 536c Delete type=0 #3
+2026/03/25-15:20:26.168 536c Manual compaction at level-0 from (begin) .. (end); will stop at (end)

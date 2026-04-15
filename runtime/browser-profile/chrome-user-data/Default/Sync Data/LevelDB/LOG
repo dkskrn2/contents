@@ -1,0 +1,15 @@
+2026/04/02-15:47:10.776 770 Reusing MANIFEST C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\Sync Data\LevelDB/MANIFEST-001059
+2026/04/02-15:47:10.782 770 Recovering log #7516
+2026/04/02-15:47:10.795 770 Reusing old log C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\Sync Data\LevelDB/007516.log 
+2026/04/02-15:50:58.411 770 Level-0 table #7520: started
+2026/04/02-15:50:58.442 770 Level-0 table #7520: 94664 bytes OK
+2026/04/02-15:50:58.446 770 Delete type=0 #7516
+2026/04/02-15:50:58.447 5c08 Compacting 4@0 + 1@1 files
+2026/04/02-15:50:58.467 5c08 Generated table #7521@0: 1595 keys, 211164 bytes
+2026/04/02-15:50:58.467 5c08 Compacted 4@0 + 1@1 files => 211164 bytes
+2026/04/02-15:50:58.469 5c08 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/04/02-15:50:58.470 5c08 Delete type=2 #7510
+2026/04/02-15:50:58.471 5c08 Delete type=2 #7512
+2026/04/02-15:50:58.471 5c08 Delete type=2 #7515
+2026/04/02-15:50:58.471 5c08 Delete type=2 #7517
+2026/04/02-15:50:58.471 5c08 Delete type=2 #7520

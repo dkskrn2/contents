@@ -1,0 +1,200 @@
+[
+  {
+    "watcher_id": "ig_business_ceo_jin21",
+    "channel": "instagram",
+    "handle": "@ceo_jin21",
+    "display_name": "ceo_jin21",
+    "tier": "tier_1",
+    "source_url": "https://www.instagram.com/ceo_jin21/reels/",
+    "selection_reason": "Direct match for the target archetype: Korean online-business operator content for founders and solo business builders.",
+    "topic_tags": ["online business", "offer", "digital product", "entrepreneurship", "founder"],
+    "collection_strategy": {
+      "method": "watchlist",
+      "text_priority": "caption_first",
+      "media_policy": "ocr_first_card"
+    },
+    "authority": {
+      "followers": null,
+      "subscribers": null,
+      "authority_score": 8.7,
+      "rank_source": "manual target"
+    },
+    "engagement": {
+      "engagement_rate": null,
+      "avg_likes": null,
+      "avg_comments": null,
+      "engagement_score": 7.8
+    },
+    "activity": {
+      "last_ranked_at": "2026-04-02",
+      "posting_window_days": 30,
+      "activity_score": 8.1
+    },
+    "notes": "Reel-first business watcher. Requires future speech-to-text support for full value."
+  },
+  {
+    "watcher_id": "ig_business_tylerwise",
+    "channel": "instagram",
+    "handle": "@tylerzwise",
+    "display_name": "Tyler Wise",
+    "tier": "tier_2",
+    "source_url": "https://infldb.com/top-influencers-by-category/online%20business",
+    "selection_reason": "Online business and offer-led growth education account with clear monetization framing.",
+    "topic_tags": ["online business", "offer", "growth", "sales"],
+    "collection_strategy": {
+      "method": "ranking_seed",
+      "text_priority": "caption_first",
+      "media_policy": "ocr_first_card"
+    },
+    "authority": {
+      "followers": 1300000,
+      "subscribers": null,
+      "authority_score": 9.1,
+      "rank_source": "inflDB online business category, crawled last month"
+    },
+    "engagement": {
+      "engagement_rate": null,
+      "avg_likes": null,
+      "avg_comments": null,
+      "engagement_score": 7.9
+    },
+    "activity": {
+      "last_ranked_at": "2026-03-01",
+      "posting_window_days": 30,
+      "activity_score": 8.0
+    },
+    "notes": "Useful for bold business claims and money-angle hooks."
+  },
+  {
+    "watcher_id": "ig_business_carolinexhannay",
+    "channel": "instagram",
+    "handle": "@carolinexhannay",
+    "display_name": "Social Media Marketing & Course Creation",
+    "tier": "tier_2",
+    "source_url": "https://infldb.com/top-influencers-by-category/online%20business",
+    "selection_reason": "Closer to creator-led business education with explicit social media and course creation angle.",
+    "topic_tags": ["social media", "course creation", "business education", "creator business"],
+    "collection_strategy": {
+      "method": "ranking_seed",
+      "text_priority": "caption_first",
+      "media_policy": "ocr_first_card"
+    },
+    "authority": {
+      "followers": 609400,
+      "subscribers": null,
+      "authority_score": 8.9,
+      "rank_source": "inflDB online business category, crawled last month"
+    },
+    "engagement": {
+      "engagement_rate": null,
+      "avg_likes": null,
+      "avg_comments": null,
+      "engagement_score": 7.7
+    },
+    "activity": {
+      "last_ranked_at": "2026-03-01",
+      "posting_window_days": 30,
+      "activity_score": 7.9
+    },
+    "notes": "Good match for social-to-sales framing."
+  },
+  {
+    "watcher_id": "ig_business_kristinmylett",
+    "channel": "instagram",
+    "handle": "@kristinmylettofficial",
+    "display_name": "Kristin Mylett | Content Creation | Work From Home",
+    "tier": "tier_2",
+    "source_url": "https://infldb.com/top-influencers-by-category/online%20business",
+    "selection_reason": "Content creation and monetization angle overlaps well with creator-business watch patterns.",
+    "topic_tags": ["content creation", "monetization", "online business", "creator systems"],
+    "collection_strategy": {
+      "method": "ranking_seed",
+      "text_priority": "caption_first",
+      "media_policy": "ocr_first_card"
+    },
+    "authority": {
+      "followers": 139300,
+      "subscribers": null,
+      "authority_score": 8.1,
+      "rank_source": "inflDB online business category, crawled last month"
+    },
+    "engagement": {
+      "engagement_rate": null,
+      "avg_likes": null,
+      "avg_comments": null,
+      "engagement_score": 7.4
+    },
+    "activity": {
+      "last_ranked_at": "2026-03-01",
+      "posting_window_days": 30,
+      "activity_score": 7.8
+    },
+    "notes": "Useful for content-to-income messaging patterns."
+  },
+  {
+    "watcher_id": "ig_business_adamerhart",
+    "channel": "instagram",
+    "handle": "@adamerhart",
+    "display_name": "Adam Erhart",
+    "tier": "tier_2",
+    "source_url": "https://infldb.com/top-influencers-by-category/online%20business",
+    "selection_reason": "Strong fit for AI plus marketing side-hustle and beginner-friendly business framing.",
+    "topic_tags": ["marketing", "ai", "side hustle", "offer", "education"],
+    "collection_strategy": {
+      "method": "ranking_seed",
+      "text_priority": "caption_first",
+      "media_policy": "ocr_first_card"
+    },
+    "authority": {
+      "followers": 74300,
+      "subscribers": null,
+      "authority_score": 8.4,
+      "rank_source": "inflDB online business category, crawled last month"
+    },
+    "engagement": {
+      "engagement_rate": null,
+      "avg_likes": null,
+      "avg_comments": null,
+      "engagement_score": 7.4
+    },
+    "activity": {
+      "last_ranked_at": "2026-03-01",
+      "posting_window_days": 30,
+      "activity_score": 7.7
+    },
+    "notes": "Closer match to marketing education than broad make-money-online accounts."
+  },
+  {
+    "watcher_id": "ig_business_nikkivandesanden",
+    "channel": "instagram",
+    "handle": "@nikkivandesanden",
+    "display_name": "Offer Creation & Social Media Sales Strategy",
+    "tier": "tier_2",
+    "source_url": "https://infldb.com/top-influencers-by-category/online%20business",
+    "selection_reason": "Offer creation and social media sales strategy are tightly aligned with the target use case.",
+    "topic_tags": ["offer", "sales strategy", "social media", "coaches", "course creators"],
+    "collection_strategy": {
+      "method": "ranking_seed",
+      "text_priority": "caption_first",
+      "media_policy": "ocr_first_card"
+    },
+    "authority": {
+      "followers": 36200,
+      "subscribers": null,
+      "authority_score": 8.0,
+      "rank_source": "inflDB online business category, crawled last month"
+    },
+    "engagement": {
+      "engagement_rate": null,
+      "avg_likes": null,
+      "avg_comments": null,
+      "engagement_score": 7.2
+    },
+    "activity": {
+      "last_ranked_at": "2026-03-01",
+      "posting_window_days": 30,
+      "activity_score": 7.5
+    },
+    "notes": "Lower scale, stronger offer and sales fit."
+  }
+]

@@ -1,0 +1,7 @@
+2026/03/31-21:00:23.114 1824 Reusing MANIFEST C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_fruitmap.co.kr_0.indexeddb.leveldb/MANIFEST-000001
+2026/03/31-21:00:23.115 1824 Recovering log #4
+2026/03/31-21:00:23.116 1824 Reusing old log C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_fruitmap.co.kr_0.indexeddb.leveldb/000004.log 
+2026/03/31-21:00:23.194 590c Level-0 table #8: started
+2026/03/31-21:00:23.202 590c Level-0 table #8: 4561 bytes OK
+2026/03/31-21:00:23.207 590c Delete type=0 #4
+2026/03/31-21:00:23.208 1824 Manual compaction at level-0 from '\x00\x06\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x07\x00\x00\x00' @ 0 : 0; will stop at (end)

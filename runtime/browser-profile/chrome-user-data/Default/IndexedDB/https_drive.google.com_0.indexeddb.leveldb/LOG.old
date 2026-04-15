@@ -1,0 +1,36 @@
+2026/04/02-11:53:03.149 47ec Reusing MANIFEST C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_drive.google.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/04/02-11:53:03.159 47ec Recovering log #7229
+2026/04/02-11:53:03.163 47ec Reusing old log C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_drive.google.com_0.indexeddb.leveldb/007229.log 
+2026/04/02-11:53:21.690 47ec Level-0 table #7257: started
+2026/04/02-11:53:21.705 47d4 Current memtable full; waiting...
+2026/04/02-11:53:21.729 47ec Level-0 table #7257: 2409896 bytes OK
+2026/04/02-11:53:21.734 47ec Delete type=0 #7229
+2026/04/02-11:53:21.736 47ec Level-0 table #7259: started
+2026/04/02-11:53:21.766 47d4 Current memtable full; waiting...
+2026/04/02-11:53:23.233 47ec Level-0 table #7259: 2074297 bytes OK
+2026/04/02-11:53:23.253 47ec Delete type=0 #7256
+2026/04/02-11:53:23.255 47ec Level-0 table #7261: started
+2026/04/02-11:53:23.291 47ec Level-0 table #7261: 1483017 bytes OK
+2026/04/02-11:53:23.297 47ec Delete type=0 #7258
+2026/04/02-11:53:26.372 47ec Level-0 table #7263: started
+2026/04/02-11:53:26.410 47ec Level-0 table #7263: 2274622 bytes OK
+2026/04/02-11:53:26.414 47ec Delete type=0 #7260
+2026/04/02-11:53:27.792 47ec Level-0 table #7265: started
+2026/04/02-11:53:27.820 47d4 Current memtable full; waiting...
+2026/04/02-11:53:29.147 47ec Level-0 table #7265: 2073975 bytes OK
+2026/04/02-11:53:29.175 47ec Delete type=0 #7262
+2026/04/02-11:53:29.176 47ec Compacting 4@0 + 1@1 files
+2026/04/02-11:53:29.180 47ec Level-0 table #7268: started
+2026/04/02-11:53:29.214 47ec Level-0 table #7268: 1483188 bytes OK
+2026/04/02-11:53:29.218 47ec Delete type=0 #7264
+2026/04/02-11:53:29.282 47ec Generated table #7267@0: 11568 keys, 2127587 bytes
+2026/04/02-11:53:31.456 47ec Generated table #7269@0: 1493 keys, 2114695 bytes
+2026/04/02-11:53:31.560 47ec Generated table #7270@0: 8440 keys, 240554 bytes
+2026/04/02-11:53:31.572 47ec Generated table #7271@0: 4808 keys, 72320 bytes
+2026/04/02-11:53:31.572 47ec Compacted 4@0 + 1@1 files => 4555156 bytes
+2026/04/02-11:53:31.575 47ec compacted to: files[ 1 4 19 0 0 0 0 ]
+2026/04/02-11:53:31.576 47ec Delete type=2 #7257
+2026/04/02-11:53:31.576 47ec Delete type=2 #7259
+2026/04/02-11:53:31.576 47ec Delete type=2 #7261
+2026/04/02-11:53:31.576 47ec Delete type=2 #7263
+2026/04/02-11:53:31.576 47ec Delete type=2 #7265

@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PatternSignal",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "source_id",
+    "topic",
+    "angle",
+    "hook_type",
+    "format_type",
+    "evidence_type",
+    "tone",
+    "visual_style",
+    "cta_type",
+    "estimated_depth",
+    "summary",
+    "channel_fit",
+    "confidence"
+  ],
+  "properties": {
+    "source_id": {
+      "type": "string"
+    },
+    "topic": {
+      "type": "string"
+    },
+    "angle": {
+      "type": "string"
+    },
+    "hook_type": {
+      "type": "string"
+    },
+    "format_type": {
+      "type": "string"
+    },
+    "evidence_type": {
+      "type": "string"
+    },
+    "tone": {
+      "type": "string"
+    },
+    "visual_style": {
+      "type": "string"
+    },
+    "cta_type": {
+      "type": "string"
+    },
+    "estimated_depth": {
+      "type": "string"
+    },
+    "summary": {
+      "type": "string"
+    },
+    "channel_fit": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "confidence": {
+      "type": "number"
+    }
+  }
+}

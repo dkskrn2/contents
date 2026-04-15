@@ -1,0 +1,21 @@
+﻿{
+  "job_id": "job_brief_8396938912",
+  "content_id": "brief_8396938912",
+  "step_name": "compose_draft",
+  "status": "success",
+  "result": {
+    "mode": "stub",
+    "summary": "Codex usage limit로 인해 brief 기반 기본 초안을 생성했습니다.",
+    "headline": "instagram",
+    "body_markdown": "# instagram\n\n## 핵심 메시지\n문제는 실행보다 구조에 있다: instagram\n\nMost people are doing marketing all WRONG… and it’s keeping them stuck 👀👉 Comment “331” for my latest video: 🎥 5 marketing lessons that *literally* made me rich ⤵️⁠\n⁠\nBecause marketing ISN’T about…⁠\n🚫 Posting more.⁠\n🚫 Chasing every trend.⁠\n🚫 Not about going viral.⁠\nIt’s about…⁠\n✅\n\n## 확장 포인트\nmanual stub extraction from source input\n\n## CTA\n이 구조를 기준으로 현재 운영 방식을 점검해보세요.\n",
+    "cta": "이 구조를 기준으로 현재 운영 방식을 점검해보세요.",
+    "notes": [
+      "Codex usage limit fallback으로 생성된 기본 초안입니다.",
+      "운영 전에 문장 톤과 채널별 길이를 한 번 더 다듬는 것이 좋습니다."
+    ]
+  },
+  "warnings": [
+    "Codex usage limit fallback으로 생성된 기본 초안입니다."
+  ],
+  "error": null
+}

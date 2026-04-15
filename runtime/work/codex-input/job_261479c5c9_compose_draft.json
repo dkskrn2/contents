@@ -1,0 +1,46 @@
+{
+  "job_id": "job_261479c5c9",
+  "content_id": "content_d8332f69dd",
+  "step_name": "compose_draft",
+  "prompt": "Generate a first-pass draft for the approved content brief.",
+  "payload": {
+    "brief": {
+      "brief_id": "brief_bb32d98e2c",
+      "goal": "lead",
+      "audience": [
+        "operator",
+        "marketer"
+      ],
+      "topic": "콘텐츠 자동 업로드 시스템",
+      "angle": "로컬 단독 실행과 승인 게이트",
+      "hook": "왜 멀티채널 자동화는 생성보다 운영 구조가 먼저인가",
+      "core_message": "채널별 포맷과 승인 흐름을 분리해야 운영이 된다.",
+      "cta": "승인 후 발행 구조를 도입하자",
+      "format_family": "insight_post",
+      "channel_plan": [
+        "threads",
+        "linkedin",
+        "website"
+      ],
+      "score": 0.8
+    },
+    "content": {
+      "content_id": "content_d8332f69dd",
+      "title": "로컬 단독 멀티채널 자동화 골격",
+      "headline": "승인 게이트가 없는 자동화는 운영에서 무너진다",
+      "summary": "Codex CLI, Discord 승인, 브라우저 기반 이미지 생성, 채널별 퍼블리셔를 분리한다.",
+      "cta": "승인 플로우를 먼저 구축한다.",
+      "primary_channel": "website",
+      "channel_targets": [
+        "website",
+        "linkedin",
+        "threads"
+      ],
+      "format_family": "insight_post",
+      "status": "drafted",
+      "approval_status": "pending",
+      "revision_number": 0,
+      "created_at": "2026-04-01T00:28:24Z"
+    }
+  }
+}

@@ -1,0 +1,119 @@
+div.options {
+    text-align: center;
+    padding: 13px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+.toggle-left {
+	margin-top: 5px;
+	flex-basis: 50%;
+	display: flex;
+	justify-content: start;
+	align-items: center;
+}
+  
+.toggle-right {
+	flex-basis: 50%;
+	display: flex;
+	justify-content: end;
+	align-items: center;
+}
+
+.toggle {
+    cursor: pointer;
+	/* display: flex;
+    justify-content: space-between;
+    align-items: center;
+	margin: 0 auto; */
+}
+
+.text-left {
+	text-align: left;
+}
+.text-right {
+	text-align: right;
+}
+
+.toggle-switch {
+	display: inline-block;
+	background: #ccc;
+	border-radius: 11px;
+	width: 50px;
+	height: 20px;
+	position: relative;
+	vertical-align: middle;
+	transition: background 0.25s;
+	margin-top: 7px;
+}
+
+.toggle-switch:before,
+.toggle-switch:after {
+	content: "";
+}
+
+.toggle-switch:before {
+	display: block;
+	background: linear-gradient(to bottom, #fff 0%, #eee 100%);
+	border-radius: 50%;
+	box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.25);
+	width: 14px;
+	height: 14px;
+	position: absolute;
+	top: 3px;
+	left: 4px;
+	transition: left 0.25s;
+}
+
+.toggle:hover .toggle-switch:before {
+	background: linear-gradient(to bottom, #fff 0%, #fff 100%);
+	box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.5);
+}
+
+.toggle-checkbox:checked+.toggle-switch {
+	background: #00965e;
+}
+
+.toggle-checkbox:checked+.toggle-switch.dark {
+	background: #4e4e4e;
+}
+
+.toggle-checkbox:checked+.toggle-switch:before {
+	left: 30px;
+}
+
+.toggle-checkbox {
+	position: absolute;
+	visibility: hidden;
+}
+
+.toggle-label {
+    font-size: 12px;
+    /* margin-right: 40px; */
+	position: relative;
+	top: 1px;
+    color: #7d7d7d;
+    font-weight: bold;
+	/* text-align: left; */
+}
+
+/* When Table-like option CHECKED */
+.toggle-label.table-on {
+    /*font-family: "Noto Sans CJK KR", NanumGothic, sans-serif;*/
+    color: #222222;
+}
+.listly-button.table-on {
+	background-color: #00965e;
+}
+
+.listly-button.table-on:focus {
+	border: 2px solid #00965e;
+}
+
+.listly-button.table-on:hover {
+	border: 2px solid #00965e;
+	color: #00965e;
+	background-color: rgba(255,255,255,0.25);
+}

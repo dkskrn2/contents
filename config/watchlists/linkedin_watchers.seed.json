@@ -1,0 +1,167 @@
+[
+  {
+    "watcher_id": "li_sahil_vaidya",
+    "channel": "linkedin",
+    "handle": "Sahil Vaidya",
+    "display_name": "Sahil Vaidya",
+    "tier": "tier_1",
+    "source_url": "https://www.linkedin.com/top-content/marketing/branding-through-influencers/",
+    "selection_reason": "Public LinkedIn top-content example with visible follower count and influencer-marketing relevance.",
+    "topic_tags": ["branding", "influencer marketing", "content strategy", "b2b"],
+    "collection_strategy": {
+      "method": "ranking_seed",
+      "text_priority": "post_text_first",
+      "media_policy": "reference_only"
+    },
+    "authority": {
+      "followers": 115147,
+      "subscribers": null,
+      "authority_score": 8.7,
+      "rank_source": "LinkedIn Top Content crawled 2026"
+    },
+    "engagement": {
+      "engagement_rate": null,
+      "avg_likes": null,
+      "avg_comments": null,
+      "engagement_score": 7.9
+    },
+    "activity": {
+      "last_ranked_at": "2026-03-01",
+      "posting_window_days": 30,
+      "activity_score": 8.0
+    },
+    "notes": "Collector should resolve real profile/post URLs from public LinkedIn pages later."
+  },
+  {
+    "watcher_id": "li_richard_van_der_blom",
+    "channel": "linkedin",
+    "handle": "Richard van der Blom",
+    "display_name": "Richard van der Blom",
+    "tier": "tier_1",
+    "source_url": "https://insidea.com/blog/linkedin/top-marketing-influencers-worldwide/",
+    "selection_reason": "Platform-specific authority for LinkedIn algorithm, formats, and reach research.",
+    "topic_tags": ["linkedin", "algorithm", "content strategy", "b2b"],
+    "collection_strategy": {
+      "method": "ranking_seed",
+      "text_priority": "post_text_first",
+      "media_policy": "reference_only"
+    },
+    "authority": {
+      "followers": null,
+      "subscribers": null,
+      "authority_score": 9.2,
+      "rank_source": "INSIDEA Jan 27, 2026"
+    },
+    "engagement": {
+      "engagement_rate": null,
+      "avg_likes": null,
+      "avg_comments": null,
+      "engagement_score": 8.1
+    },
+    "activity": {
+      "last_ranked_at": "2026-01-27",
+      "posting_window_days": 30,
+      "activity_score": 7.9
+    },
+    "notes": "High-value platform expert. Needs later URL resolution."
+  },
+  {
+    "watcher_id": "li_ann_handley",
+    "channel": "linkedin",
+    "handle": "Ann Handley",
+    "display_name": "Ann Handley",
+    "tier": "tier_1",
+    "source_url": "https://insidea.com/blog/linkedin/top-marketing-influencers-worldwide/",
+    "selection_reason": "High-authority content writing and human-brand voice reference.",
+    "topic_tags": ["content marketing", "writing", "brand voice", "storytelling"],
+    "collection_strategy": {
+      "method": "ranking_seed",
+      "text_priority": "post_text_first",
+      "media_policy": "reference_only"
+    },
+    "authority": {
+      "followers": null,
+      "subscribers": null,
+      "authority_score": 9.0,
+      "rank_source": "INSIDEA Jan 27, 2026"
+    },
+    "engagement": {
+      "engagement_rate": null,
+      "avg_likes": null,
+      "avg_comments": null,
+      "engagement_score": 8.0
+    },
+    "activity": {
+      "last_ranked_at": "2026-01-27",
+      "posting_window_days": 30,
+      "activity_score": 7.8
+    },
+    "notes": "Useful for tone and content-structure patterns."
+  },
+  {
+    "watcher_id": "li_justin_welsh",
+    "channel": "linkedin",
+    "handle": "Justin Welsh",
+    "display_name": "Justin Welsh",
+    "tier": "tier_1",
+    "source_url": "https://insidea.com/blog/linkedin/top-marketing-influencers-worldwide/",
+    "selection_reason": "Strong organic content and zero-click post structure reference for solopreneur-style posts.",
+    "topic_tags": ["organic content", "zero-click content", "personal brand", "b2b"],
+    "collection_strategy": {
+      "method": "ranking_seed",
+      "text_priority": "post_text_first",
+      "media_policy": "reference_only"
+    },
+    "authority": {
+      "followers": 650000,
+      "subscribers": null,
+      "authority_score": 9.1,
+      "rank_source": "INSIDEA Jan 27, 2026"
+    },
+    "engagement": {
+      "engagement_rate": null,
+      "avg_likes": null,
+      "avg_comments": null,
+      "engagement_score": 8.4
+    },
+    "activity": {
+      "last_ranked_at": "2026-01-27",
+      "posting_window_days": 30,
+      "activity_score": 8.2
+    },
+    "notes": "Very relevant for LinkedIn-first drafting patterns."
+  },
+  {
+    "watcher_id": "li_gary_vaynerchuk",
+    "channel": "linkedin",
+    "handle": "Gary Vaynerchuk",
+    "display_name": "Gary Vaynerchuk",
+    "tier": "tier_2",
+    "source_url": "https://insidea.com/blog/linkedin/top-marketing-influencers-worldwide/",
+    "selection_reason": "High-authority content repurposing reference with large follower base.",
+    "topic_tags": ["attention", "repurposing", "personal brand", "social media"],
+    "collection_strategy": {
+      "method": "ranking_seed",
+      "text_priority": "post_text_first",
+      "media_policy": "reference_only"
+    },
+    "authority": {
+      "followers": 5700000,
+      "subscribers": null,
+      "authority_score": 9.5,
+      "rank_source": "INSIDEA Jan 27, 2026"
+    },
+    "engagement": {
+      "engagement_rate": null,
+      "avg_likes": null,
+      "avg_comments": null,
+      "engagement_score": 8.0
+    },
+    "activity": {
+      "last_ranked_at": "2026-01-27",
+      "posting_window_days": 30,
+      "activity_score": 8.0
+    },
+    "notes": "Best used as tier_2 due to high scale and broader theme mix."
+  }
+]

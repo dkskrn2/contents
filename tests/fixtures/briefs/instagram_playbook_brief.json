@@ -1,0 +1,13 @@
+{
+  "brief_id": "brief_instagram_playbook_demo",
+  "goal": "save",
+  "audience": ["operator", "marketer", "founder"],
+  "topic": "인스타그램 성과가 막혔다면, 더 올리기 전에 구조부터 보세요",
+  "angle": "좋은 사례를 많이 보는 것과 저장되는 카드뉴스를 만드는 것은 다릅니다. 문제는 게시물 수보다 훅과 전개 구조에 있습니다.",
+  "hook": "인스타그램 성과가 막혔다면, 더 올리기 전에 구조부터 보세요",
+  "core_message": "첫 장에서 멈추게 하고, 중간 장에서 해석을 주고, 마지막 장에서 행동을 하나로 줄여야 저장과 공유가 일어납니다.",
+  "cta": "저장해두고 다음 카드뉴스 기획 전에 이 구조로 다시 점검해보세요.",
+  "format_family": "carousel",
+  "channel_plan": ["instagram", "website", "linkedin", "threads", "line"],
+  "score": 0.94
+}

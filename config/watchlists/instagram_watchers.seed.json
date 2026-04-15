@@ -1,0 +1,134 @@
+[
+  {
+    "watcher_id": "ig_format_maxvorra",
+    "channel": "instagram",
+    "handle": "@maxvorra",
+    "display_name": "Maxvorra",
+    "tier": "tier_1",
+    "source_url": "https://pictame.com/en/instagram/maxvorra/58404006400/analytics",
+    "selection_reason": "Photo-first motivational/business account with very strong engagement and clear text-card style.",
+    "topic_tags": ["format reference", "text card", "business", "motivation", "branding"],
+    "collection_strategy": {
+      "method": "ranking_seed",
+      "text_priority": "caption_first",
+      "media_policy": "ocr_first_card"
+    },
+    "authority": {
+      "followers": 208500,
+      "subscribers": null,
+      "authority_score": 8.5,
+      "rank_source": "Pictame analytics snapshot, crawled last month"
+    },
+    "engagement": {
+      "engagement_rate": 11.24,
+      "avg_likes": 23400,
+      "avg_comments": 34,
+      "engagement_score": 9.4
+    },
+    "activity": {
+      "last_ranked_at": "2026-03-01",
+      "posting_window_days": 14,
+      "activity_score": 9.0
+    },
+    "notes": "100% photos in the last 12 posts. Strong format watcher even if topic fit is broader than pure marketing."
+  },
+  {
+    "watcher_id": "ig_format_chatgptricks",
+    "channel": "instagram",
+    "handle": "@chatgptricks",
+    "display_name": "Artificial Intelligence (AI) • ChatGPT",
+    "tier": "tier_1",
+    "source_url": "https://pictame.com/en/instagram/chatgptricks/57666094056",
+    "selection_reason": "Text-card heavy account with mostly photo posts and moderate caption depth.",
+    "topic_tags": ["text card", "ai education", "format reference", "carousel"],
+    "collection_strategy": {
+      "method": "ranking_seed",
+      "text_priority": "caption_first",
+      "media_policy": "ocr_first_card"
+    },
+    "authority": {
+      "followers": 2500000,
+      "subscribers": null,
+      "authority_score": 9.0,
+      "rank_source": "Pictame profile snapshot, crawled two weeks ago"
+    },
+    "engagement": {
+      "engagement_rate": 0.54,
+      "avg_likes": null,
+      "avg_comments": null,
+      "engagement_score": 6.7
+    },
+    "activity": {
+      "last_ranked_at": "2026-03-19",
+      "posting_window_days": 30,
+      "activity_score": 7.2
+    },
+    "notes": "92% photos and only 8% videos in the last 12 posts. Better as format watcher than topic watcher."
+  },
+  {
+    "watcher_id": "ig_strategy_alexcattoni",
+    "channel": "instagram",
+    "handle": "@alexcattoni",
+    "display_name": "Alex Cattoni",
+    "tier": "tier_2",
+    "source_url": "https://www.favikon.com/blog/top-content-marketing-influencers",
+    "selection_reason": "Strong content marketing and copywriting authority for hooks, offers, and CTA patterns.",
+    "topic_tags": ["copywriting", "content marketing", "messaging", "branding"],
+    "collection_strategy": {
+      "method": "ranking_seed",
+      "text_priority": "caption_first",
+      "media_policy": "ocr_first_card"
+    },
+    "authority": {
+      "followers": null,
+      "subscribers": null,
+      "authority_score": 8.7,
+      "rank_source": "Favikon Feb 9, 2026"
+    },
+    "engagement": {
+      "engagement_rate": null,
+      "avg_likes": null,
+      "avg_comments": null,
+      "engagement_score": 8.2
+    },
+    "activity": {
+      "last_ranked_at": "2026-02-09",
+      "posting_window_days": 30,
+      "activity_score": 7.8
+    },
+    "notes": "Keep as strategy watcher until content-mix verification is added to the collector."
+  },
+  {
+    "watcher_id": "ig_strategy_anamelo",
+    "channel": "instagram",
+    "handle": "@ana_melo",
+    "display_name": "Ana Melo",
+    "tier": "tier_2",
+    "source_url": "https://www.favikon.com/blog/top-content-marketing-influencers",
+    "selection_reason": "Useful for creator education and authentic content positioning patterns.",
+    "topic_tags": ["content strategy", "creator education", "authenticity"],
+    "collection_strategy": {
+      "method": "ranking_seed",
+      "text_priority": "caption_first",
+      "media_policy": "ocr_first_card"
+    },
+    "authority": {
+      "followers": null,
+      "subscribers": null,
+      "authority_score": 8.3,
+      "rank_source": "Favikon Feb 9, 2026"
+    },
+    "engagement": {
+      "engagement_rate": null,
+      "avg_likes": null,
+      "avg_comments": null,
+      "engagement_score": 7.8
+    },
+    "activity": {
+      "last_ranked_at": "2026-02-09",
+      "posting_window_days": 30,
+      "activity_score": 7.6
+    },
+    "notes": "Keep as strategy watcher pending content-mix verification."
+  }
+]

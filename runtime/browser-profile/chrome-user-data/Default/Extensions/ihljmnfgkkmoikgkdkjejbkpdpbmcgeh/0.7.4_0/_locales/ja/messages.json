@@ -1,0 +1,374 @@
+{
+   "TabsInsufficientUrlAvailable": {
+      "message": "残数"
+   },
+   "TabsInsufficientUrlDesc": {
+      "message": "タブ抽出に必要なURLが足りません。"
+   },
+   "TabsInsufficientUrlRequired": {
+      "message": "必要数"
+   },
+   "TabsInsufficientUrlShortage": {
+      "message": "不足"
+   },
+   "TabsInsufficientUrlTipText": {
+      "message": "チャージするか、タブを閉じてください。"
+   },
+   "TabsInsufficientUrlTitle": {
+      "message": "Advanced URLが不足しています"
+   },
+   "TabsNoUrlClose": {
+      "message": "閉じる"
+   },
+   "TabsNoUrlDesc": {
+      "message": "タブ抽出用のクレジットをすべて使用しました。"
+   },
+   "TabsNoUrlFAQ": {
+      "message": "チャージ方法は？"
+   },
+   "TabsNoUrlFAQLink": {
+      "message": "https://help.listly.io/support/faq/credits/i-used-up-all-my-credits-advanced-urls-.-how-do-i-recharge"
+   },
+   "TabsNoUrlRecharge": {
+      "message": "チャージ"
+   },
+   "TabsNoUrlTitle": {
+      "message": "Advanced URLを使い切りました"
+   },
+   "accessCookie": {
+      "description": "",
+      "message": "クッキーを使用"
+   },
+   "appDesc": {
+      "message": "無料で使いやすいウェブスクレイピングツール。クリックだけでウェブデータを抽出"
+   },
+   "appName": {
+      "message": "Listly - ウェブスクレイピング"
+   },
+   "appTitle": {
+      "message": "ウェブページをスプレッドシートに変換"
+   },
+   "availableFreeUsage": {
+      "message": "毎月10 URLs無料"
+   },
+   "availableTryforfree": {
+      "message": ""
+   },
+   "availableUnlimited": {
+      "message": "無制限"
+   },
+   "biggerElement": {
+      "message": "[エラー]\n別の要素を選択してください"
+   },
+   "copyrightDescription": {
+      "message": "ほとんどの画像にはさまざまなライセンスがあります。ダウンロードした画像を使用または配布する前に、ライセンスが必要かどうかを確認し、著作権法を遵守してください。"
+   },
+   "copyrightTitle": {
+      "message": "画像使用と著作権の注意"
+   },
+   "createAccount": {
+      "message": "アカウント作成"
+   },
+   "databoard": {
+      "message": "データボード"
+   },
+   "downloadBtn": {
+      "message": "ダウンロード"
+   },
+   "editLimitModalConfirm": {
+      "message": "続行"
+   },
+   "editLimitModalMessage": {
+      "message": "無料プランの\u003Cb>5つのスマートオプション\u003C/b>で\u003Cbr>ほとんどのファイル名ニーズをカバー"
+   },
+   "editLimitModalNotice": {
+      "message": "カスタム名前付けはプレミアムで利用可能"
+   },
+   "editLimitModalTitle": {
+      "message": "ファイル名を編集しますか？"
+   },
+   "editLimitModalUpgrade": {
+      "message": "カスタム名前付けを有効にする"
+   },
+   "emailAddress": {
+      "message": "メールアドレス"
+   },
+   "excelOptionTooltip": {
+      "message": "まず'Excel'オプションを選択してください"
+   },
+   "filenameError": {
+      "message": "すべての画像に名前を付けてください。"
+   },
+   "filenameOption1": {
+      "message": "オリジナル名"
+   },
+   "filenameOption2": {
+      "message": "Excelから"
+   },
+   "filenameOption3": {
+      "message": "番号のみ"
+   },
+   "filenameOption4": {
+      "message": "番号 + オリジナル"
+   },
+   "filenameOption5": {
+      "message": "番号 + Excel"
+   },
+   "filenameOption6": {
+      "message": "番号 + カスタム"
+   },
+   "filenamePlaceholder": {
+      "message": "画像ファイル名を入力するか、Excelファイルから読み込む\n\n例：\nファイル名_A\nファイル名_B\nファイル名_C\n..."
+   },
+   "filenamePlaceholderCanvas": {
+      "message": "ファイル名オプションを選択\n\n例：\nファイル名_A\nファイル名_B\nファイル名_C\n..."
+   },
+   "filenameTitle": {
+      "message": "ファイル名"
+   },
+   "forgotPassword": {
+      "message": "パスワードを忘れた"
+   },
+   "imgDownHowToUse": {
+      "message": "使い方"
+   },
+   "imgDownHowToUseLink": {
+      "message": "https://help.listly.io/docs/ja/support/faq/listly-image-downloader"
+   },
+   "imgDownSubTitle": {
+      "message": "複数の画像を一度にダウンロード - 元の品質、順序を保ちながら、ファイル名は自由に"
+   },
+   "installedHelloMessage1": {
+      "message": "1. いつでも使えるよう、ピン留めしてください！"
+   },
+   "installedHelloMessage2": {
+      "message": "2. クリックだけで抽出できます"
+   },
+   "installedHelloVideo": {
+      "description": "file path of hello video",
+      "message": "../../media/on_installed_en.mp4"
+   },
+   "invalidModalBase64": {
+      "message": "\u003Cb>data:image/\u003C/b>で始まるBase64画像データ"
+   },
+   "invalidModalClose": {
+      "message": "閉じる"
+   },
+   "invalidModalSubtitle": {
+      "message": "画像URLは次のいずれかである必要があります："
+   },
+   "invalidModalTitle": {
+      "message": "無効な画像URL"
+   },
+   "invalidModalWebUrl": {
+      "message": "\u003Cb>http://\u003C/b>または\u003Cb>https://\u003C/b>で始まるウェブURL"
+   },
+   "loadExcelBtn": {
+      "message": "ExcelからURLを読み込む"
+   },
+   "logIn": {
+      "message": "ログイン"
+   },
+   "logOut": {
+      "message": "ログアウト"
+   },
+   "loginModalSubtitle": {
+      "message": "無料機能へのアクセスを取得"
+   },
+   "loginModalText1": {
+      "message": "一度に最大50枚の画像をダウンロード"
+   },
+   "loginModalText2": {
+      "message": "URLとExcelで簡単に画像の名前を変更"
+   },
+   "loginModalText3": {
+      "message": "オリジナルのWeb品質とフォーマットでダウンロード"
+   },
+   "loginModalTitle": {
+      "message": "ダウンロードするにはログインしてください"
+   },
+   "loginRequired": {
+      "message": "ログインしてください"
+   },
+   "needUpgrade": {
+      "message": "プランをアップグレード"
+   },
+   "networkError": {
+      "message": "ネットワークエラー"
+   },
+   "openTabsConfirmButtonCopy": {
+      "message": "コピー"
+   },
+   "openTabsConfirmButtonOpen": {
+      "message": "開く"
+   },
+   "openTabsConfirmHeaderLinkCopied": {
+      "message": "コピー完了！"
+   },
+   "openTabsConfirmHeaderLinkCopyFailed": {
+      "message": "コピー失敗"
+   },
+   "openTabsConfirmHeaderLinkCopying": {
+      "message": "コピー中..."
+   },
+   "openTabsConfirmHeaderLinkSelected": {
+      "message": "選択済み"
+   },
+   "openTabsSettingCancel": {
+      "message": "キャンセル"
+   },
+   "openTabsSettingInstruction1": {
+      "message": "\u003Cstrong>\u003Cspan id=\"active-key-name\">Shift\u003C/span>キーを押しながらマウスでドラッグして\u003C/strong>リンクを選択します。"
+   },
+   "openTabsSettingInstruction2": {
+      "message": "選択後、リンクをコピーするか新しいタブで開くことができます。"
+   },
+   "openTabsSettingLabel1": {
+      "message": "アクティベーションキー："
+   },
+   "openTabsSettingLabel2": {
+      "message": "遅延時間："
+   },
+   "openTabsSettingSave": {
+      "message": "保存"
+   },
+   "openTabsSettingSecond": {
+      "message": "秒"
+   },
+   "part": {
+      "message": "部分"
+   },
+   "parts": {
+      "message": "部分"
+   },
+   "partsIntro": {
+      "message": "部分抽出の紹介"
+   },
+   "partsIntroLink": {
+      "message": "https://help.listly.io/docs/ja/getting-started/extension-features/parts"
+   },
+   "password": {
+      "message": "パスワード"
+   },
+   "premiumFeature1": {
+      "message": "無制限ダウンロード"
+   },
+   "premiumFeature2": {
+      "message": "直接ファイル名編集"
+   },
+   "premiumFeatureTitle": {
+      "message": "Light Planの機能"
+   },
+   "preview": {
+      "message": "プレビュー"
+   },
+   "previewFilename1": {
+      "message": "01_ファイル名_A.png"
+   },
+   "previewFilename2": {
+      "message": "02_ファイル名_B.png"
+   },
+   "previewFilename3": {
+      "message": "03_ファイル名_C.png"
+   },
+   "previewInvalidUrl": {
+      "message": "無効なURL"
+   },
+   "previewSubTitle": {
+      "message": "最初の3枚の画像（ファイル名、寸法、拡張子）"
+   },
+   "readyToDownload": {
+      "message": "ダウンロード準備完了"
+   },
+   "reload": {
+      "message": "再読み込み"
+   },
+   "resetBtn": {
+      "message": "リセット"
+   },
+   "selectFilenameOption": {
+      "message": "👆 ファイル名オプションを選択してください"
+   },
+   "signInBtn": {
+      "message": "サインイン"
+   },
+   "signUpBtn": {
+      "message": "サインアップ"
+   },
+   "stopBtn": {
+      "message": "停止"
+   },
+   "suggestLink": {
+      "message": "https://www.listly.io/contact?about=suggest"
+   },
+   "suggestTitle": {
+      "message": "提案する"
+   },
+   "tableLike": {
+      "description": "",
+      "message": "テーブル形式"
+   },
+   "tabsIntro1": {
+      "message": "タブ抽出とは何ですか？"
+   },
+   "tabsIntro2": {
+      "message": "無料でお試し"
+   },
+   "tabsIntroLink": {
+      "message": "https://help.listly.io/docs/ja/getting-started/extension-features/tabs-parts"
+   },
+   "tabsMenuTooltip": {
+      "message": "複数のタブから抽出する"
+   },
+   "tabsOpen": {
+      "message": "タブを開く"
+   },
+   "unableLogIn": {
+      "message": "ログインに失敗しました"
+   },
+   "upgradeModalBtn": {
+      "message": "プランをアップグレード"
+   },
+   "upgradeModalTitle": {
+      "message": "\u003Cb class=\"text-uppercase mx-1\">Light Plan\u003C/b>で利用可能"
+   },
+   "upgradeToEdit": {
+      "message": "🔒 名前を編集"
+   },
+   "urlError": {
+      "message": "無効なURL："
+   },
+   "urlLimitModalConfirm": {
+      "message": "続行"
+   },
+   "urlLimitModalMessage": {
+      "message": "無料アカウントは\u003Cbr>\u003Cb>一度に50 URLまで\u003C/b>追加できます"
+   },
+   "urlLimitModalNotice": {
+      "message": "残りのURLは削除されました"
+   },
+   "urlLimitModalTitle": {
+      "message": "URLの最大数に達しました"
+   },
+   "urlLimitModalUpgrade": {
+      "message": "無制限URLのロックを解除"
+   },
+   "urlPlaceholder": {
+      "message": "画像URLを入力するか、Excelファイルから読み込む\n\n例：\nhttps://example.com/image_1.jpg\nhttps://example.com/image_2.jpg\ndata:image/jpeg;base64,/9j/4... (base64入力対応)\n..."
+   },
+   "urlTitle": {
+      "message": "画像URL"
+   },
+   "verifyEmail": {
+      "message": "メールアドレスを確認してください。\u003Cbr>確認メールをもう一度送信しました"
+   },
+   "whole": {
+      "message": "全体"
+   },
+   "wrongEmail": {
+      "message": "メールアドレスが間違っています"
+   },
+   "wrongPassword": {
+      "message": "パスワードが間違っています"
+   }
+}

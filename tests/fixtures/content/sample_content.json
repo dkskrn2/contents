@@ -1,0 +1,10 @@
+{
+  "content_id": "content_demo_001",
+  "title": "로컬 단독 멀티채널 자동화 골격",
+  "headline": "승인 게이트가 없는 자동화는 운영에서 무너진다",
+  "summary": "Codex CLI, Discord 승인, 브라우저 기반 이미지 생성, 채널별 퍼블리셔를 분리한다.",
+  "cta": "승인 플로우를 먼저 구축한다.",
+  "primary_channel": "website",
+  "channel_targets": ["website", "linkedin", "threads"],
+  "format_family": "insight_post"
+}

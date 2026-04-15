@@ -1,0 +1,36 @@
+{
+  "job_id": "job_ig_carousel_199a46444dcd",
+  "content_id": "ig_carousel_199a46444dcd",
+  "step_name": "extract_patterns",
+  "prompt": "Extract normalized pattern signals from the source excerpt. Summarize the topic, angle, hook, format, evidence style, tone, and best-fit channels.",
+  "payload": {
+    "source": {
+      "source_id": "ig_carousel_199a46444dcd",
+      "source_type": "instagram_carousel",
+      "source_url": "https://www.instagram.com/p/DWrRBlNDt3-/",
+      "author": "@unknown",
+      "published_at": "",
+      "language": "other",
+      "raw_excerpt": "🚩SAVE this post of trust-building sentences to keep in your back pocket for client calls!\nThese one-liners give you structure and predictability – which will naturally help you appear more confident and like you “know your shit” when you’re speaking with clients… 🙌\nBut REAL confidence (that “I don’t even have to think about what to say or do” type of confidence)...\n💯 Comes from repetition, practice, and operating from a place of authenticity and alignment.\nIn other words…\nYou’ve got to do what works FOR YOU.\nAnd surprise, surprise… different methods work for different people.\nIf you’re constantly chasing clients in ways that doesn’t feel good *to you* 👉 then you’re going to feel a lot of resistance to it and it probably won’t work very well for you.\nBut when you’re using a client-finding method that matches how you’re wired?\nConfidence comes so much more naturally 👏👏👏\nIf you want to figure out the best way for you to find clients — based on your personality and strengths — I created a free quiz that tells you exactly that.\n🤓 In just 30 seconds, it’ll show you how you’re NATURALLY designed to land clients…\nComment ‘TAKEQUIZ’ below and I’ll send you the free link 🔗⤵️\n[Slide 1]\nPhoto by ALEX CATTONI & THE COPY POSSE on April 03, 2026. May be an image of one or more people, makeup, magazine and text that says '5 one one-liners that instantly make you more trustworthy to skeptical clients...'.\n5 one-liners that\ninstantly make\nyou more\ntrustworthy to\nskeptical clients... °\n<:\n본 나\n[Slide 2]\nPhoto by ALEX CATTONI & THE COPY POSSE on April 03, 2026. May be a graphic of one or more people, hair, poster, magazine and text that says 'Stop trying so hard to be \"professional\" on client calls (seriously)... Here's what matters more than your skills, professionalism or experience... Py POSSE+ POSSE'.",
+      "topic_hint": [
+        "instagram",
+        "carousel"
+      ],
+      "platform_hint": [
+        "website",
+        "linkedin",
+        "threads",
+        "instagram",
+        "line"
+      ],
+      "collection_method": "",
+      "report_status": "",
+      "digest_url": "",
+      "report_json_path": "",
+      "report_md_path": "",
+      "raw_capture_path": "",
+      "status": "discovered",
+      "ingested_at": "2026-04-10T12:03:31Z"
+    }
+  }
+}

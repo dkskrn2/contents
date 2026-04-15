@@ -1,0 +1,63 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "brief_id": {
+      "type": "string"
+    },
+    "goal": {
+      "type": "string",
+      "enum": ["lead", "reach", "save", "click"]
+    },
+    "audience": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "topic": {
+      "type": "string"
+    },
+    "angle": {
+      "type": "string"
+    },
+    "hook": {
+      "type": "string"
+    },
+    "core_message": {
+      "type": "string"
+    },
+    "cta": {
+      "type": "string"
+    },
+    "format_family": {
+      "type": "string",
+      "enum": ["insight_post", "carousel", "short_text", "article"]
+    },
+    "channel_plan": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": ["website", "linkedin", "threads", "instagram", "line"]
+      }
+    },
+    "score": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    }
+  },
+  "required": [
+    "brief_id",
+    "goal",
+    "audience",
+    "topic",
+    "angle",
+    "hook",
+    "core_message",
+    "cta",
+    "format_family",
+    "channel_plan",
+    "score"
+  ]
+}

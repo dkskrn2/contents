@@ -1,0 +1,124 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "WatcherProfile",
+  "type": "object",
+  "required": [
+    "watcher_id",
+    "channel",
+    "handle",
+    "display_name",
+    "tier",
+    "source_url",
+    "selection_reason",
+    "topic_tags",
+    "collection_strategy",
+    "authority",
+    "engagement",
+    "activity"
+  ],
+  "properties": {
+    "watcher_id": {
+      "type": "string"
+    },
+    "channel": {
+      "type": "string",
+      "enum": ["instagram", "youtube", "linkedin", "website", "threads", "line"]
+    },
+    "handle": {
+      "type": "string"
+    },
+    "display_name": {
+      "type": "string"
+    },
+    "tier": {
+      "type": "string",
+      "enum": ["tier_1", "tier_2", "search_pool"]
+    },
+    "source_url": {
+      "type": "string"
+    },
+    "selection_reason": {
+      "type": "string"
+    },
+    "topic_tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "collection_strategy": {
+      "type": "object",
+      "required": ["method", "text_priority", "media_policy"],
+      "properties": {
+        "method": {
+          "type": "string",
+          "enum": ["ranking_seed", "watchlist", "search", "rss", "browser"]
+        },
+        "text_priority": {
+          "type": "string",
+          "enum": ["caption_first", "transcript_first", "post_text_first", "article_first"]
+        },
+        "media_policy": {
+          "type": "string",
+          "enum": ["reference_only", "thumbnail_only", "ocr_first_card", "no_media_download"]
+        }
+      },
+      "additionalProperties": false
+    },
+    "authority": {
+      "type": "object",
+      "properties": {
+        "followers": {
+          "type": ["integer", "null"]
+        },
+        "subscribers": {
+          "type": ["integer", "null"]
+        },
+        "authority_score": {
+          "type": "number"
+        },
+        "rank_source": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "engagement": {
+      "type": "object",
+      "properties": {
+        "engagement_rate": {
+          "type": ["number", "null"]
+        },
+        "avg_likes": {
+          "type": ["integer", "null"]
+        },
+        "avg_comments": {
+          "type": ["integer", "null"]
+        },
+        "engagement_score": {
+          "type": "number"
+        }
+      },
+      "additionalProperties": false
+    },
+    "activity": {
+      "type": "object",
+      "properties": {
+        "last_ranked_at": {
+          "type": "string"
+        },
+        "posting_window_days": {
+          "type": "integer"
+        },
+        "activity_score": {
+          "type": "number"
+        }
+      },
+      "additionalProperties": false
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

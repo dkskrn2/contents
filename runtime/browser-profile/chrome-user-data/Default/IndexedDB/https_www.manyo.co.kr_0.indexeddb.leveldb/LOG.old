@@ -1,0 +1,6 @@
+2026/03/20-14:16:40.275 6978 Creating DB C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_www.manyo.co.kr_0.indexeddb.leveldb since it was missing.
+2026/03/20-14:16:40.291 6978 Reusing MANIFEST C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_www.manyo.co.kr_0.indexeddb.leveldb/MANIFEST-000001
+2026/03/20-15:17:26.458 6b90 Level-0 table #5: started
+2026/03/20-15:17:26.469 6b90 Level-0 table #5: 5701 bytes OK
+2026/03/20-15:17:26.481 6b90 Delete type=0 #3
+2026/03/20-15:17:26.482 6b90 Manual compaction at level-0 from (begin) .. (end); will stop at (end)

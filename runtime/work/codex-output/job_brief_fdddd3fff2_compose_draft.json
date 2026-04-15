@@ -1,0 +1,21 @@
+{
+  "job_id": "job_brief_fdddd3fff2",
+  "content_id": "brief_fdddd3fff2",
+  "step_name": "compose_draft",
+  "status": "success",
+  "result": {
+    "mode": "stub",
+    "summary": "Brief 기반의 기본 초안입니다.",
+    "headline": "문제는 실행보다 구조에 있다: automation",
+    "body_markdown": "# 문제는 실행보다 구조에 있다: automation\n\n## 핵심 메시지\n문제는 실행보다 구조에 있다: automation\n\n## 왜 중요한가\nTeams often automate publishing before they design approval and review boundaries.\n\n## 실무 적용\nmanual stub extraction from source input\n\n## CTA\n이 구조를 기준으로 현재 운영 방식을 점검해보세요.\n",
+    "cta": "이 구조를 기준으로 현재 운영 방식을 점검해보세요.",
+    "notes": [
+      "Codex usage limit fallback으로 생성한 기본 초안입니다.",
+      "실행 전 채널별 길이와 문장 밀도를 한 번 더 다듬는 편이 좋습니다."
+    ]
+  },
+  "warnings": [
+    "Codex usage limit fallback으로 생성한 기본 초안입니다."
+  ],
+  "error": null
+}

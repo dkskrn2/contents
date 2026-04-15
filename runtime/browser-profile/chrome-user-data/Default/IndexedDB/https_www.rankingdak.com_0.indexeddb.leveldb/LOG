@@ -1,0 +1,20 @@
+2026/03/18-19:03:18.954 95b4 Creating DB C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_www.rankingdak.com_0.indexeddb.leveldb since it was missing.
+2026/03/18-19:03:18.966 95b4 Reusing MANIFEST C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_www.rankingdak.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/03/18-19:03:29.361 95b4 Level-0 table #5: started
+2026/03/18-19:03:29.365 95b4 Level-0 table #5: 8803 bytes OK
+2026/03/18-19:03:29.371 95b4 Delete type=0 #3
+2026/03/18-19:03:29.372 95b4 Manual compaction at level-0 from '\x00\x01\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x02\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/03/18-19:03:43.518 691c Level-0 table #7: started
+2026/03/18-19:03:43.525 691c Level-0 table #7: 1317 bytes OK
+2026/03/18-19:03:43.532 691c Delete type=0 #4
+2026/03/18-19:03:43.532 691c Manual compaction at level-0 from '\x00\x07\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x08\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/03/18-19:16:13.567 691c Level-0 table #9: started
+2026/03/18-19:16:13.610 691c Level-0 table #9: 1618 bytes OK
+2026/03/18-19:16:13.619 691c Delete type=0 #6
+2026/03/18-19:16:13.620 9b7c Manual compaction at level-0 from '\x00\x08\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x09\x00\x00\x00' @ 0 : 0; will stop at '\x00\x08\x01\x02\x01\x19\x00g\x00p\x00t\x00w\x00-\x00d\x00o\x00c\x00s\x00-\x00s\x00u\x00g\x00g\x00e\x00s\x00t\x00i\x00o\x00n\x00s\x00-\x00t\x00t\x00l' @ 802 : 1
+2026/03/18-19:16:13.620 9b7c Compacting 1@0 + 1@1 files
+2026/03/18-19:16:13.626 9b7c Generated table #10@0: 52 keys, 942 bytes
+2026/03/18-19:16:13.627 9b7c Compacted 1@0 + 1@1 files => 942 bytes
+2026/03/18-19:16:13.632 9b7c compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/03/18-19:16:13.633 9b7c Delete type=2 #9
+2026/03/18-19:16:13.633 9b7c Manual compaction at level-0 from '\x00\x08\x01\x02\x01\x19\x00g\x00p\x00t\x00w\x00-\x00d\x00o\x00c\x00s\x00-\x00s\x00u\x00g\x00g\x00e\x00s\x00t\x00i\x00o\x00n\x00s\x00-\x00t\x00t\x00l' @ 802 : 1 .. '\x00\x09\x00\x00\x00' @ 0 : 0; will stop at (end)

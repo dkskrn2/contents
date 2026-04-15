@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: contents-discord-interactions
+    runtime: python
+    plan: free
+    autoDeploy: false
+    buildCommand: pip install -r requirements-discord-web.txt
+    startCommand: python scripts/run_discord_interactions_server.py
+    healthCheckPath: /healthz
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.11
+      - key: APP_ENV
+        value: production
+      - key: APP_TIMEZONE
+        value: Asia/Seoul
+      - key: DISCORD_INTERACTIONS_HOST
+        value: 0.0.0.0
+      - key: DISCORD_INTERACTIONS_PATH
+        value: /discord/interactions

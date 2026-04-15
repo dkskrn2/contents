@@ -1,0 +1,23 @@
+{"event": "text_source_collected", "watcher_id": "web_hubspot_marketing_blog", "source_url": "https://blog.hubspot.com/marketing/page/2"}
+{"event": "text_source_collected", "watcher_id": "web_hubspot_marketing_blog", "source_url": "https://blog.hubspot.com/marketing/page/1"}
+{"event": "text_source_collected", "watcher_id": "web_hubspot_marketing_blog", "source_url": "https://blog.hubspot.com/marketing/page/3"}
+{"event": "text_source_collected", "watcher_id": "web_ahrefs_blog", "source_url": "https://ahrefs.com/blog/zh"}
+{"event": "text_source_collected", "watcher_id": "web_ahrefs_blog", "source_url": "https://ahrefs.com/blog/de"}
+{"event": "text_source_collected", "watcher_id": "web_ahrefs_blog", "source_url": "https://ahrefs.com/blog/es"}
+{"event": "text_source_collected", "watcher_id": "web_buffer_resources", "source_url": "https://buffer.com/resources/ai"}
+{"event": "text_source_collected", "watcher_id": "web_buffer_resources", "source_url": "https://buffer.com/resources/data"}
+{"event": "text_source_collected", "watcher_id": "web_buffer_resources", "source_url": "https://buffer.com/resources/open"}
+{"event": "text_source_collected", "watcher_id": "web_content_marketing_institute", "source_url": "https://contentmarketinginstitute.com/assets/articleMultiSection-CJggafX5.js"}
+{"event": "text_source_collected", "watcher_id": "web_content_marketing_institute", "source_url": "https://contentmarketinginstitute.com/"}
+{"event": "text_source_collected", "watcher_id": "web_content_marketing_institute", "source_url": "https://contentmarketinginstitute.com/videos"}
+{"event": "text_source_collected", "watcher_id": "web_branding_journal", "source_url": "https://www.thebrandingjournal.com/"}
+{"event": "text_source_collected", "watcher_id": "web_branding_journal", "source_url": "https://www.thebrandingjournal.com/about"}
+{"event": "text_source_collected", "watcher_id": "web_branding_journal", "source_url": "https://www.thebrandingjournal.com/wp-json"}
+{"event": "text_source_collected", "watcher_id": "li_sahil_vaidya", "source_url": "https://www.linkedin.com/top-content/marketing/branding-through-influencers/"}
+{"event": "text_source_collected", "watcher_id": "li_richard_van_der_blom", "source_url": "https://insidea.com/blog/linkedin/top-marketing-influencers-worldwide/"}
+{"event": "text_source_collected", "watcher_id": "li_ann_handley", "source_url": "https://insidea.com/blog/linkedin/top-marketing-influencers-worldwide/"}
+{"event": "text_source_collected", "watcher_id": "li_justin_welsh", "source_url": "https://insidea.com/blog/linkedin/top-marketing-influencers-worldwide/"}
+{"event": "text_source_collected", "watcher_id": "li_gary_vaynerchuk", "source_url": "https://insidea.com/blog/linkedin/top-marketing-influencers-worldwide/"}
+{"event": "text_source_collected", "watcher_id": "website_direct", "source_url": "https://ahrefs.com/blog/zh"}
+{"event": "seed_fetch_failed", "watcher_id": "website_direct", "error": "<urlopen error [WinError 10061] 대상 컴퓨터에서 연결을 거부했으므로 연결하지 못했습니다>"}
+{"event": "source_fetch_skipped", "watcher_id": "website_direct", "source_url": "https://buffer.com/resources/", "error": "browser_fallback_failed after <urlopen error [WinError 10061] 대상 컴퓨터에서 연결을 거부했으므로 연결하지 못했습니다>: Chrome remote debugging port did not become available after launching the Default Chrome profile with debugging enabled."}

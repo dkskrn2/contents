@@ -1,0 +1,330 @@
+{
+   "AllowLogging": {
+      "description": "",
+      "message": "Provide inspection result to OpenWAX? You can change this option in preferences window later."
+   },
+   "AltText": {
+      "description": "",
+      "message": "text alternatives"
+   },
+   "Background": {
+      "description": "",
+      "message": "background"
+   },
+   "BlockTitle": {
+      "description": "",
+      "message": "block title"
+   },
+   "CannotCheckFrameset": {
+      "description": "",
+      "message": "Cannot check frameset page. You could move to page in frameset and try again."
+   },
+   "CaptionContent": {
+      "description": "",
+      "message": "caption content"
+   },
+   "Connected": {
+      "description": "",
+      "message": "connected"
+   },
+   "Contents": {
+      "description": "",
+      "message": "contents"
+   },
+   "Contrast": {
+      "description": "",
+      "message": "contrast"
+   },
+   "DocumentsForView": {
+      "description": "",
+      "message": "documents for view"
+   },
+   "Element": {
+      "description": "",
+      "message": "element"
+   },
+   "Error": {
+      "description": "",
+      "message": "error"
+   },
+   "ErrorType": {
+      "description": "",
+      "message": "error type"
+   },
+   "Event": {
+      "description": "",
+      "message": "event"
+   },
+   "FoldAll": {
+      "description": "",
+      "message": "fold all"
+   },
+   "Foreground": {
+      "description": "",
+      "message": "foreground"
+   },
+   "FormType": {
+      "description": "",
+      "message": "form type"
+   },
+   "HasTbody": {
+      "description": "",
+      "message": "has tbody(s)"
+   },
+   "HasTfoot": {
+      "description": "",
+      "message": "has tfoot(s)"
+   },
+   "HasThead": {
+      "description": "",
+      "message": "has thead(s)"
+   },
+   "Hidden": {
+      "description": "",
+      "message": "hidden"
+   },
+   "IsConnected": {
+      "description": "",
+      "message": "is connected"
+   },
+   "IsNotConnected": {
+      "description": "",
+      "message": "is not connected"
+   },
+   "KeyboardFocus": {
+      "description": "",
+      "message": "keyboard focus"
+   },
+   "Label": {
+      "description": "",
+      "message": "label"
+   },
+   "LabelConnection": {
+      "description": "",
+      "message": "label connection"
+   },
+   "LevelAA": {
+      "description": "",
+      "message": "level AA"
+   },
+   "Link": {
+      "description": "",
+      "message": "link"
+   },
+   "LinkText": {
+      "description": "",
+      "message": "link text"
+   },
+   "Loading": {
+      "description": "",
+      "message": "loading..."
+   },
+   "No": {
+      "description": "",
+      "message": "No"
+   },
+   "No1": {
+      "description": "",
+      "message": "Alternative text"
+   },
+   "No12": {
+      "description": "",
+      "message": "Skip navigation"
+   },
+   "No13": {
+      "description": "",
+      "message": "Page titled, Frame titled, Headings"
+   },
+   "No14": {
+      "description": "",
+      "message": "Link purpose"
+   },
+   "No15": {
+      "description": "",
+      "message": "Language of page"
+   },
+   "No16": {
+      "description": "",
+      "message": "Unintended consequences"
+   },
+   "No18": {
+      "description": "",
+      "message": "Table"
+   },
+   "No19": {
+      "description": "",
+      "message": "Labels"
+   },
+   "No21": {
+      "description": "",
+      "message": "Parsing"
+   },
+   "No3": {
+      "description": "",
+      "message": "Use of Color"
+   },
+   "No5": {
+      "description": "",
+      "message": "Contrast"
+   },
+   "No8": {
+      "description": "",
+      "message": "Focus order/visible"
+   },
+   "NoMainLang": {
+      "description": "",
+      "message": "no language of page"
+   },
+   "NoPageTitle": {
+      "description": "",
+      "message": "no page title"
+   },
+   "NoSrc": {
+      "description": "",
+      "message": "no src"
+   },
+   "NoTbody": {
+      "description": "",
+      "message": "no tbody"
+   },
+   "NoText": {
+      "description": "",
+      "message": "no text"
+   },
+   "NoTfoot": {
+      "description": "",
+      "message": "no tfoot"
+   },
+   "NoThead": {
+      "description": "",
+      "message": "no thead"
+   },
+   "NoTitle": {
+      "description": "",
+      "message": "no title"
+   },
+   "None": {
+      "description": "",
+      "message": "none"
+   },
+   "NoneTargetPage": {
+      "description": "",
+      "message": "none target pages"
+   },
+   "NotApplicable": {
+      "description": "",
+      "message": "Not applicable"
+   },
+   "NthLink": {
+      "description": "",
+      "message": "th link"
+   },
+   "PageMainLang": {
+      "description": "",
+      "message": "language of page"
+   },
+   "PageTitle": {
+      "description": "",
+      "message": "page title"
+   },
+   "Preview": {
+      "description": "",
+      "message": "preview"
+   },
+   "RequireConfirmation": {
+      "description": "",
+      "message": "Require confirmation"
+   },
+   "Result": {
+      "description": "",
+      "message": "result"
+   },
+   "SelectBackgroundColor": {
+      "description": "",
+      "message": "pick color"
+   },
+   "SelectForegroundColor": {
+      "description": "",
+      "message": "pick color"
+   },
+   "ShortCut": {
+      "description": "",
+      "message": "shortcut"
+   },
+   "SkipNavigation": {
+      "description": "",
+      "message": "skip navigation"
+   },
+   "Structure": {
+      "description": "",
+      "message": "structure"
+   },
+   "SummaryContent": {
+      "description": "",
+      "message": "summary content"
+   },
+   "TableStructure": {
+      "description": "",
+      "message": "table structure"
+   },
+   "TableTitle": {
+      "description": "",
+      "message": "table title"
+   },
+   "Target": {
+      "description": "",
+      "message": "target"
+   },
+   "TargetPage": {
+      "description": "",
+      "message": "target pages"
+   },
+   "Test": {
+      "description": "",
+      "message": "test"
+   },
+   "ThLink": {
+      "description": "",
+      "message": "th link"
+   },
+   "Title": {
+      "description": "",
+      "message": "title"
+   },
+   "TitleAttribute": {
+      "description": "",
+      "message": "title attribute"
+   },
+   "ToggleGrayscale": {
+      "description": "",
+      "message": "toggle grayscale"
+   },
+   "Undefined": {
+      "description": "",
+      "message": "undefined"
+   },
+   "UnfoldAll": {
+      "description": "",
+      "message": "unfold all"
+   },
+   "UnintendedFunction": {
+      "description": "",
+      "message": "unintended function"
+   },
+   "UseFrame": {
+      "description": "",
+      "message": "use frame"
+   },
+   "ValidateManually": {
+      "description": "",
+      "message": "Validate Manually"
+   },
+   "ValidationFail": {
+      "description": "",
+      "message": "validation fail!"
+   },
+   "ValidationTimeout": {
+      "description": "",
+      "message": "Timeout"
+   }
+}

@@ -1,0 +1,66 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ReelExtractionResult",
+  "type": "object",
+  "required": [
+    "source_id",
+    "source_url",
+    "platform",
+    "caption_text",
+    "cover_text",
+    "ocr_text",
+    "speech_transcript",
+    "merged_text",
+    "post_type",
+    "language",
+    "status"
+  ],
+  "properties": {
+    "source_id": {
+      "type": "string"
+    },
+    "source_url": {
+      "type": "string"
+    },
+    "platform": {
+      "type": "string",
+      "enum": ["instagram"]
+    },
+    "caption_text": {
+      "type": "string"
+    },
+    "cover_text": {
+      "type": "string"
+    },
+    "ocr_text": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "speech_transcript": {
+      "type": "string"
+    },
+    "merged_text": {
+      "type": "string"
+    },
+    "post_type": {
+      "type": "string",
+      "enum": ["reel"]
+    },
+    "language": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": ["ready", "partial", "failed"]
+    },
+    "warnings": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": false
+}

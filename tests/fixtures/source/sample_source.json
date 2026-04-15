@@ -1,0 +1,11 @@
+{
+  "source_id": "src_demo_001",
+  "source_type": "blog",
+  "source_url": "https://example.com/post/local-first-automation",
+  "author": "demo",
+  "published_at": "2026-04-01T00:00:00Z",
+  "language": "en",
+  "raw_excerpt": "Teams often automate publishing before they design approval and review boundaries.",
+  "topic_hint": ["automation", "content"],
+  "platform_hint": ["website", "linkedin"]
+}

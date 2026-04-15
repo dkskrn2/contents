@@ -1,0 +1,15 @@
+2026/04/02-13:16:05.851 5b18 Reusing MANIFEST C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_doc.etoos.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/04/02-13:16:05.852 5b18 Recovering log #15
+2026/04/02-13:16:05.853 5b18 Reusing old log C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_doc.etoos.com_0.indexeddb.leveldb/000015.log 
+2026/04/02-14:06:07.681 5b18 Level-0 table #20: started
+2026/04/02-14:06:07.689 5b18 Level-0 table #20: 209 bytes OK
+2026/04/02-14:06:07.694 5b18 Delete type=0 #15
+2026/04/02-14:06:07.695 5b18 Manual compaction at level-0 from (begin) .. (end); will stop at (end)
+2026/04/02-14:06:07.695 5b18 Manual compaction at level-1 from (begin) .. (end); will stop at '\x00\x00\x00\x00\x06' @ 157 : 1
+2026/04/02-14:06:07.695 5b18 Compacting 1@1 + 1@2 files
+2026/04/02-14:06:07.701 5b18 Generated table #21@1: 43 keys, 930 bytes
+2026/04/02-14:06:07.702 5b18 Compacted 1@1 + 1@2 files => 930 bytes
+2026/04/02-14:06:07.704 5b18 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/04/02-14:06:07.705 5b18 Delete type=2 #17
+2026/04/02-14:06:07.705 5b18 Delete type=2 #20
+2026/04/02-14:06:07.705 5b18 Manual compaction at level-1 from '\x00\x00\x00\x00\x06' @ 157 : 1 .. (end); will stop at (end)

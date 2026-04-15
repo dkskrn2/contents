@@ -1,0 +1,374 @@
+{
+   "TabsInsufficientUrlAvailable": {
+      "message": "Available"
+   },
+   "TabsInsufficientUrlDesc": {
+      "message": "Not enough URLs for Tabs extraction."
+   },
+   "TabsInsufficientUrlRequired": {
+      "message": "Required"
+   },
+   "TabsInsufficientUrlShortage": {
+      "message": "Shortage"
+   },
+   "TabsInsufficientUrlTipText": {
+      "message": "Recharge or close tabs to continue."
+   },
+   "TabsInsufficientUrlTitle": {
+      "message": "Insufficient Advanced URLs"
+   },
+   "TabsNoUrlClose": {
+      "message": "Close"
+   },
+   "TabsNoUrlDesc": {
+      "message": "You've used all your credits for Tabs extraction."
+   },
+   "TabsNoUrlFAQ": {
+      "message": "How do I recharge?"
+   },
+   "TabsNoUrlFAQLink": {
+      "message": "https://help.listly.io/support/faq/credits/i-used-up-all-my-credits-advanced-urls-.-how-do-i-recharge"
+   },
+   "TabsNoUrlRecharge": {
+      "message": "Recharge"
+   },
+   "TabsNoUrlTitle": {
+      "message": "Out of Advanced URLs"
+   },
+   "accessCookie": {
+      "description": "",
+      "message": "USE COOKIE"
+   },
+   "appDesc": {
+      "message": "A free easy-to-use web scraping tool. Extract Web data in a few clicks"
+   },
+   "appName": {
+      "message": "Listly - Web Scraping"
+   },
+   "appTitle": {
+      "message": "Web Page to Spreadsheet"
+   },
+   "availableFreeUsage": {
+      "message": "Free 10 URLs / month"
+   },
+   "availableTryforfree": {
+      "message": ""
+   },
+   "availableUnlimited": {
+      "message": "Unlimited"
+   },
+   "biggerElement": {
+      "message": "[Error]\nSelect another element"
+   },
+   "copyrightDescription": {
+      "message": "Most images come with different licenses. Ensure you check if a license is required to use or distribute downloaded images and comply with copyright laws."
+   },
+   "copyrightTitle": {
+      "message": "Image Use & Copyright Notice"
+   },
+   "createAccount": {
+      "message": "Create Account"
+   },
+   "databoard": {
+      "message": "Databoard"
+   },
+   "downloadBtn": {
+      "message": "Download"
+   },
+   "editLimitModalConfirm": {
+      "message": "Continue"
+   },
+   "editLimitModalMessage": {
+      "message": "Free plan's \u003Cb>5 smart options\u003C/b>\u003Cbr>cover most file naming needs"
+   },
+   "editLimitModalNotice": {
+      "message": "Custom naming is available in premium"
+   },
+   "editLimitModalTitle": {
+      "message": "Looking to Edit Filenames?"
+   },
+   "editLimitModalUpgrade": {
+      "message": "Enable Custom Naming"
+   },
+   "emailAddress": {
+      "message": "Email Address"
+   },
+   "excelOptionTooltip": {
+      "message": "Choose 'Excel' option first"
+   },
+   "filenameError": {
+      "message": "Please name all your images."
+   },
+   "filenameOption1": {
+      "message": "Original name"
+   },
+   "filenameOption2": {
+      "message": "From Excel"
+   },
+   "filenameOption3": {
+      "message": "Number only"
+   },
+   "filenameOption4": {
+      "message": "Number + Original"
+   },
+   "filenameOption5": {
+      "message": "Number + Excel"
+   },
+   "filenameOption6": {
+      "message": "Number + Custom"
+   },
+   "filenamePlaceholder": {
+      "message": "Enter image filenames or load from Excel file\n\nExample:\nfilename_A\nfilename_B\nfilename_C\n..."
+   },
+   "filenamePlaceholderCanvas": {
+      "message": "Select an image filename option\n\nExample:\nfilename_A\nfilename_B\nfilename_C\n..."
+   },
+   "filenameTitle": {
+      "message": "File Names"
+   },
+   "forgotPassword": {
+      "message": "Forgot Password"
+   },
+   "imgDownHowToUse": {
+      "message": "How To Use"
+   },
+   "imgDownHowToUseLink": {
+      "message": "https://help.listly.io/support/faq/listly-image-downloader"
+   },
+   "imgDownSubTitle": {
+      "message": "Download multiple images at once - preserve original quality, order, and choose your filenames"
+   },
+   "installedHelloMessage1": {
+      "message": "1. Pin for easy access!"
+   },
+   "installedHelloMessage2": {
+      "message": "2. Extract with just a click"
+   },
+   "installedHelloVideo": {
+      "description": "file path of hello video",
+      "message": "../../media/on_installed_en.mp4"
+   },
+   "invalidModalBase64": {
+      "message": "Base64 image data starting with \u003Cb>data:image/\u003C/b>"
+   },
+   "invalidModalClose": {
+      "message": "Close"
+   },
+   "invalidModalSubtitle": {
+      "message": "Image URL must be one of:"
+   },
+   "invalidModalTitle": {
+      "message": "Invalid Image URL"
+   },
+   "invalidModalWebUrl": {
+      "message": "Web URL starting with \u003Cb>http://\u003C/b> or \u003Cb>https://\u003C/b>"
+   },
+   "loadExcelBtn": {
+      "message": "Load URLs from Excel"
+   },
+   "logIn": {
+      "message": "Log In"
+   },
+   "logOut": {
+      "message": "Log Out"
+   },
+   "loginModalSubtitle": {
+      "message": "Get instant access to free features"
+   },
+   "loginModalText1": {
+      "message": "Download up to 50 images at once"
+   },
+   "loginModalText2": {
+      "message": "Easily rename images via URL & Excel"
+   },
+   "loginModalText3": {
+      "message": "Download in original Web quality & format"
+   },
+   "loginModalTitle": {
+      "message": "Sign in to download"
+   },
+   "loginRequired": {
+      "message": "Please sign in"
+   },
+   "needUpgrade": {
+      "message": "Upgrade plan"
+   },
+   "networkError": {
+      "message": "Network Error"
+   },
+   "openTabsConfirmButtonCopy": {
+      "message": "Copy"
+   },
+   "openTabsConfirmButtonOpen": {
+      "message": "Open"
+   },
+   "openTabsConfirmHeaderLinkCopied": {
+      "message": "Copied!"
+   },
+   "openTabsConfirmHeaderLinkCopyFailed": {
+      "message": "Copy failed"
+   },
+   "openTabsConfirmHeaderLinkCopying": {
+      "message": "Copying..."
+   },
+   "openTabsConfirmHeaderLinkSelected": {
+      "message": "selected"
+   },
+   "openTabsSettingCancel": {
+      "message": "Cancel"
+   },
+   "openTabsSettingInstruction1": {
+      "message": "\u003Cstrong>Hold the \u003Cspan id=\"active-key-name\">Shift\u003C/span> key and drag with your mouse\u003C/strong> to select links."
+   },
+   "openTabsSettingInstruction2": {
+      "message": "After selection, you can copy the links or open them in new tabs."
+   },
+   "openTabsSettingLabel1": {
+      "message": "Activation key:"
+   },
+   "openTabsSettingLabel2": {
+      "message": "Delay time:"
+   },
+   "openTabsSettingSave": {
+      "message": "Save"
+   },
+   "openTabsSettingSecond": {
+      "message": "seconds"
+   },
+   "part": {
+      "message": "Part"
+   },
+   "parts": {
+      "message": "Parts"
+   },
+   "partsIntro": {
+      "message": "Parts Introduction"
+   },
+   "partsIntroLink": {
+      "message": "https://help.listly.io/getting-started/extension-features/parts"
+   },
+   "password": {
+      "message": "Password"
+   },
+   "premiumFeature1": {
+      "message": "Unlimited downloads"
+   },
+   "premiumFeature2": {
+      "message": "Direct filename editing"
+   },
+   "premiumFeatureTitle": {
+      "message": "Light Plan Features"
+   },
+   "preview": {
+      "message": "Preview"
+   },
+   "previewFilename1": {
+      "message": "01_filename_A.png"
+   },
+   "previewFilename2": {
+      "message": "02_filename_B.png"
+   },
+   "previewFilename3": {
+      "message": "03_filename_C.png"
+   },
+   "previewInvalidUrl": {
+      "message": "Invalid URL"
+   },
+   "previewSubTitle": {
+      "message": "First 3 images (Filename, Dimensions, Extension)"
+   },
+   "readyToDownload": {
+      "message": "Ready to download"
+   },
+   "reload": {
+      "message": "Reload"
+   },
+   "resetBtn": {
+      "message": "Reset"
+   },
+   "selectFilenameOption": {
+      "message": "👆 Select a filename option"
+   },
+   "signInBtn": {
+      "message": "Sign In"
+   },
+   "signUpBtn": {
+      "message": "Sign Up"
+   },
+   "stopBtn": {
+      "message": "Stop"
+   },
+   "suggestLink": {
+      "message": "https://www.listly.io/contact?about=suggest"
+   },
+   "suggestTitle": {
+      "message": "Suggest"
+   },
+   "tableLike": {
+      "description": "",
+      "message": "TABLE DATA"
+   },
+   "tabsIntro1": {
+      "message": "What is Tabs extraction?"
+   },
+   "tabsIntro2": {
+      "message": "Try for free"
+   },
+   "tabsIntroLink": {
+      "message": "https://help.listly.io/getting-started/extension-features/tabs-parts"
+   },
+   "tabsMenuTooltip": {
+      "message": "Extract from multiple tabs"
+   },
+   "tabsOpen": {
+      "message": "Open Tabs"
+   },
+   "unableLogIn": {
+      "message": "Failed to log in"
+   },
+   "upgradeModalBtn": {
+      "message": "Upgrade Plan"
+   },
+   "upgradeModalTitle": {
+      "message": "Available in \u003Cb class=\"text-uppercase mx-1\">Light Plan\u003C/b>"
+   },
+   "upgradeToEdit": {
+      "message": "🔒 Edit names"
+   },
+   "urlError": {
+      "message": "Invalid URL:"
+   },
+   "urlLimitModalConfirm": {
+      "message": "Continue"
+   },
+   "urlLimitModalMessage": {
+      "message": "Free accounts can add\u003Cbr>\u003Cb>50 URLs at once\u003C/b>"
+   },
+   "urlLimitModalNotice": {
+      "message": "Remaining URLs have been removed"
+   },
+   "urlLimitModalTitle": {
+      "message": "Maximum URLs Reached"
+   },
+   "urlLimitModalUpgrade": {
+      "message": "Unlock Unlimited URLs"
+   },
+   "urlPlaceholder": {
+      "message": "Enter image URLs or load from Excel file\n\nExample:\nhttps://example.com/image_1.jpg\nhttps://example.com/image_2.jpg\ndata:image/jpeg;base64,/9j/4... (base64 input supported)\n..."
+   },
+   "urlTitle": {
+      "message": "Image URLs"
+   },
+   "verifyEmail": {
+      "message": "Verify your E-mail address.\u003Cbr>We've just sent an e-mail again"
+   },
+   "whole": {
+      "message": "Whole"
+   },
+   "wrongEmail": {
+      "message": "Wrong e-mail address"
+   },
+   "wrongPassword": {
+      "message": "Wrong password"
+   }
+}

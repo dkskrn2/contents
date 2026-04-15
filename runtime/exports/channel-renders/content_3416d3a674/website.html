@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>인스타그램 성과가 막혔다면, 더 올리기 전에 구조부터 보세요</title>
+<style>
+:root{
+  --graphite:#12161c;
+  --charcoal:#201c18;
+  --ivory:#f7f3eb;
+  --mist:#ece5d7;
+  --copper:#b86b3e;
+  --sage:#6d7c68;
+  --slate:#31424f;
+  --panel:#fffdf8;
+  --border:rgba(18,22,28,.10);
+  --muted:#5b554d;
+  --shadow:0 22px 60px rgba(18,22,28,.12);
+  --font-ui:"Pretendard Variable","Pretendard","SUIT Variable","SUIT","Noto Sans KR",system-ui,sans-serif;
+  --font-display:"MaruBuri","Noto Serif KR",Georgia,serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  font-family:var(--font-ui);
+  color:var(--charcoal);
+  background:
+    radial-gradient(circle at 0% 0%, rgba(184,107,62,.16), transparent 26%),
+    radial-gradient(circle at 100% 12%, rgba(109,124,104,.12), transparent 22%),
+    linear-gradient(180deg,var(--ivory) 0%, #efe7da 100%);
+}
+h1,h2,h3,.website-kicker,.website-side-label{font-family:var(--font-display)}
+.content-shell{width:min(100%,1160px);margin:0 auto;padding:34px 20px 64px}
+.website-article{position:relative}
+.website-orbit{
+  position:absolute;right:0;top:12px;width:220px;height:220px;border-radius:50%;
+  background:linear-gradient(135deg,rgba(184,107,62,.18),rgba(49,66,79,.04));
+  filter:blur(24px);pointer-events:none;
+}
+.website-frame{
+  position:relative;
+  border:1px solid var(--border);
+  border-radius:28px;
+  overflow:hidden;
+  background:rgba(255,253,248,.88);
+  backdrop-filter:blur(12px);
+  box-shadow:var(--shadow);
+}
+.website-hero{
+  display:grid;
+  grid-template-columns:minmax(0,1.35fr) minmax(280px,.85fr);
+  gap:28px;
+  padding:42px 40px 28px;
+  background:linear-gradient(180deg,rgba(255,255,255,.30),rgba(236,229,215,.30));
+  border-bottom:1px solid var(--border);
+}
+.website-kicker{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:8px 12px;border-radius:999px;
+  background:var(--graphite);color:var(--ivory);
+  font-size:12px;letter-spacing:.14em;text-transform:uppercase;
+}
+.website-kicker::before{
+  content:"";width:8px;height:8px;border-radius:50%;background:var(--copper);
+}
+.website-hero h1{
+  margin:18px 0 14px;
+  font-size:clamp(38px,5vw,66px);
+  line-height:.93;
+  max-width:10ch;
+}
+.website-dek{
+  margin:0;
+  max-width:760px;
+  font-size:18px;
+  line-height:1.72;
+  color:var(--muted);
+}
+.website-meta-panel{
+  display:grid;
+  gap:12px;
+  align-content:end;
+}
+.website-meta-card{
+  padding:18px 18px 20px;
+  border-radius:20px;
+  background:var(--panel);
+  border:1px solid var(--border);
+}
+.website-side-label{
+  display:block;
+  margin-bottom:8px;
+  font-size:11px;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color:var(--slate);
+}
+.website-meta-card strong{
+  display:block;
+  margin-bottom:8px;
+  font-size:20px;
+  line-height:1.2;
+}
+.website-meta-card p{
+  margin:0;
+  color:var(--muted);
+  line-height:1.65;
+}
+.website-signal-rail{
+  display:flex;gap:10px;flex-wrap:wrap;margin-top:18px;
+}
+.website-signal-rail span{
+  padding:8px 11px;border-radius:999px;
+  background:rgba(49,66,79,.08);color:var(--slate);font-size:13px;
+}
+.website-intro-card,.website-block,.website-cta-panel{
+  margin:22px;
+  border:1px solid var(--border);
+  border-radius:22px;
+  background:var(--panel);
+}
+.website-intro-card{
+  padding:22px 24px 24px;
+  background:linear-gradient(180deg,#fffaf2,#fffdf8);
+}
+.website-intro-card p{
+  margin:0;
+  font-size:23px;
+  line-height:1.58;
+}
+.website-block{
+  display:grid;
+  grid-template-columns:180px minmax(0,1fr);
+  gap:24px;
+  padding:24px;
+}
+.website-block h2,.website-cta-panel h2{
+  margin:0;
+  font-size:clamp(22px,3vw,32px);
+  line-height:1.08;
+}
+.website-block p,.website-cta-panel p{
+  margin:0;
+  color:#433c34;
+  font-size:17px;
+  line-height:1.78;
+}
+.website-block-copy{display:grid;gap:10px}
+.website-block-copy::before{
+  content:"";width:54px;height:3px;border-radius:999px;background:var(--copper);
+}
+.website-block-cta,.website-cta-panel{
+  background:linear-gradient(135deg,var(--graphite),#2a2420);
+  color:var(--ivory);
+}
+.website-block-cta p,.website-cta-panel p{color:#e8dece}
+.website-cta-panel{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) 220px;
+  gap:20px;
+  align-items:end;
+  padding:24px;
+}
+.website-cta-panel aside{
+  display:grid;gap:10px;
+}
+.website-cta-panel aside span{
+  padding:10px 12px;border-radius:14px;
+  background:rgba(255,255,255,.10);
+  color:#f5e8d5;font-size:13px;
+}
+@media (max-width: 860px){
+  .content-shell{padding:20px 14px 40px}
+  .website-hero{grid-template-columns:1fr;padding:28px 18px 18px}
+  .website-intro-card,.website-block,.website-cta-panel{margin:14px}
+  .website-intro-card{padding:18px}
+  .website-intro-card p{font-size:18px}
+  .website-block{
+    grid-template-columns:1fr;
+    gap:14px;
+    padding:18px;
+  }
+  .website-cta-panel{
+    grid-template-columns:1fr;
+    padding:18px;
+  }
+}
+</style>
+</head>
+<body class="theme-website">
+<main class="content-shell website-article" data-layout="website-v3">
+<section class="website-orbit"></section>
+<article class="website-frame">
+<header class="website-hero">
+  <section>
+    <span class="website-kicker">Growthline Strategic Memo</span>
+    <h1>인스타그램 성과가 막혔다면, 더 올리기 전에 구조부터 보세요</h1>
+    <p class="website-dek">인스타그램 마케팅 성과가 막힐 때 실행량보다 구조를 먼저 점검하도록 유도하는 캐러셀 초안을 생성했습니다.</p>
+    <div class="website-signal-rail">
+      <span>Diagnostic lens</span>
+      <span>Commercial movement</span>
+      <span>carousel</span>
+    </div>
+  </section>
+  <aside class="website-meta-panel">
+    <section class="website-meta-card">
+      <span class="website-side-label">Working Note</span>
+      <strong>Clear structure before more volume</strong>
+      <p>One source, one thesis, one next move. The page should read like a decision memo, not a blog filler layout.</p>
+    </section>
+    <section class="website-meta-card">
+      <span class="website-side-label">Review Mode</span>
+      <strong>Readable under pressure</strong>
+      <p>Sections stay compact, scan-first, and presentation-ready across desktop and mobile widths.</p>
+    </section>
+  </aside>
+</header>
+<section class="website-intro-card">
+  <p>인스타그램 마케팅 성과가 막힐 때 실행량보다 구조를 먼저 점검하도록 유도하는 캐러셀 초안을 생성했습니다.</p>
+</section>
+<section class="website-block website-block-section" data-block="section"><h2>인스타그램 성과가 막혔다면, 더 올리기 전에 구조부터 보세요</h2><p>## 1. Hook 마케팅이 막히는 이유는 실행량 부족이 아니라 구조 부재일 수 있습니다.</p></section>
+<section class="website-block website-block-section" data-block="section"><h2>1. Hook
+마케팅이 막히는 이유는
+실행량 부족이 아니라
+구조 부재일 수 있습니다.</h2><p>## 2. 문제 제기 게시물을 더 자주 올리고, 트렌드를 더 빨리 따라가고, 바이럴을 더 세게 노려도 성과가 쌓이지 않는 순간이 있습니다.</p></section>
+<section class="website-block website-block-section" data-block="section"><h2>2. 문제 제기
+게시물을 더 자주 올리고,
+트렌드를 더 빨리 따라가고,
+바이럴을 더 세게 노려도
+성과가 쌓이지 않는 순간이 있습니다.</h2><p>## 3. 왜 그럴까 콘텐츠가 부족한 게 아니라 고객이 움직이는 흐름이 끊겨 있을 수 있습니다.</p></section>
+<section class="website-block website-block-section" data-block="section"><h2>3. 왜 그럴까
+콘텐츠가 부족한 게 아니라
+고객이 움직이는 흐름이
+끊겨 있을 수 있습니다.</h2><p>## 4. 먼저 볼 것 1 우리는 누구에게 말하고 있나요?</p></section>
+<section class="website-block website-block-section" data-block="section"><h2>4. 먼저 볼 것 1
+우리는 누구에게 말하고 있나요?</h2><p>타깃이 흐리면 좋은 콘텐츠도 누구의 문제도 건드리지 못합니다.</p></section>
+<section class="website-block website-block-section" data-block="section"><h2>핵심 포인트 6</h2><p>타깃이 흐리면 좋은 콘텐츠도 누구의 문제도 건드리지 못합니다.</p></section>
+<section class="website-block website-block-section" data-block="section"><h2>5. 먼저 볼 것 2
+그 사람의 어떤 문제를
+해결해주고 있나요?</h2><p>제품 설명보다 먼저 필요한 건 고객이 느끼는 불편과 욕구를 정확히 잡는 일입니다.</p></section>
+<section class="website-block website-block-section" data-block="section"><h2>핵심 포인트 8</h2><p>제품 설명보다 먼저 필요한 건 고객이 느끼는 불편과 욕구를 정확히 잡는 일입니다.</p></section>
+<section class="website-block website-block-section" data-block="section"><h2>6. 먼저 볼 것 3
+메시지가 신뢰로 이어지나요?</h2><p>정보, 관점, 사례, 증거가 쌓여야 팔로워는 브랜드를 기억하고 다음 행동을 고민합니다.</p></section>
+<section class="website-block website-block-section" data-block="section"><h2>핵심 포인트 10</h2><p>정보, 관점, 사례, 증거가 쌓여야 팔로워는 브랜드를 기억하고 다음 행동을 고민합니다.</p></section>
+<section class="website-block website-block-section" data-block="section"><h2>7. 먼저 볼 것 4
+콘텐츠 다음 행동이 보이나요?</h2><p>저장, 문의, 방문, 구매까지 어떤 흐름으로 이어질지 설계되어 있어야 합니다.</p></section>
+<section class="website-block website-block-section" data-block="section"><h2>핵심 포인트 12</h2><p>저장, 문의, 방문, 구매까지 어떤 흐름으로 이어질지 설계되어 있어야 합니다.</p></section>
+<section class="website-block website-block-section" data-block="section"><h2>8. 핵심 정리
+성과가 나지 않을 때
+더 많이 올리는 것보다 먼저
+이 네 가지를 점검하세요.</h2><p>- 누구에게 말하는가 - 어떤 문제를 다루는가 - 어떤 메시지로 신뢰를 만드는가 - 어떤 행동으로 연결하는가</p></section>
+<section class="website-block website-block-section" data-block="section"><h2>핵심 포인트 14</h2><p>- 누구에게 말하는가 - 어떤 문제를 다루는가 - 어떤 메시지로 신뢰를 만드는가 - 어떤 행동으로 연결하는가</p></section>
+<section class="website-block website-block-section" data-block="section"><h2>9. Closing
+인스타그램 운영은
+게시물의 양보다
+고객이 움직이는 구조가 먼저입니다.</h2><p>지금 콘텐츠 흐름이 인지, 신뢰, 행동으로 이어지고 있는지 한 번 점검해보세요.</p></section>
+<section class="website-block website-block-section" data-block="section"><h2>핵심 포인트 16</h2><p>지금 콘텐츠 흐름이 인지, 신뢰, 행동으로 이어지고 있는지 한 번 점검해보세요.</p></section>
+<section class="website-block website-block-cta"><h2>다음 액션</h2><p>이 기준으로 지금 운영 중인 인스타그램 콘텐츠 흐름을 점검해보세요.</p></section>
+<footer class="website-cta-panel">
+  <section class="website-cta-copy">
+    <span class="website-kicker">Next Decision</span>
+    <h2>이 기준으로 지금 운영 중인 인스타그램 콘텐츠 흐름을 점검해보세요.</h2>
+    <p>Signal, structure, and action path should stay tied together so the content can move from memo to execution without losing shape.</p>
+  </section>
+  <aside>
+    <span>Signal audit</span>
+    <span>Decision support</span>
+    <span>Execution path</span>
+  </aside>
+</footer>
+</article>
+</main>
+</body>
+</html>

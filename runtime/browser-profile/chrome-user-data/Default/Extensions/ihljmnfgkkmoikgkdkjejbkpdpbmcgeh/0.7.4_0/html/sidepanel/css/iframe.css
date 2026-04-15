@@ -1,0 +1,118 @@
+html, body {
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+}
+
+.panel {
+    background-color: rgba(255, 255, 255, 0.95);
+    border: 1px solid #e6e6e6;
+}
+.panel-header {
+    position: absolute;
+    top: 0px;
+    right: 0;
+    width: 100%;
+    height: 50px;
+    background-image: linear-gradient(to right, #00633e 0%, #008251 100%);
+    color:#fff;
+    /*font-size: 12px;*/
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+.panel-header div {
+    /*display: inline-block;*/
+}
+.panel-body {
+    position: relative;
+    width: 100%;
+    height: calc(100% - 177px);
+    margin-top: 50px;
+    overflow-y: auto;
+    font-size: 80%;
+}
+
+
+.panel-body div span.selector-label {
+    /*width: 75px;*/
+    background: rgba(0, 99, 62, 0.15);
+    padding: 5px 10px;
+    margin-left: -15px;
+    color: #444;
+    border-radius: 0px 15px 15px 0px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.panel-footer {
+    position: absolute;
+    bottom: 60px;
+    right: 0;
+    width: 100%;
+    /*height: 60px;*/
+    background-image: linear-gradient(to right, #00633e 0%, #008251 100%);
+    color:#fff;
+    font-size: 12px;
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+
+.how-to-use{
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 100%;
+    /*box-shadow: 3px 4px 0px 0px #ffffff;*/
+}
+.how-to-use > a {
+    background: linear-gradient(to right, #196BCA, #6433E0);
+    background-color: #196BCA;
+    color: #fff;
+    /*font-family: Trebuchet MS;*/
+    font-size: 18px;
+    font-weight: 800;
+    font-style: normal;
+    text-decoration: none;
+    padding: 14px 15px;
+    border: 0px solid #000;
+    border-radius: 50px;
+    display: inline-block;
+}
+.how-to-use > a:hover {
+    background: linear-gradient(to right, #5482d0, #7d5ee3);
+    background-color: #5482d0;
+}
+.how-to-use > a:active {
+    transform: scale(0.95);
+}
+
+.btn-radius-15 {
+    border-radius: 15px;
+}
+
+.disabled {
+    pointer-events: none;
+    cursor: default;
+    opacity: 0.6;
+}
+
+.list-group-flush>.list-group-item:last-child {
+    border-bottom-width: 1px!important;
+}
+
+.panel-header a {
+    color: transparent;
+}
+
+/*!* Custom color of Scroll bar *!*/
+/*::-webkit-scrollbar {*/
+/*    width: 4px*/
+/*}*/
+/*::-webkit-scrollbar-track {*/
+/*    background: #cccccc;*/
+/*    border-radius: 0px*/
+/*}*/
+/*::-webkit-scrollbar-thumb {*/
+/*    background: #2e2e2e;*/
+/*    border-radius: 5px*/
+/*}*/

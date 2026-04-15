@@ -1,0 +1,334 @@
+{
+   "alertChromeInternal": {
+      "description": "内部ページ警告",
+      "message": "Chrome/Edge内部ページでは動作しません。"
+   },
+   "alertExtensionError": {
+      "description": "一般エラーメッセージ",
+      "message": "拡張機能の実行中にエラーが発生しました。\nコンソールを確認してください。"
+   },
+   "alertRestrictedPage": {
+      "description": "制限されたページ警告",
+      "message": "このページでは拡張機能を使用できません。\n(権限が制限されたページです)"
+   },
+   "alertStorePage": {
+      "description": "ストアページ警告",
+      "message": "ストアページでは動作しません。"
+   },
+   "calcClose": {
+      "description": "閉じるボタン",
+      "message": "閉じる"
+   },
+   "calcConfirm": {
+      "description": "確認ボタン",
+      "message": "確認"
+   },
+   "calcHeight": {
+      "description": "高さラベル",
+      "message": "Height"
+   },
+   "calcHeightPlaceholder": {
+      "description": "高さ入力フィールドのプレースホルダー",
+      "message": "例：48"
+   },
+   "calcResults": {
+      "description": "結果タイトル",
+      "message": "Results"
+   },
+   "calcStandard": {
+      "description": "基準表示",
+      "message": "基準"
+   },
+   "calcTitle": {
+      "description": "計算機のタイトル",
+      "message": "手動計算"
+   },
+   "calcWidth": {
+      "description": "幅ラベル",
+      "message": "Width"
+   },
+   "calcWidthPlaceholder": {
+      "description": "幅入力フィールドのプレースホルダー",
+      "message": "例：48"
+   },
+   "contextMenuCalc": {
+      "description": "右クリックメニュー項目",
+      "message": "手動計算ポップアップを開く"
+   },
+   "contrastRatioLabel": {
+      "description": "Contrast ratio label",
+      "message": "Contrast Ratio"
+   },
+   "cssPixelSize": {
+      "description": "CSS pixel unit",
+      "message": "CSSピクセル"
+   },
+   "errorCalcInit": {
+      "description": "計算機初期化エラー",
+      "message": "計算機の初期化に失敗しました。"
+   },
+   "errorCalculation": {
+      "description": "計算エラー",
+      "message": "計算中にエラーが発生しました。"
+   },
+   "errorInputValidation": {
+      "description": "入力検証エラー",
+      "message": "正の数のみ入力できます。"
+   },
+   "errorInvalidInput": {
+      "description": "無効な入力エラー",
+      "message": "無効な入力値です。"
+   },
+   "errorMissingElement": {
+      "description": "要素なしエラー",
+      "message": "必要な要素が見つかりません。"
+   },
+   "errorResultDisplay": {
+      "description": "結果表示エラー",
+      "message": "結果表示中にエラーが発生しました。"
+   },
+   "errorStorage": {
+      "description": "ストレージエラー",
+      "message": "ストレージからデータを読み取れません。"
+   },
+   "errorUIInit": {
+      "description": "UI初期化エラー",
+      "message": "UIの初期化に失敗しました。"
+   },
+   "extDescription": {
+      "description": "拡張機能の説明",
+      "message": "KWCAG 2.1.3 操作可能項目測定ツール"
+   },
+   "extName": {
+      "description": "拡張機能名",
+      "message": "KWCAG アクセシビリティ検査"
+   },
+   "introDesc1": {
+      "description": "紹介説明 1",
+      "message": "KWCAG 2.1の2.1.3 操作可能項目を測定するための機能を提供"
+   },
+   "introDesc2": {
+      "description": "紹介説明 2",
+      "message": "WCAG 2.2 ターゲットサイズチェック：WCAG 2.5.8 (AA) および 2.5.5 (AAA) の適合状況をリアルタイム表示"
+   },
+   "introDesc3": {
+      "description": "紹介説明 3",
+      "message": "基準: box + padding + border"
+   },
+   "introTip": {
+      "description": "ヒントラベル",
+      "message": "ヒント"
+   },
+   "introWarning1": {
+      "description": "紹介警告 1",
+      "message": "* 注意事項: 残念ながらChromeの特性上、iframe、frame内部の文書は確認できません。"
+   },
+   "introWarning2": {
+      "description": "紹介警告 2",
+      "message": "* 右クリックで表示されるコンテキストメニューから手動計算ポップアップを開くことができます。"
+   },
+   "kwcag213Label": {
+      "description": "KWCAG 2.1.3 minimum size label",
+      "message": "KWCAG 2.1.3"
+   },
+   "menuIntro": {
+      "description": "紹介メニュー",
+      "message": "紹介"
+   },
+   "menuReferences": {
+      "description": "参考資料メニュー",
+      "message": "参考資料"
+   },
+   "menuSettings": {
+      "description": "環境設定メニュー",
+      "message": "環境設定"
+   },
+   "menuShortcuts": {
+      "description": "ショートカットメニュー",
+      "message": "ショートカット案内"
+   },
+   "menuSupport": {
+      "description": "サポートメニュー",
+      "message": "サポート"
+   },
+   "optionContent": {
+      "description": "オプション本文タイトル",
+      "message": "オプション本文"
+   },
+   "optionMenu": {
+      "description": "オプションメニュータイトル",
+      "message": "オプションメニュー"
+   },
+   "optionPageTitle": {
+      "description": "オプションページタイトル",
+      "message": "KWCAG A11y Inspector - オプション"
+   },
+   "optionVersion": {
+      "description": "バージョンラベル",
+      "message": "バージョン"
+   },
+   "pauseMessage": {
+      "description": "一時停止メッセージ",
+      "message": "一時停止しました。ESCを押すと再開します。"
+   },
+   "refBasedOn": {
+      "description": "CSSViewer参考説明",
+      "message": "CSSViewerをベースに作成されました。"
+   },
+   "refContrast": {
+      "description": "WebAIM参考説明",
+      "message": "明度対比チェック機能はWebAIMのColor Contrast Checkerを参考にしました。"
+   },
+   "refDiagonal": {
+      "description": "対角線ツール参考説明",
+      "message": "アクセシビリティコンポーネント対角線ツールの診断方式を参考にしました。"
+   },
+   "refMoreLink": {
+      "description": "詳細リンクテキスト",
+      "message": "詳細"
+   },
+   "refPageRuler": {
+      "description": "Page Ruler参考説明",
+      "message": "幅/高さがautoの要素を計算する方法はPage Rulerからアイデアを得ました。"
+   },
+   "reportTranslationError": {
+      "description": "Report translation error link",
+      "message": "翻訳エラーを報告"
+   },
+   "resumeMessage": {
+      "description": "再開メッセージ",
+      "message": "再開します。"
+   },
+   "settingBoxCheck": {
+      "description": "Box model check setting label",
+      "message": "Box Model Check"
+   },
+   "settingContrastCheck": {
+      "description": "明度対比設定ラベル",
+      "message": "明度対比チェック"
+   },
+   "settingLineTypeDashed": {
+      "description": "破線ラベル",
+      "message": "破線（dashed）"
+   },
+   "settingLineTypeDotted": {
+      "description": "点線ラベル",
+      "message": "点線（dotted）"
+   },
+   "settingLineTypeSolid": {
+      "description": "実線ラベル",
+      "message": "実線（solid）"
+   },
+   "settingLinkMode": {
+      "description": "リンクモード設定ラベル",
+      "message": "リンクモード"
+   },
+   "settingLinkModeDesc": {
+      "description": "リンクモード説明",
+      "message": "- 親要素までのみチェック"
+   },
+   "settingLinkModeOff": {
+      "description": "リンクモードOFFラベル",
+      "message": "OFF（すべての要素）"
+   },
+   "settingLinkModeOn": {
+      "description": "リンクモードONラベル",
+      "message": "ON（a、button、input要素に限定）"
+   },
+   "settingMonitor": {
+      "description": "モニター設定ラベル",
+      "message": "モニター基準"
+   },
+   "settingOff": {
+      "description": "OFFラベル",
+      "message": "OFF"
+   },
+   "settingOn": {
+      "description": "ONラベル",
+      "message": "ON"
+   },
+   "settingResolution": {
+      "description": "解像度設定ラベル",
+      "message": "解像度基準"
+   },
+   "settingSaveButton": {
+      "description": "設定保存ボタン",
+      "message": "設定"
+   },
+   "settingSaved": {
+      "description": "設定保存完了メッセージ",
+      "message": "設定が保存されました。"
+   },
+   "settingSelectorBorder": {
+      "description": "セレクタボーダー設定ラベル",
+      "message": "セレクタボーダー"
+   },
+   "settingSelectorColor": {
+      "description": "セレクタカラー設定ラベル",
+      "message": "セレクタカラー"
+   },
+   "settingSelectorLine": {
+      "description": "セレクタライン設定ラベル",
+      "message": "セレクタライン"
+   },
+   "settingTargetSizeCheck": {
+      "description": "Target size check setting label",
+      "message": "ターゲットサイズチェック (WCAG 2.2)"
+   },
+   "shortcutDesc": {
+      "description": "ショートカット説明",
+      "message": "ショートカットを使用するとより便利に利用できます。"
+   },
+   "shortcutEsc": {
+      "description": "ESCショートカット説明",
+      "message": "一時停止 / 再開（有効化状態で可能）"
+   },
+   "supportDesc": {
+      "description": "サポート説明",
+      "message": "お問い合わせや改善のご意見がありましたら、いつでもご連絡ください。"
+   },
+   "supportLink": {
+      "description": "お問い合わせリンクテキスト",
+      "message": "お問い合わせ"
+   },
+   "targetSizeEnhanced": {
+      "description": "Enhanced target size label",
+      "message": "ターゲットサイズ（拡張）"
+   },
+   "targetSizeFail": {
+      "description": "Target size requirement failed",
+      "message": "不適合"
+   },
+   "targetSizeInfo": {
+      "description": "Target size check section label",
+      "message": "ターゲットサイズチェック"
+   },
+   "targetSizeMinimum": {
+      "description": "Minimum target size label",
+      "message": "ターゲットサイズ（最小）"
+   },
+   "targetSizePass": {
+      "description": "Target size requirement passed",
+      "message": "適合"
+   },
+   "translationDisclaimer": {
+      "description": "Translation disclaimer",
+      "message": "翻訳は機械翻訳によって提供されるため、誤訳が含まれる可能性があります。誤りを発見された場合はご報告ください。"
+   },
+   "wcag143AAALabel": {
+      "description": "WCAG 1.4.3 contrast Level AAA label",
+      "message": "WCAG 1.4.3 (AAA)"
+   },
+   "wcag143AALabel": {
+      "description": "WCAG 1.4.3 contrast Level AA label",
+      "message": "WCAG 1.4.3 (AA)"
+   },
+   "wcag255Label": {
+      "description": "WCAG 2.5.5 Target Size Enhanced label",
+      "message": "WCAG 2.5.5 (AAA)"
+   },
+   "wcag258Label": {
+      "description": "WCAG 2.5.8 Target Size Minimum label",
+      "message": "WCAG 2.5.8 (AA)"
+   }
+}

@@ -1,0 +1,15 @@
+2026/04/01-16:37:54.348 45e0 Reusing MANIFEST C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_vercel.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/04/01-16:37:54.350 45e0 Recovering log #13
+2026/04/01-16:37:54.351 45e0 Reusing old log C:\Users\dkskr\AppData\Local\Google\Chrome\User Data\Default\IndexedDB\https_vercel.com_0.indexeddb.leveldb/000013.log 
+2026/04/01-16:37:59.894 2054 Level-0 table #19: started
+2026/04/01-16:37:59.900 2054 Level-0 table #19: 6069 bytes OK
+2026/04/01-16:37:59.904 2054 Delete type=0 #13
+2026/04/01-16:37:59.904 2054 Manual compaction at level-0 from (begin) .. (end); will stop at (end)
+2026/04/01-16:37:59.905 2054 Manual compaction at level-1 from (begin) .. (end); will stop at '\x00\x0b\x00\x00\xc8\x06\x00S\x00c\x00o\x00p\x00e\x00s' @ 2258 : 1
+2026/04/01-16:37:59.905 2054 Compacting 1@1 + 1@2 files
+2026/04/01-16:37:59.910 2054 Generated table #20@1: 97 keys, 1559 bytes
+2026/04/01-16:37:59.910 2054 Compacted 1@1 + 1@2 files => 1559 bytes
+2026/04/01-16:37:59.912 2054 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/04/01-16:37:59.913 2054 Delete type=2 #16
+2026/04/01-16:37:59.913 2054 Delete type=2 #19
+2026/04/01-16:37:59.913 2054 Manual compaction at level-1 from '\x00\x0b\x00\x00\xc8\x06\x00S\x00c\x00o\x00p\x00e\x00s' @ 2258 : 1 .. (end); will stop at (end)
