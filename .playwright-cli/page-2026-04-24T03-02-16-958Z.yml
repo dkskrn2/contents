@@ -1,0 +1,22 @@
+- table [ref=e5]:
+  - rowgroup [ref=e6]:
+    - row "고도몰 메인 로고 NHN 커머스 통합계정으로 최고운영자 로그인하기 부운영자/ 공급사 일반 로그인 로그인 아이디 저장 © NHN COMMERCE Corp All Rights Reserved." [ref=e7]:
+      - cell "고도몰 메인 로고 NHN 커머스 통합계정으로 최고운영자 로그인하기 부운영자/ 공급사 일반 로그인 로그인 아이디 저장 © NHN COMMERCE Corp All Rights Reserved." [ref=e8]:
+        - generic [ref=e9]:
+          - heading "고도몰 메인 로고" [level=1] [ref=e10]:
+            - img "고도몰 메인 로고" [ref=e11]
+          - button "NHN 커머스 통합계정으로 최고운영자 로그인하기" [ref=e13] [cursor=pointer]
+          - generic [ref=e14]: 부운영자/ 공급사 일반 로그인
+          - generic [ref=e15]:
+            - generic [ref=e16]:
+              - textbox "쇼핑몰 관리 아이디" [active] [ref=e18]
+              - textbox "쇼핑몰 관리 비밀번호" [ref=e20]
+            - button "로그인" [ref=e22] [cursor=pointer]
+          - generic [ref=e24] [cursor=pointer]:
+            - checkbox "아이디 저장" [ref=e25]
+            - text: 아이디 저장
+          - generic [ref=e26]:
+            - text: © NHN
+            - link "COMMERCE" [ref=e27] [cursor=pointer]:
+              - /url: https://nhn-commerce.com/
+            - text: Corp All Rights Reserved.
